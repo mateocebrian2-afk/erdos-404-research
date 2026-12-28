@@ -49,3 +49,8 @@ The difficulty is that $x$ runs over the $p^k$-torsion points, a subgroup of ind
 Poisson summation gives another form. With a majorant $|\cos\pi t|\le\frac34+\frac14\cos2\pi t$, $S_k$ is bounded by a weighted count of signed relations $\sum_n\varepsilon_n n!\equiv0\pmod{p^k}$ with $\varepsilon_n\in\{0,\pm1\}$. The main term $p^k(3/4)^{|E_k|}$ decays for $p\ge11$. What remains is the deviation of these collision counts from their expected density $p^{-k}$.
 
 **Target.** Prove $S_k(1,p)\le C\theta^k$ with $\theta<1$ and $C\theta/(1-\theta)$ small enough, for all $k$, for a single prime $p\ge11$. By Theorem 1 this answers part 2 in the affirmative, and it gives much more: every $p$-adic integer is a sum of distinct factorials.
+
+## 4. Possible tools
+
+* Garaev, Luca and Shparlinski studied exponential and character sums with $n!$ modulo a prime $p$, with $p$ growing ([arXiv:math/0403422](https://arxiv.org/abs/math/0403422), [arXiv:math/0403424](https://arxiv.org/abs/math/0403424)). Here $p$ is fixed and the modulus is $p^k$, so their methods do not apply directly.
+* The products $(n!)_p$ of the integers up to $n$ prime to $p$ are computed modulo $p^s$ by a finite automaton reading the base-$p$ digits of $n$ (Granville's formula). Barat and Grabner use this to prove equidistribution of binomial coefficients modulo prime powers ([Unif. Distrib. Theory 11 (2016)](https://pcwww.liv.ac.uk/~karpenk/JournalUDT/vol11/no2/06BaGr.pdf)). Since $n!=p^{v_p(n!)}\prod_{i\ge0}(\lfloor n/p^i\rfloor!)_p$, the unit parts entering $S_k$ have this automatic structure at every fixed precision. A transfer-operator bound for $S_k$ uniform in $k$ is the most promising route we see.
