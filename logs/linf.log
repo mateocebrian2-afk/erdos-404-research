@@ -1,0 +1,18 @@
+p=11 a=1 k=1 elements=9 max_w=0.0377 (w=2)  p^k*max=0.4147
+p=11 a=1 k=2 elements=20 max_w=0.0007669 (w=86)  p^k*max=0.09279
+p=11 a=1 k=3 elements=31 max_w=5.231e-05 (w=835)  p^k*max=0.06962
+p=11 a=1 k=4 elements=42 max_w=2.087e-06 (w=227)  p^k*max=0.03056
+p=11 a=1 k=5 elements=53 max_w=1.265e-07 (w=21217)  p^k*max=0.02037
+p=11 a=1 k=6 elements=64 max_w=1.545e-07 (w=898038)  p^k*max=0.2737
+p=11 a=1 k=7 elements=75 max_w=3.73e-10 (w=9932512)  p^k*max=0.007268
+p=11 a=1 k=8 elements=86 max_w=7.779e-11 (w=105940845)  p^k*max=0.01667
+p=11 a=1 k=9 elements=97 max_w=1.458e-11 (w=900507678)  p^k*max=0.03439
+p=13 a=1 k=1 elements=11 max_w=0.004209 (w=11)  p^k*max=0.05472
+p=13 a=1 k=2 elements=24 max_w=0.0001736 (w=141)  p^k*max=0.02933
+p=13 a=1 k=3 elements=37 max_w=4.648e-05 (w=1184)  p^k*max=0.1021
+p=13 a=1 k=4 elements=50 max_w=1.224e-08 (w=10643)  p^k*max=0.0003497
+p=13 a=1 k=5 elements=63 max_w=4.627e-10 (w=327463)  p^k*max=0.0001718
+p=13 a=1 k=6 elements=76 max_w=1.095e-10 (w=202077)  p^k*max=0.0005287
+p=13 a=1 k=7 elements=89 max_w=1.384e-11 (w=30686945)  p^k*max=0.0008686
+
+[exited with code 0]
