@@ -65,3 +65,7 @@ The proportion only drops at the first one or two deep gates after $N$. It then 
 | 729 | 6 | 0.0082 | 0.0555 | 0.2960 | 0.8593 |
 
 A single layer passes a gate of depth $s$ with probability at most $2^p/p^s$. Within about $1.5s$ to $2s$ layers almost every state passes, consistent with a runway linear in $s$. The proportion drops again when the runway starts just above another deep gate, because that gate is then crossed with no runway.
+
+## 5. Exact runway coverage for $p=13$ (28 December 2026)
+
+The runway of Section 4 can be checked exactly for $p=13$. One block suffices at depth 2 (and at depth 1), two blocks at depths 3 and 4, and three blocks at depths 5, 6 and 7. In each case the last blocks reach every residue modulo $13^{w-1+g}$ for every configuration, so the gate is passed from every incoming state. The shorter runways fail just barely: 2163 of 2197 classes at depth 3 with one block, and all but 32 to 184 of $13^6$ classes at depth 5 with two blocks. The statement, the proof and the consequences are in [RUNWAY.md](RUNWAY.md).

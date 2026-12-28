@@ -1,0 +1,15 @@
+p=13 g=1 w=1 c=0: covered 13 / 13 FULL
+p=13 g=3 w=1 c=0: covered 2163 / 2197 NOT FULL
+p=13 g=5 w=2 c=0: covered 4826717 / 4826809 NOT FULL
+p=13 g=5 w=2 c=1: covered 4826625 / 4826809 NOT FULL
+p=13 g=5 w=2 c=2: covered 4826697 / 4826809 NOT FULL
+p=13 g=5 w=2 c=3: covered 4826777 / 4826809 NOT FULL
+p=13 g=5 w=2 c=4: covered 4826657 / 4826809 NOT FULL
+p=13 g=5 w=2 c=5: covered 4826666 / 4826809 NOT FULL
+p=13 g=5 w=2 c=6: covered 4826771 / 4826809 NOT FULL
+p=13 g=5 w=2 c=7: covered 4826737 / 4826809 NOT FULL
+p=13 g=5 w=2 c=8: covered 4826661 / 4826809 NOT FULL
+p=13 g=5 w=2 c=9: covered 4826723 / 4826809 NOT FULL
+p=13 g=5 w=2 c=10: covered 4826739 / 4826809 NOT FULL
+p=13 g=5 w=2 c=11: covered 4826737 / 4826809 NOT FULL
+p=13 g=5 w=2 c=12: covered 4826629 / 4826809 NOT FULL

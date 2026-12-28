@@ -1,0 +1,13 @@
+r= 0  ordinary gate (needs 1): PASS   depth-2 gate (needs 2): PASS
+r= 1  ordinary gate (needs 1): PASS   depth-2 gate (needs 2): PASS
+r= 2  ordinary gate (needs 1): PASS   depth-2 gate (needs 2): PASS
+r= 3  ordinary gate (needs 1): PASS   depth-2 gate (needs 2): PASS
+r= 4  ordinary gate (needs 1): PASS   depth-2 gate (needs 2): PASS
+r= 5  ordinary gate (needs 1): PASS   depth-2 gate (needs 2): PASS
+r= 6  ordinary gate (needs 1): PASS   depth-2 gate (needs 2): PASS
+r= 7  ordinary gate (needs 1): PASS   depth-2 gate (needs 2): FAIL, gain 1
+r= 8  ordinary gate (needs 1): PASS   depth-2 gate (needs 2): FAIL, gain 1
+r= 9  ordinary gate (needs 1): FAIL, gain 0   depth-2 gate (needs 2): FAIL, gain 0
+r=10  ordinary gate (needs 1): FAIL, gain 0   depth-2 gate (needs 2): FAIL, gain 0
+r=11  ordinary gate (needs 1): PASS   depth-2 gate (needs 2): PASS
+r=12  ordinary gate (needs 1): FAIL, gain 0   depth-2 gate (needs 2): FAIL, gain 0
