@@ -30,4 +30,8 @@ Either of the following, for a single odd prime, would answer part 2 in the affi
 
 Conjecture B would follow from a power saving in exponential sums of the shape $\sum_{X}e\big(h\sum_{n\in X}n!/p^k\big)$ over subsets of a runway. Because the problem fixes $p$ and lets $k$ grow, $p$-adic analytic properties of Morita's $\Gamma_p$ are the natural tool. We have not found such an estimate.
 
-A rough count of the needed saving: the factor of an element is $|1+e(\theta)|=2|\cos\pi\theta|$, whose geometric mean over uniform $\theta$ is $1$. About $(p-1)k$ factorials have valuation below $k$, so equidistributed phases would save $2^{(p-1)k}$ against $p^k$ characters of level $k$. This works exactly when $(p-1)\log2>\log p$, that is for every odd $p$, with equality for $p=2$. It is the same threshold as the branching heuristic. The saving has to come from the phases at the deep levels, which is where nothing is known.
+A rough count of the needed saving. The factor of an element is $|1+e(\theta)|=2|\cos\pi\theta|$. About $(p-1)k$ factorials have valuation below $k$, and there are $p^k$ characters of level $k$.
+* For a single typical character the relevant average is the geometric mean of $2|\cos\pi\theta|$, which is $1$. The saving $2^{(p-1)k}$ beats $p^k$ exactly when $(p-1)\log2>\log p$, the threshold of the branching heuristic: every odd $p$, with equality for $p=2$.
+* The simplest rigorous route adds absolute values over all characters (the $L^1$ bound). There the relevant average is the arithmetic mean of $|\cos\pi\theta|$, which is $2/\pi$. This needs $(p-1)\log(\pi/2)>\log p$, so $p\ge5$.
+
+[FOURIER.md](FOURIER.md) turns the $L^1$ route into a proved criterion. Its hypothesis holds numerically with a wide margin for $p\ge11$. The saving has to come from the phases at the deep levels, which is where nothing is proved.

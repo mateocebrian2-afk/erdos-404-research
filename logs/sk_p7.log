@@ -1,0 +1,8 @@
+p=7 a=1 k=1 elements=5 S_k=0.3125  max_w=0.1015
+p=7 a=1 k=2 elements=12 S_k=0.143212  max_w=0.02122
+p=7 a=1 k=3 elements=19 S_k=0.0510506  max_w=0.01097
+p=7 a=1 k=4 elements=26 S_k=0.0295315  max_w=0.003638
+p=7 a=1 k=5 elements=33 S_k=0.00135117  max_w=2.809e-05
+p=7 a=1 k=6 elements=40 S_k=0.00160468  max_w=7.499e-05
+p=7 a=1 k=7 elements=47 S_k=0.000580532  max_w=2.519e-05
+p=7 a=1 k=8 elements=47 S_k=0.00360975  max_w=8.288e-05

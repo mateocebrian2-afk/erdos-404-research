@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+fourier/sk
+fourier/sk_omp

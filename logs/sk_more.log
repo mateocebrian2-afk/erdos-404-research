@@ -1,0 +1,15 @@
+p=11 a=1 k=8 elements=86 S_k=6.1955e-09 max_w=7.779e-11 (terms below 1e-30 dropped)
+p=13 a=1 k=6 elements=76 S_k=7.7634e-10 max_w=1.095e-10 (terms below 1e-30 dropped)
+p=13 a=1 k=7 elements=89 S_k=1.23579e-10 max_w=1.384e-11 (terms below 1e-30 dropped)
+p=17 a=1 k=1 elements=15 S_k=0.00205111  max_w=0.000618
+p=17 a=1 k=2 elements=32 S_k=4.5486e-05  max_w=1.493e-05
+p=17 a=1 k=3 elements=49 S_k=1.2213e-07  max_w=1.337e-08
+p=17 a=1 k=4 elements=66 S_k=8.4058e-09  max_w=1.347e-09
+p=17 a=1 k=5 elements=83 S_k=1.86386e-11  max_w=2.612e-12
+p=17 a=1 k=6 elements=100 S_k=4.05468e-14 max_w=3.461e-15 (terms below 1e-30 dropped)
+p=19 a=1 k=1 elements=17 S_k=0.001141  max_w=0.0003426
+p=19 a=1 k=2 elements=36 S_k=1.83373e-05  max_w=4.113e-06
+p=19 a=1 k=3 elements=55 S_k=1.67732e-08  max_w=1.959e-09
+p=19 a=1 k=4 elements=74 S_k=3.10056e-11  max_w=3.856e-12
+p=19 a=1 k=5 elements=93 S_k=6.35554e-13  max_w=6.736e-14
+p=7 a=1 k=9 elements=54 S_k=0.00101305 max_w=2.068e-05 (terms below 1e-30 dropped)

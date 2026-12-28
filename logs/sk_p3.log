@@ -1,0 +1,12 @@
+p=3 a=1 k=1 elements=1 S_k=1  max_w=0.5
+p=3 a=1 k=2 elements=4 S_k=0.469846  max_w=0.1175
+p=3 a=1 k=3 elements=7 S_k=0.178745  max_w=0.01552
+p=3 a=1 k=4 elements=7 S_k=2.20492  max_w=0.3025
+p=3 a=1 k=5 elements=10 S_k=0.629852  max_w=0.02819
+p=3 a=1 k=6 elements=13 S_k=0.67566  max_w=0.0232
+p=3 a=1 k=7 elements=16 S_k=0.2096  max_w=0.00356
+p=3 a=1 k=8 elements=16 S_k=2.99849  max_w=0.06192
+p=3 a=1 k=9 elements=19 S_k=1.2202  max_w=0.01177
+p=3 a=1 k=10 elements=22 S_k=1.26758  max_w=0.009657
+p=3 a=1 k=11 elements=25 S_k=0.251679  max_w=0.0005774
+p=3 a=1 k=12 elements=25 S_k=4.54017  max_w=0.04328

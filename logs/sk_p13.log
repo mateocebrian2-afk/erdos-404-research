@@ -1,0 +1,5 @@
+p=13 a=1 k=1 elements=11 S_k=0.0145493  max_w=0.004209
+p=13 a=1 k=2 elements=24 S_k=0.000582028  max_w=0.0001736
+p=13 a=1 k=3 elements=37 S_k=0.000276743  max_w=4.648e-05
+p=13 a=1 k=4 elements=50 S_k=3.27801e-07  max_w=1.224e-08
+p=13 a=1 k=5 elements=63 S_k=1.06787e-08  max_w=4.627e-10

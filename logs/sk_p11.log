@@ -1,0 +1,6 @@
+p=11 a=1 k=1 elements=9 S_k=0.103952  max_w=0.0377
+p=11 a=1 k=2 elements=20 S_k=0.00929805  max_w=0.0007669
+p=11 a=1 k=3 elements=31 S_k=0.000759815  max_w=5.231e-05
+p=11 a=1 k=4 elements=42 S_k=4.21772e-05  max_w=2.087e-06
+p=11 a=1 k=5 elements=53 S_k=3.19152e-06  max_w=1.265e-07
+p=11 a=1 k=6 elements=64 S_k=1.83599e-06  max_w=1.545e-07
