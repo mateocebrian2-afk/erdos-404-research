@@ -1,0 +1,27 @@
+D  s  | chosen in last layer [D-p,D) | #subsets of last layer that work given incoming | v(incoming tail)
+    9 2 | [-3, -2] | 1/8 | incoming v-L = 0
+   18 2 | [-1] | 1/8 | incoming v-L = 0
+   27 3 | [-2] | 1/8 | incoming v-L = 0
+   36 2 | [-2] | 1/8 | incoming v-L = 0
+   45 2 | [-3, -2] | 1/8 | incoming v-L = 0
+   54 3 | [-3, -2] | 1/8 | incoming v-L = 0
+   63 2 | [-1] | 1/8 | incoming v-L = 0
+   72 2 | [-3, -2, -1] | 2/8 | incoming v-L = 0
+   81 4 | [-3, -2] | 1/8 | incoming v-L = 0
+   90 2 | [-1] | 1/8 | incoming v-L = 0
+   99 2 | [-1] | 1/8 | incoming v-L = 0
+  108 3 | [-1] | 1/8 | incoming v-L = 0
+  117 2 | [-3] | 2/8 | incoming v-L = 0
+  126 2 | [-3] | 2/8 | incoming v-L = 0
+  135 3 | [-3] | 2/8 | incoming v-L = 0
+  144 2 | [-3, -1] | 1/8 | incoming v-L = 1
+  153 2 | [-3] | 2/8 | incoming v-L = 0
+  162 4 | [-2] | 1/8 | incoming v-L = 0
+  171 2 | [-3, -1] | 1/8 | incoming v-L = 1
+  180 2 | [-3, -1] | 1/8 | incoming v-L = 1
+  189 3 | [-2] | 1/8 | incoming v-L = 0
+  198 2 | [-1] | 1/8 | incoming v-L = 0
+  207 2 | [] | 2/8 | incoming v-L = 2
+  216 3 | [-1] | 1/8 | incoming v-L = 0
+  225 2 | [-3, -1] | 1/8 | incoming v-L = 1
+  234 2 | [-3, -1] | 1/8 | incoming v-L = 1

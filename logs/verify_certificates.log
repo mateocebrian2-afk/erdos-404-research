@@ -1,0 +1,4 @@
+certificates/cert_p2_a14_K1000.json: p=2, min S=14, |S|=512, max S=1007, v_p(sum)=1001  -> OK (claimed >= 1000)
+certificates/cert_p3_a1_K3000.json: p=3, min S=1, |S|=2946, max S=6008, v_p(sum)=3000  -> OK (claimed >= 3000)
+certificates/cert_p5_a1_K1000.json: p=5, min S=1, |S|=1970, max S=4003, v_p(sum)=1001  -> OK (claimed >= 1000)
+certificates/cert_p7_a1_K1000.json: p=7, min S=1, |S|=3033, max S=6011, v_p(sum)=1000  -> OK (claimed >= 1000)

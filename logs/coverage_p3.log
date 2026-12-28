@@ -1,0 +1,65 @@
+## N=1
+D=3 H=1 coverage=1.000000
+D=6 H=2 coverage=1.000000
+D=9 H=4 coverage=0.950617
+D=12 H=5 coverage=0.950617
+D=15 H=6 coverage=0.950617
+D=18 H=8 coverage=0.950617
+D=21 H=9 coverage=0.950617
+D=24 H=10 coverage=0.950617
+D=27 H=13 coverage=0.949962
+D=30 H=14 coverage=0.949962
+D=33 H=15 coverage=0.949962
+D=36 H=17 coverage=0.949962
+## N=81
+D=84 H=1 coverage=1.000000
+D=87 H=2 coverage=1.000000
+D=90 H=4 coverage=0.975309
+D=93 H=5 coverage=0.975309
+D=96 H=6 coverage=0.975309
+D=99 H=8 coverage=0.975309
+D=102 H=9 coverage=0.975309
+D=105 H=10 coverage=0.975309
+D=108 H=13 coverage=0.975309
+D=111 H=14 coverage=0.975309
+D=114 H=15 coverage=0.975309
+D=117 H=17 coverage=0.975309
+## N=90
+D=93 H=1 coverage=1.000000
+D=96 H=2 coverage=1.000000
+D=99 H=4 coverage=1.000000
+D=102 H=5 coverage=1.000000
+D=105 H=6 coverage=1.000000
+D=108 H=9 coverage=0.997155
+D=111 H=10 coverage=0.997155
+D=114 H=11 coverage=0.997155
+D=117 H=13 coverage=0.997155
+D=120 H=14 coverage=0.997155
+D=123 H=15 coverage=0.997155
+D=126 H=17 coverage=0.997155
+## N=108
+D=111 H=1 coverage=1.000000
+D=114 H=2 coverage=1.000000
+D=117 H=4 coverage=1.000000
+D=120 H=5 coverage=1.000000
+D=123 H=6 coverage=1.000000
+D=126 H=8 coverage=1.000000
+D=129 H=9 coverage=1.000000
+D=132 H=10 coverage=1.000000
+D=135 H=13 coverage=0.999997
+D=138 H=14 coverage=0.999997
+D=141 H=15 coverage=0.999997
+D=144 H=17 coverage=0.999997
+## N=243
+D=246 H=1 coverage=1.000000
+D=249 H=2 coverage=1.000000
+D=252 H=4 coverage=0.975309
+D=255 H=5 coverage=0.975309
+D=258 H=6 coverage=0.975309
+D=261 H=8 coverage=0.975309
+D=264 H=9 coverage=0.975309
+D=267 H=10 coverage=0.975309
+D=270 H=13 coverage=0.975309
+D=273 H=14 coverage=0.975309
+D=276 H=15 coverage=0.975309
+D=279 H=17 coverage=0.975309

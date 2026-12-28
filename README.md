@@ -1,1 +1,16 @@
-# erdos-404-research
+# Research on Erdős problem 404
+
+[Problem 404](https://www.erdosproblems.com/404) asks, for a prime $p$ and an integer $a\ge1$, for the largest $k=f(a,p)$ such that $p^k$ divides a sum of distinct factorials $a_1!+\cdots+a_n!$ with $a=a_1<\cdots<a_n$. Which $f(a,p)$ are finite, and how do they behave? It also asks whether there is a prime $p$ and an infinite sequence $a_1<a_2<\cdots$ such that the $p$-adic valuations of the partial sums $\sum_{i\le k}a_i!$ tend to infinity. **The problem remains open.**
+
+**28 December 2026 · Reductions, certificates and the missing step.**
+
+* **[Reductions](REDUCTION.md).** Part 2 is equivalent to $f(a,p)=\infty$ for some $a$ (a compactness argument). So a classification of the infinite values answers both parts. Equivalently, one must steer the $p$-adic number $R(n)=\sum_{m\in S,m<n}m!/n!$ through a gate at every multiple of $p$: just before a multiple of $p^s$ it must be $\equiv0$ or $-1\pmod{p^s}$. Next to a deep gate the factorials take the frozen form $(-1)^{m-1}/(m-1)!$. A branching heuristic predicts infinite values for every odd prime and puts $p=2$ exactly at the critical point.
+* **[Certificates](EVIDENCE.md).** Explicit sets, checked with exact integer arithmetic: $f(1,3)\ge3000$, $f(1,5)\ge1001$, $f(1,7)\ge1000$. For $p=3,5$ ($a\le60$) and $p=7$ ($a\le40$), every value is either small and exact or at least $300$, with nothing in between. For $p=2$ there are new exact values $f(14,2)=1533$, $f(16,2)=548$ and $f(38,2)=828$, each confirmed by two independent exhaustive searches, besides Lin's $f(2,2)=254$. The only open start below $41$ is $f(34,2)\ge2000$.
+* **[Plateaus](EVIDENCE.md#3-plateaus-of-the-set-of-reachable-residues).** For $p=3$ the set of reachable residues loses classes only at the first one or two deep gates. After that it stays the full preimage of the same classes through every later gate tested, up to modulus $3^{17}$.
+* **[What is missing](OBSTRUCTION.md).** Every known tool, including Bado's lifting lemma, controls only levels where some factorial has its leading digit. A gate at a multiple of $p^s$ needs $s-1$ skipped digits, which come from carries. A toy example shows these robust hypotheses cannot cross deep gates. A proof needs equidistribution of the carries (Conjecture B), or the plateau property (Conjecture A), for one odd prime.
+
+**Prior work.** Lin (1976) showed $f(2,2)=254$; the forum lists $f(1..5,2)$. I. O. Bado, *Automatic p-adic lifting and exact values for factorial subsums*, Int. J. Adv. Math. Sci. 12(2) (2026), proves that ordinary layers always lift. He also locates every later obstruction at a multiple of $p^2$, finds exact finite values on progressions $a\equiv-h\pmod{p^{\kappa+1}}$, and leaves open the transition rule across such jumps. Our notes are about exactly that open step.
+
+**Code.** [dfs404.py](dfs404.py) (search), [exactM.py](exactM.py) and [exact_dfs.py](exact_dfs.py) (exact values), [classify.py](classify.py) (tables), [verify_cert.py](verify_cert.py) (independent certificate check), [wfull.py](wfull.py) (plateaus), [crossfrac.py](crossfrac.py) (runway), [inspect_jumps.py](inspect_jumps.py) (gate-by-gate log). Logs in [logs/](logs/).
+
+These notes and programs were developed with Claude (Anthropic). Independent review is welcome.

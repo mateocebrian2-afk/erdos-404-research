@@ -1,0 +1,3 @@
+p=2 a=14 K=2000: no solution found (nodes 205579, best 1525)
+p=2 a=34 K=2000: found |S|=1037 max=2005 nodes=114912
+p=2 a=14 K=4000: no solution found (nodes 205579, best 1525)
