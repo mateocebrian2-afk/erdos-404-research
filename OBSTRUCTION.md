@@ -35,3 +35,15 @@ A rough count of the needed saving. The factor of an element is $|1+e(\theta)|=2
 * The simplest rigorous route adds absolute values over all characters (the $L^1$ bound). There the relevant average is the arithmetic mean of $|\cos\pi\theta|$, which is $2/\pi$. This needs $(p-1)\log(\pi/2)>\log p$, so $p\ge5$.
 
 [FOURIER.md](FOURIER.md) turns the $L^1$ route into a proved criterion. Its hypothesis holds numerically with a wide margin for $p\ge11$. The saving has to come from the phases at the deep levels, which is where nothing is proved.
+
+## 4. Barriers found while trying to prove the target bound (28 December 2026)
+
+The following routes were tried and fail for identifiable reasons. They are recorded so that future attempts can avoid them.
+
+**Greedy rules.** Choosing in each block the first admissible subset in a fixed order, with no backtracking, fails every time just below a deep gate. For $p=3$ it gets stuck at $n=15$ or $n=24$. For $p=5$ it reaches $n=245$ at best. For $p=11$ it gets stuck at $n=1320$, one block below $11^3$ ([greedy/greedy.py](greedy/greedy.py)). Some lookahead is therefore necessary, so there is no simple invariant of a greedy rule to prove.
+
+**Finite checks.** Before a gate of depth $s$, about $s/(p\log_p2-1)$ blocks of runway are needed. Their configuration modulo the required precision depends on about that many further digits of the cofactor $D/p^s$. The frozen structure of Lemma 4 in [REDUCTION.md](REDUCTION.md) covers only the last block to full precision. So no finite list of configurations handles all depths.
+
+**Independence budget.** Exact independence is available. Conditionally on the base-$p$ digits of a character below position $d$, the digits in $[d',d)$ of $w\,u_n \bmod p^{d}$ are uniform for every unit $u_n$. Phases of elements whose digit windows are disjoint are therefore independent. But each element then consumes at least one full $p$-adic digit, worth $\log p$, and returns a saving of at most $\log(\pi/2)\approx0.45$. Independence of disjoint windows can therefore never give $S_k\to0$. The observed decay uses the $p$ elements of a block sharing a single fresh digit, with offsets fixed by lower digits that behave randomly. Some pseudo-randomness statement for the higher digits of factorial unit parts is unavoidable.
+
+**Positive measure is not enough.** With $\cos^2$ in place of $|\cos|$, the same expansion bounds the proportion of residues modulo $p^H$ missed by the sums from $n>a$ by $\sum_kS^{(2)}_k(a,p)$. For $a=1$ the computed values ([logs/sk2.log](logs/sk2.log)) give $\sum_{k\le13}\approx0.99$ for $p=3$, $0.12$ for $p=5$ and $0.0031$ for $p=11$. If such a series converges, the set of all infinite sums has positive Haar measure. But a positive-measure set need not contain the specific point $-a!$. A pigeonhole over starting points only gives $M(a,p)\ge v_p(N!)+O(N)$ for some $a<N$, not an infinite value.
