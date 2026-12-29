@@ -77,3 +77,48 @@ The scan covers 20 pairs (prime, depth), and in 17 of them both lengths are defi
 If Conjecture V1 holds, the Missing Lemma reduces, at the cost of one block, to the universal statement $U(t)$ for each depth.
 
 **What this does not give.** $U(t)$ itself is the reflected problem with a gate of depth $t$ of its own ([OBSTRUCTION.md](OBSTRUCTION.md) §5). So route 1 does not reduce the depth, and both $U(t)$ and Conjecture V1 remain unproved. The harmonic term enters only the top $c\approx t/3$ digits (at $p=13$). The main difficulty, covering the low $t$ digits by the universal falling factorials, does not depend on the position at all.
+
+## 4. Attempt at Conjecture V1
+
+*29 December 2026, later.* This section records an attempt, not a proof.
+
+**Lemma 2 (the extra block) [proved].** Let $H=pw$ with $p\nmid w$ and $t\ge2$, and let $W_H(K')$ be the multiset of window sums below $D=p^tK'$. Then
+$$W_{H+p}(K')=B(K')+Q(K')\cdot W_H(K'),\qquad Q=\prod_{k=H}^{H+p-1}(D-k),\qquad v_p(Q)=1,$$
+where $B$ is the set of subset sums of the $p$ new bottom elements $\prod_{s=1}^{j}(D-(H+p-s))$, $j<p$. All of these elements are units.
+
+*Proof.* For $i\ge p$, the element $\prod_{s=1}^{i}(D-(H+p-s))$ splits as $Q\cdot\prod_{s=1}^{i-p}(D-(H-s))$. Among $D-H,\dots,D-H-p+1$, only $D-H=p(p^{t-1}K'-w)$ is divisible by $p$, and exactly once. $\square$
+
+**Lemma 3 (absorption by counting fibres) [proved].** Fix a position $K'$. Suppose the classes of $\mathbb Z/p^{t+c}$ that $W_H(K')$ misses lie in fewer distinct classes mod $p^t$ than
+$$m=\min_r\#\{b\in B(K') \bmod p^{t+1}:\ b\equiv r\ (\mathrm{mod}\ p)\}.$$
+Then $W_{H+p}(K')$ covers $\mathbb Z/p^{t+c+1}$.
+
+*Proof.* Take a target $z$ and put $r=z \bmod p$.
+
+* By Lemma 2, $z$ is reached as soon as $(z-b)/Q$ lies in $W_H(K')$ for some $b\equiv r$.
+* The values $(z-b)/Q$ for distinct $b \bmod p^{t+1}$ lie in distinct classes mod $p^t$.
+* If all $m$ of them were missed, at least $m$ classes mod $p^t$ would contain a miss, contrary to the hypothesis. $\square$
+
+**What the data say.** [via1/absorption_check.py](via1/absorption_check.py) checks Lemma 2 exactly and tests Lemma 3 at the two cases where position matters:
+
+| case | positions with misses | explained by Lemma 3 | covered one block later anyway |
+|---|---|---|---|
+| $p=5$, depth 3, $H=15$ ($m=5$) | 8 | 2 (2 and 4 holed classes) | 8 |
+| $p=7$, depth 4, $H=21$ ($m=16$) | 7 | 4 | 7, including $K'=1$ with 120 misses in 120 classes |
+
+So counting alone does not explain the absorption. The misses do not line up along the $m$-point patterns $(z-B_r)/Q$, although nothing forces them not to.
+
+**Window-length version.** [via1/cov_general.c](via1/cov_general.c) handles windows of any length $H$, at every position. [via1/via1_window_scan.tsv](via1/via1_window_scan.tsv) has 76 windows. The shortest $H$ that covers every position is at most $p$ more than the shortest $H$ that covers the deepest one:
+
+| $p$ | depth | deepest position | every position | gap |
+|---|---|---|---|---|
+| 5 | 2, 3, 4 | 10, 15, 24 | 10, 20, 25 | 0, **5**, 1 |
+| 7 | 2, 3, 4 | 7, 19, 21 | 7, 19, 26 | 0, 0, 5 |
+| 11 | 2, 3, 4 | 10, 18, 22 | 10, 18, 22 | 0, 0, 0 |
+
+The gap reaches $p$ once, at $p=5$, depth 3. For $p=3$ no window shorter than the gate spacing covers depth 2. Beyond depth 4 the number of positions, about $p^{c}$, makes an exhaustive test too long.
+
+**Where this leaves Conjecture V1.**
+
+* A proof has to show that the misses produced by the harmonic twist never fill a whole pattern $(z-B_r)/Q$. This is a non-alignment statement between the twist $p^tK'\tau$ and the subset sums of one block of units.
+* We found no tool for it. Counting (Lemma 3) is too weak, and the misses are too few to have the structure that additive-combinatorics results need.
+* The conjecture stands on 17 block-level cases and 9 window-length cases, with no exception.
