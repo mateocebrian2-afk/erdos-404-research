@@ -127,3 +127,31 @@ D′ trades the weighted decoupling of D for a pure counting problem about chara
 * Absolute-value Fourier bounds pay the factor $2^{p}$ per level that [OBSTRUCTION.md](OBSTRUCTION.md) describes.
 
 So any proof of D or D′ needs genuine arithmetic input on how often characters align at several levels at once.
+
+## 7. Larger primes: $p=17$ and $p=19$ (29 December 2026, afternoon)
+
+Part 2 needs only one prime. So we repeated §§1, 5 and 6 for $p=17$ and $p=19$. Logs: [logs/block_bounds_p17_p19.log](logs/block_bounds_p17_p19.log) and [logs/depth_independence_p17_p19.log](logs/depth_independence_p17_p19.log).
+
+**Lemma B for $p=17,19$ (proved, same method as §5).** Every full block satisfies $m_j(n_0)\le A_j(2/\pi)^p$, with:
+
+| $p$ | $A_1$ | $A_2$ | $A_3$ | $A_4$ | $A_{\ge5}$ (monotone bound $R_5$) | first block, $j\ge7$ |
+|---|---|---|---|---|---|---|
+| 17 | 0.2008 | 1.8156 | 1.6777 | 1.3352 | 3.1702 | $\le0.001223$ |
+| 19 | 0.1801 | 2.4958 | 1.6743 | 1.5654 | 5.7010 | $\le0.000497$ |
+
+The bound for $j\ge5$ is loose. At $j=5$ the term $t=0$ alone contributes $2^p/p^4$, which is $1.6$ for $p=17$ and $4.0$ for $p=19$. The next monotone bound, $R_6$, would cost about $p^{10}$ operations, which is too much here.
+
+**Exact sums, and the depth model.** The exact sums are $\sum_{k\le6}S_k(1,17)=0.002097$ and $\sum_{k\le6}S_k(1,19)=0.001159$. The ratio of exact $S_k$ to the independent-depth model lies in $[0.22,3.10]$ for $p=17$ and in $[0.25,1.82]$ for $p=19$ ($k\le6$). Pair correlations at precision $p^4$ and above are $0.96$–$1.02$.
+
+**Decoupling thresholds.** Take the exact $S_k$ for $k\le6$ and Lemma B, and assume D($C$) for every $k\ge7$. Then part 2 follows whenever $C$ is below:
+
+| $p$ | 13 | 17 | 19 |
+|---|---|---|---|
+| proved-constant threshold $C^{**}$ | 10.9 | 27.3 | 34.4 |
+| ideal threshold $\approx1/(p(2/\pi)^p)$ | 27 | 127 | 280 |
+| tolerance $K$ for D′ (independent model) | 2.3 | 6.3 | 10 |
+| limiting worst-fibre excess $\kappa_p$ | 0.0078 | 0.0015 | 0.00061 |
+
+For $p=19$ the proved threshold is held down by the loose $A_{\ge5}$. With the true block means it would approach the ideal value.
+
+**Assessment.** Larger primes weaken the missing statement a great deal. A crude decoupling, with a factor of 30 or more per level, would already settle part 2, while the data show a total excess of less than about 3 over all levels. But the obstruction itself is unchanged. Near-aligned lifts exist at every deep level for every $p$, so all bounds that take a supremum are stuck at about $1$ per level (§6). Moreover the exhaustive part of Lemma B costs about $p^{2j}$, so a larger $p$ makes the single-block bounds harder to prove, not easier. The gain is quantitative: the arithmetic input that a proof needs may now be very weak, a bound on near-alignment that is off by a large constant per level.

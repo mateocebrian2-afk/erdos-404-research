@@ -1,0 +1,24 @@
+p=17 j=1 classes=1  max m=9.30319e-05 (=0.2008 x (2/pi)^p) at n0=0 (v_p=1)   min m=9.30319e-05 (=0.2008 x) at n0=0
+p=17 j=2 classes=17  max m=0.000841344 (=1.8156 x (2/pi)^p) at n0=170 (v_p=1)   min m=0.000200965 (=0.4337 x) at n0=136
+p=17 j=3 classes=289  max m=0.000777442 (=1.6777 x (2/pi)^p) at n0=3536 (v_p=1)   min m=0.000325711 (=0.7029 x) at n0=986
+p=17 j=4 classes=4913  max m=0.000618732 (=1.3352 x (2/pi)^p) at n0=54978 (v_p=1)   min m=0.000378639 (=0.8171 x) at n0=41752
+p=17 j0=5 (mod p^4, 4913 classes): max_n0 R=3.170184 at n0=0  => m_j(n0) <= 3.1702 (2/pi)^p for all blocks, all j>=5
+p=17 j0=5 first block n=2..16: R=1.491420  => m_j <= 0.0017053 for all j>=5
+p=17 j0=6 first block n=2..16: R=1.088363  => m_j <= 0.00124444 for all j>=6
+p=17 j0=7 first block n=2..16: R=1.069844  => m_j <= 0.00122327 for all j>=7
+p=17 j0=8 first block n=2..16: R=1.068113  => m_j <= 0.00122129 for all j>=8
+p=17 j=4 level-0 block n=2..16 (15 elements)  m=0.00115935
+p=17 j=5 level-0 block n=2..16 (15 elements)  m=0.00116132
+p=17 j=6 level-0 block n=2..16 (15 elements)  m=0.00116203
+p=19 j=1 classes=1  max m=3.38331e-05 (=0.1801 x (2/pi)^p) at n0=0 (v_p=1)   min m=3.38331e-05 (=0.1801 x) at n0=0
+p=19 j=2 classes=19  max m=0.000468739 (=2.4958 x (2/pi)^p) at n0=19 (v_p=1)   min m=8.16893e-05 (=0.4350 x) at n0=171
+p=19 j=3 classes=361  max m=0.000314459 (=1.6743 x (2/pi)^p) at n0=1748 (v_p=1)   min m=0.000111422 (=0.5933 x) at n0=3420
+p=19 j=4 classes=6859  max m=0.000293993 (=1.5654 x (2/pi)^p) at n0=30628 (v_p=1)   min m=0.000158706 (=0.8450 x) at n0=65151
+p=19 j0=5 (mod p^4, 6859 classes): max_n0 R=5.700955 at n0=30628  => m_j(n0) <= 5.7010 (2/pi)^p for all blocks, all j>=5
+p=19 j0=5 first block n=2..18: R=2.061410  => m_j <= 0.000955271 for all j>=5
+p=19 j0=6 first block n=2..18: R=1.119910  => m_j <= 0.000518974 for all j>=6
+p=19 j0=7 first block n=2..18: R=1.072070  => m_j <= 0.000496804 for all j>=7
+p=19 j0=8 first block n=2..18: R=1.069398  => m_j <= 0.000495566 for all j>=8
+p=19 j=4 level-0 block n=2..18 (17 elements)  m=0.000475216
+p=19 j=5 level-0 block n=2..18 (17 elements)  m=0.000469866
+p=19 j=6 level-0 block n=2..18 (17 elements)  m=0.000470822
