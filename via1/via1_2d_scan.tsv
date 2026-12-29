@@ -1,0 +1,11 @@
+p	depth_t	shortest_w_with_2D_coverage	tried
+7	2	1	w=1:FULL
+7	3		w=3:missing 100600; w=4:missing 545622; w=5:missing 1233550; w=6:too big
+11	2	1	w=1:FULL
+11	3	2	w=1:missing 399; w=2:FULL
+11	4		w=2:missing 402916; w=3:missing 286; w=4:too big
+13	2	1	w=1:FULL
+13	3	2	w=1:missing 34; w=2:FULL
+13	4	3	w=2:missing 172; w=3:FULL
+13	5	3	w=2:missing 27368007; w=3:FULL
+13	6		w=3:too big
