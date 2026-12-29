@@ -379,7 +379,7 @@ W′ implies Conjecture W with the constant $\prod_{j\le j_0}c_j\cdot\exp\big(C\
 
 * at depth $2$ the same block gives about $1.15$;
 * at depth $4$ it gives about $0.98$, even after a gate of depth $4$, where $n_0\equiv0\pmod{13^4}$;
-* the windows across all twelve gates of depth $4$ stay below $1.41$.
+* the windows across all twelve gates of depth $4$ never exceed $1.42$; the largest, $1.411$, again has the post-gate block at depth $3$.
 
 **Second prime, $p=17$** ([logs/sis_windows_p17.log](logs/sis_windows_p17.log)). The same route uses exact windows for $7\le k\le60$ at depth $\le5$, which give $0.0379$; the exact $T^M_6(1,17)=1.1521$ and $\sum_{k\le7}S_k(1,17)=0.0020967$; and depth $\lfloor\beta\log_{17}k\rfloor$ for $k>60$. Part 2 for $p=17$ then follows if the majorant windows are within $A$ of the generic model:
 
