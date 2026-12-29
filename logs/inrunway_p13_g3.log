@@ -1,0 +1,312 @@
+g=3 w=2 c=1 t0=0 (block 0, r=0): PASS k=4
+g=3 w=2 c=1 t0=1 (block 0, r=1): PASS k=4
+g=3 w=2 c=1 t0=2 (block 0, r=2): PASS k=4
+g=3 w=2 c=1 t0=3 (block 0, r=3): PASS k=4
+g=3 w=2 c=1 t0=4 (block 0, r=4): PASS k=4
+g=3 w=2 c=1 t0=5 (block 0, r=5): PASS k=4
+g=3 w=2 c=1 t0=6 (block 0, r=6): PASS k=4
+g=3 w=2 c=1 t0=7 (block 0, r=7): PASS k=4
+g=3 w=2 c=1 t0=8 (block 0, r=8): PASS k=4
+g=3 w=2 c=1 t0=9 (block 0, r=9): FAIL best k=0
+g=3 w=2 c=1 t0=10 (block 0, r=10): FAIL best k=0
+g=3 w=2 c=1 t0=11 (block 0, r=11): PASS k=4
+g=3 w=2 c=1 t0=12 (block 0, r=12): FAIL best k=0
+g=3 w=2 c=1 t0=13 (block 1, r=0): PASS k=4
+g=3 w=2 c=1 t0=14 (block 1, r=1): FAIL best k=3
+g=3 w=2 c=1 t0=15 (block 1, r=2): FAIL best k=3
+g=3 w=2 c=1 t0=16 (block 1, r=3): FAIL best k=3
+g=3 w=2 c=1 t0=17 (block 1, r=4): FAIL best k=3
+g=3 w=2 c=1 t0=18 (block 1, r=5): FAIL best k=3
+g=3 w=2 c=1 t0=19 (block 1, r=6): FAIL best k=3
+g=3 w=2 c=1 t0=20 (block 1, r=7): FAIL best k=2
+g=3 w=2 c=1 t0=21 (block 1, r=8): FAIL best k=2
+g=3 w=2 c=1 t0=22 (block 1, r=9): FAIL best k=1
+g=3 w=2 c=1 t0=23 (block 1, r=10): FAIL best k=1
+g=3 w=2 c=1 t0=24 (block 1, r=11): PASS k=4
+g=3 w=2 c=1 t0=25 (block 1, r=12): FAIL best k=1
+g=3 w=2 c=2 t0=0 (block 0, r=0): PASS k=4
+g=3 w=2 c=2 t0=1 (block 0, r=1): PASS k=4
+g=3 w=2 c=2 t0=2 (block 0, r=2): PASS k=4
+g=3 w=2 c=2 t0=3 (block 0, r=3): PASS k=4
+g=3 w=2 c=2 t0=4 (block 0, r=4): PASS k=4
+g=3 w=2 c=2 t0=5 (block 0, r=5): PASS k=4
+g=3 w=2 c=2 t0=6 (block 0, r=6): PASS k=4
+g=3 w=2 c=2 t0=7 (block 0, r=7): PASS k=4
+g=3 w=2 c=2 t0=8 (block 0, r=8): PASS k=4
+g=3 w=2 c=2 t0=9 (block 0, r=9): FAIL best k=0
+g=3 w=2 c=2 t0=10 (block 0, r=10): FAIL best k=0
+g=3 w=2 c=2 t0=11 (block 0, r=11): PASS k=4
+g=3 w=2 c=2 t0=12 (block 0, r=12): FAIL best k=0
+g=3 w=2 c=2 t0=13 (block 1, r=0): PASS k=4
+g=3 w=2 c=2 t0=14 (block 1, r=1): FAIL best k=3
+g=3 w=2 c=2 t0=15 (block 1, r=2): FAIL best k=3
+g=3 w=2 c=2 t0=16 (block 1, r=3): FAIL best k=3
+g=3 w=2 c=2 t0=17 (block 1, r=4): FAIL best k=3
+g=3 w=2 c=2 t0=18 (block 1, r=5): FAIL best k=3
+g=3 w=2 c=2 t0=19 (block 1, r=6): FAIL best k=3
+g=3 w=2 c=2 t0=20 (block 1, r=7): FAIL best k=2
+g=3 w=2 c=2 t0=21 (block 1, r=8): FAIL best k=2
+g=3 w=2 c=2 t0=22 (block 1, r=9): FAIL best k=1
+g=3 w=2 c=2 t0=23 (block 1, r=10): FAIL best k=1
+g=3 w=2 c=2 t0=24 (block 1, r=11): PASS k=4
+g=3 w=2 c=2 t0=25 (block 1, r=12): FAIL best k=1
+g=3 w=2 c=3 t0=0 (block 0, r=0): PASS k=4
+g=3 w=2 c=3 t0=1 (block 0, r=1): PASS k=4
+g=3 w=2 c=3 t0=2 (block 0, r=2): PASS k=4
+g=3 w=2 c=3 t0=3 (block 0, r=3): PASS k=4
+g=3 w=2 c=3 t0=4 (block 0, r=4): PASS k=4
+g=3 w=2 c=3 t0=5 (block 0, r=5): PASS k=4
+g=3 w=2 c=3 t0=6 (block 0, r=6): PASS k=4
+g=3 w=2 c=3 t0=7 (block 0, r=7): PASS k=4
+g=3 w=2 c=3 t0=8 (block 0, r=8): PASS k=4
+g=3 w=2 c=3 t0=9 (block 0, r=9): FAIL best k=0
+g=3 w=2 c=3 t0=10 (block 0, r=10): FAIL best k=0
+g=3 w=2 c=3 t0=11 (block 0, r=11): PASS k=4
+g=3 w=2 c=3 t0=12 (block 0, r=12): FAIL best k=0
+g=3 w=2 c=3 t0=13 (block 1, r=0): PASS k=4
+g=3 w=2 c=3 t0=14 (block 1, r=1): FAIL best k=3
+g=3 w=2 c=3 t0=15 (block 1, r=2): FAIL best k=3
+g=3 w=2 c=3 t0=16 (block 1, r=3): FAIL best k=3
+g=3 w=2 c=3 t0=17 (block 1, r=4): FAIL best k=3
+g=3 w=2 c=3 t0=18 (block 1, r=5): FAIL best k=3
+g=3 w=2 c=3 t0=19 (block 1, r=6): FAIL best k=3
+g=3 w=2 c=3 t0=20 (block 1, r=7): FAIL best k=2
+g=3 w=2 c=3 t0=21 (block 1, r=8): FAIL best k=2
+g=3 w=2 c=3 t0=22 (block 1, r=9): FAIL best k=1
+g=3 w=2 c=3 t0=23 (block 1, r=10): FAIL best k=1
+g=3 w=2 c=3 t0=24 (block 1, r=11): PASS k=4
+g=3 w=2 c=3 t0=25 (block 1, r=12): FAIL best k=1
+g=3 w=2 c=4 t0=0 (block 0, r=0): PASS k=4
+g=3 w=2 c=4 t0=1 (block 0, r=1): PASS k=4
+g=3 w=2 c=4 t0=2 (block 0, r=2): PASS k=4
+g=3 w=2 c=4 t0=3 (block 0, r=3): PASS k=4
+g=3 w=2 c=4 t0=4 (block 0, r=4): PASS k=4
+g=3 w=2 c=4 t0=5 (block 0, r=5): PASS k=4
+g=3 w=2 c=4 t0=6 (block 0, r=6): PASS k=4
+g=3 w=2 c=4 t0=7 (block 0, r=7): PASS k=4
+g=3 w=2 c=4 t0=8 (block 0, r=8): PASS k=4
+g=3 w=2 c=4 t0=9 (block 0, r=9): FAIL best k=0
+g=3 w=2 c=4 t0=10 (block 0, r=10): FAIL best k=0
+g=3 w=2 c=4 t0=11 (block 0, r=11): PASS k=4
+g=3 w=2 c=4 t0=12 (block 0, r=12): FAIL best k=0
+g=3 w=2 c=4 t0=13 (block 1, r=0): PASS k=4
+g=3 w=2 c=4 t0=14 (block 1, r=1): FAIL best k=3
+g=3 w=2 c=4 t0=15 (block 1, r=2): FAIL best k=3
+g=3 w=2 c=4 t0=16 (block 1, r=3): FAIL best k=3
+g=3 w=2 c=4 t0=17 (block 1, r=4): FAIL best k=3
+g=3 w=2 c=4 t0=18 (block 1, r=5): FAIL best k=3
+g=3 w=2 c=4 t0=19 (block 1, r=6): FAIL best k=3
+g=3 w=2 c=4 t0=20 (block 1, r=7): FAIL best k=2
+g=3 w=2 c=4 t0=21 (block 1, r=8): FAIL best k=2
+g=3 w=2 c=4 t0=22 (block 1, r=9): FAIL best k=1
+g=3 w=2 c=4 t0=23 (block 1, r=10): FAIL best k=1
+g=3 w=2 c=4 t0=24 (block 1, r=11): PASS k=4
+g=3 w=2 c=4 t0=25 (block 1, r=12): FAIL best k=1
+g=3 w=2 c=5 t0=0 (block 0, r=0): PASS k=4
+g=3 w=2 c=5 t0=1 (block 0, r=1): PASS k=4
+g=3 w=2 c=5 t0=2 (block 0, r=2): PASS k=4
+g=3 w=2 c=5 t0=3 (block 0, r=3): PASS k=4
+g=3 w=2 c=5 t0=4 (block 0, r=4): PASS k=4
+g=3 w=2 c=5 t0=5 (block 0, r=5): PASS k=4
+g=3 w=2 c=5 t0=6 (block 0, r=6): PASS k=4
+g=3 w=2 c=5 t0=7 (block 0, r=7): PASS k=4
+g=3 w=2 c=5 t0=8 (block 0, r=8): PASS k=4
+g=3 w=2 c=5 t0=9 (block 0, r=9): FAIL best k=0
+g=3 w=2 c=5 t0=10 (block 0, r=10): FAIL best k=0
+g=3 w=2 c=5 t0=11 (block 0, r=11): PASS k=4
+g=3 w=2 c=5 t0=12 (block 0, r=12): FAIL best k=0
+g=3 w=2 c=5 t0=13 (block 1, r=0): PASS k=4
+g=3 w=2 c=5 t0=14 (block 1, r=1): FAIL best k=3
+g=3 w=2 c=5 t0=15 (block 1, r=2): FAIL best k=3
+g=3 w=2 c=5 t0=16 (block 1, r=3): FAIL best k=3
+g=3 w=2 c=5 t0=17 (block 1, r=4): FAIL best k=3
+g=3 w=2 c=5 t0=18 (block 1, r=5): FAIL best k=3
+g=3 w=2 c=5 t0=19 (block 1, r=6): FAIL best k=3
+g=3 w=2 c=5 t0=20 (block 1, r=7): FAIL best k=2
+g=3 w=2 c=5 t0=21 (block 1, r=8): FAIL best k=2
+g=3 w=2 c=5 t0=22 (block 1, r=9): FAIL best k=1
+g=3 w=2 c=5 t0=23 (block 1, r=10): FAIL best k=1
+g=3 w=2 c=5 t0=24 (block 1, r=11): PASS k=4
+g=3 w=2 c=5 t0=25 (block 1, r=12): FAIL best k=1
+g=3 w=2 c=6 t0=0 (block 0, r=0): PASS k=4
+g=3 w=2 c=6 t0=1 (block 0, r=1): PASS k=4
+g=3 w=2 c=6 t0=2 (block 0, r=2): PASS k=4
+g=3 w=2 c=6 t0=3 (block 0, r=3): PASS k=4
+g=3 w=2 c=6 t0=4 (block 0, r=4): PASS k=4
+g=3 w=2 c=6 t0=5 (block 0, r=5): PASS k=4
+g=3 w=2 c=6 t0=6 (block 0, r=6): PASS k=4
+g=3 w=2 c=6 t0=7 (block 0, r=7): PASS k=4
+g=3 w=2 c=6 t0=8 (block 0, r=8): PASS k=4
+g=3 w=2 c=6 t0=9 (block 0, r=9): FAIL best k=0
+g=3 w=2 c=6 t0=10 (block 0, r=10): FAIL best k=0
+g=3 w=2 c=6 t0=11 (block 0, r=11): PASS k=4
+g=3 w=2 c=6 t0=12 (block 0, r=12): FAIL best k=0
+g=3 w=2 c=6 t0=13 (block 1, r=0): PASS k=4
+g=3 w=2 c=6 t0=14 (block 1, r=1): FAIL best k=3
+g=3 w=2 c=6 t0=15 (block 1, r=2): FAIL best k=3
+g=3 w=2 c=6 t0=16 (block 1, r=3): FAIL best k=3
+g=3 w=2 c=6 t0=17 (block 1, r=4): FAIL best k=3
+g=3 w=2 c=6 t0=18 (block 1, r=5): FAIL best k=3
+g=3 w=2 c=6 t0=19 (block 1, r=6): FAIL best k=3
+g=3 w=2 c=6 t0=20 (block 1, r=7): FAIL best k=2
+g=3 w=2 c=6 t0=21 (block 1, r=8): FAIL best k=2
+g=3 w=2 c=6 t0=22 (block 1, r=9): FAIL best k=1
+g=3 w=2 c=6 t0=23 (block 1, r=10): FAIL best k=1
+g=3 w=2 c=6 t0=24 (block 1, r=11): PASS k=4
+g=3 w=2 c=6 t0=25 (block 1, r=12): FAIL best k=1
+g=3 w=2 c=7 t0=0 (block 0, r=0): PASS k=4
+g=3 w=2 c=7 t0=1 (block 0, r=1): PASS k=4
+g=3 w=2 c=7 t0=2 (block 0, r=2): PASS k=4
+g=3 w=2 c=7 t0=3 (block 0, r=3): PASS k=4
+g=3 w=2 c=7 t0=4 (block 0, r=4): PASS k=4
+g=3 w=2 c=7 t0=5 (block 0, r=5): PASS k=4
+g=3 w=2 c=7 t0=6 (block 0, r=6): PASS k=4
+g=3 w=2 c=7 t0=7 (block 0, r=7): PASS k=4
+g=3 w=2 c=7 t0=8 (block 0, r=8): PASS k=4
+g=3 w=2 c=7 t0=9 (block 0, r=9): FAIL best k=0
+g=3 w=2 c=7 t0=10 (block 0, r=10): FAIL best k=0
+g=3 w=2 c=7 t0=11 (block 0, r=11): PASS k=4
+g=3 w=2 c=7 t0=12 (block 0, r=12): FAIL best k=0
+g=3 w=2 c=7 t0=13 (block 1, r=0): PASS k=4
+g=3 w=2 c=7 t0=14 (block 1, r=1): FAIL best k=3
+g=3 w=2 c=7 t0=15 (block 1, r=2): FAIL best k=3
+g=3 w=2 c=7 t0=16 (block 1, r=3): FAIL best k=3
+g=3 w=2 c=7 t0=17 (block 1, r=4): FAIL best k=3
+g=3 w=2 c=7 t0=18 (block 1, r=5): FAIL best k=3
+g=3 w=2 c=7 t0=19 (block 1, r=6): FAIL best k=3
+g=3 w=2 c=7 t0=20 (block 1, r=7): FAIL best k=2
+g=3 w=2 c=7 t0=21 (block 1, r=8): FAIL best k=2
+g=3 w=2 c=7 t0=22 (block 1, r=9): FAIL best k=1
+g=3 w=2 c=7 t0=23 (block 1, r=10): FAIL best k=1
+g=3 w=2 c=7 t0=24 (block 1, r=11): PASS k=4
+g=3 w=2 c=7 t0=25 (block 1, r=12): FAIL best k=1
+g=3 w=2 c=8 t0=0 (block 0, r=0): PASS k=4
+g=3 w=2 c=8 t0=1 (block 0, r=1): PASS k=4
+g=3 w=2 c=8 t0=2 (block 0, r=2): PASS k=4
+g=3 w=2 c=8 t0=3 (block 0, r=3): PASS k=4
+g=3 w=2 c=8 t0=4 (block 0, r=4): PASS k=4
+g=3 w=2 c=8 t0=5 (block 0, r=5): PASS k=4
+g=3 w=2 c=8 t0=6 (block 0, r=6): PASS k=4
+g=3 w=2 c=8 t0=7 (block 0, r=7): PASS k=4
+g=3 w=2 c=8 t0=8 (block 0, r=8): PASS k=4
+g=3 w=2 c=8 t0=9 (block 0, r=9): FAIL best k=0
+g=3 w=2 c=8 t0=10 (block 0, r=10): FAIL best k=0
+g=3 w=2 c=8 t0=11 (block 0, r=11): PASS k=4
+g=3 w=2 c=8 t0=12 (block 0, r=12): FAIL best k=0
+g=3 w=2 c=8 t0=13 (block 1, r=0): PASS k=4
+g=3 w=2 c=8 t0=14 (block 1, r=1): FAIL best k=3
+g=3 w=2 c=8 t0=15 (block 1, r=2): FAIL best k=3
+g=3 w=2 c=8 t0=16 (block 1, r=3): FAIL best k=3
+g=3 w=2 c=8 t0=17 (block 1, r=4): FAIL best k=3
+g=3 w=2 c=8 t0=18 (block 1, r=5): FAIL best k=3
+g=3 w=2 c=8 t0=19 (block 1, r=6): FAIL best k=3
+g=3 w=2 c=8 t0=20 (block 1, r=7): FAIL best k=2
+g=3 w=2 c=8 t0=21 (block 1, r=8): FAIL best k=2
+g=3 w=2 c=8 t0=22 (block 1, r=9): FAIL best k=1
+g=3 w=2 c=8 t0=23 (block 1, r=10): FAIL best k=1
+g=3 w=2 c=8 t0=24 (block 1, r=11): PASS k=4
+g=3 w=2 c=8 t0=25 (block 1, r=12): FAIL best k=1
+g=3 w=2 c=9 t0=0 (block 0, r=0): PASS k=4
+g=3 w=2 c=9 t0=1 (block 0, r=1): PASS k=4
+g=3 w=2 c=9 t0=2 (block 0, r=2): PASS k=4
+g=3 w=2 c=9 t0=3 (block 0, r=3): PASS k=4
+g=3 w=2 c=9 t0=4 (block 0, r=4): PASS k=4
+g=3 w=2 c=9 t0=5 (block 0, r=5): PASS k=4
+g=3 w=2 c=9 t0=6 (block 0, r=6): PASS k=4
+g=3 w=2 c=9 t0=7 (block 0, r=7): PASS k=4
+g=3 w=2 c=9 t0=8 (block 0, r=8): PASS k=4
+g=3 w=2 c=9 t0=9 (block 0, r=9): FAIL best k=0
+g=3 w=2 c=9 t0=10 (block 0, r=10): FAIL best k=0
+g=3 w=2 c=9 t0=11 (block 0, r=11): PASS k=4
+g=3 w=2 c=9 t0=12 (block 0, r=12): FAIL best k=0
+g=3 w=2 c=9 t0=13 (block 1, r=0): PASS k=4
+g=3 w=2 c=9 t0=14 (block 1, r=1): FAIL best k=3
+g=3 w=2 c=9 t0=15 (block 1, r=2): FAIL best k=3
+g=3 w=2 c=9 t0=16 (block 1, r=3): FAIL best k=3
+g=3 w=2 c=9 t0=17 (block 1, r=4): FAIL best k=3
+g=3 w=2 c=9 t0=18 (block 1, r=5): FAIL best k=3
+g=3 w=2 c=9 t0=19 (block 1, r=6): FAIL best k=3
+g=3 w=2 c=9 t0=20 (block 1, r=7): FAIL best k=2
+g=3 w=2 c=9 t0=21 (block 1, r=8): FAIL best k=2
+g=3 w=2 c=9 t0=22 (block 1, r=9): FAIL best k=1
+g=3 w=2 c=9 t0=23 (block 1, r=10): FAIL best k=1
+g=3 w=2 c=9 t0=24 (block 1, r=11): PASS k=4
+g=3 w=2 c=9 t0=25 (block 1, r=12): FAIL best k=1
+g=3 w=2 c=10 t0=0 (block 0, r=0): PASS k=4
+g=3 w=2 c=10 t0=1 (block 0, r=1): PASS k=4
+g=3 w=2 c=10 t0=2 (block 0, r=2): PASS k=4
+g=3 w=2 c=10 t0=3 (block 0, r=3): PASS k=4
+g=3 w=2 c=10 t0=4 (block 0, r=4): PASS k=4
+g=3 w=2 c=10 t0=5 (block 0, r=5): PASS k=4
+g=3 w=2 c=10 t0=6 (block 0, r=6): PASS k=4
+g=3 w=2 c=10 t0=7 (block 0, r=7): PASS k=4
+g=3 w=2 c=10 t0=8 (block 0, r=8): PASS k=4
+g=3 w=2 c=10 t0=9 (block 0, r=9): FAIL best k=0
+g=3 w=2 c=10 t0=10 (block 0, r=10): FAIL best k=0
+g=3 w=2 c=10 t0=11 (block 0, r=11): PASS k=4
+g=3 w=2 c=10 t0=12 (block 0, r=12): FAIL best k=0
+g=3 w=2 c=10 t0=13 (block 1, r=0): PASS k=4
+g=3 w=2 c=10 t0=14 (block 1, r=1): FAIL best k=3
+g=3 w=2 c=10 t0=15 (block 1, r=2): FAIL best k=3
+g=3 w=2 c=10 t0=16 (block 1, r=3): FAIL best k=3
+g=3 w=2 c=10 t0=17 (block 1, r=4): FAIL best k=3
+g=3 w=2 c=10 t0=18 (block 1, r=5): FAIL best k=3
+g=3 w=2 c=10 t0=19 (block 1, r=6): FAIL best k=3
+g=3 w=2 c=10 t0=20 (block 1, r=7): FAIL best k=2
+g=3 w=2 c=10 t0=21 (block 1, r=8): FAIL best k=2
+g=3 w=2 c=10 t0=22 (block 1, r=9): FAIL best k=1
+g=3 w=2 c=10 t0=23 (block 1, r=10): FAIL best k=1
+g=3 w=2 c=10 t0=24 (block 1, r=11): PASS k=4
+g=3 w=2 c=10 t0=25 (block 1, r=12): FAIL best k=1
+g=3 w=2 c=11 t0=0 (block 0, r=0): PASS k=4
+g=3 w=2 c=11 t0=1 (block 0, r=1): PASS k=4
+g=3 w=2 c=11 t0=2 (block 0, r=2): PASS k=4
+g=3 w=2 c=11 t0=3 (block 0, r=3): PASS k=4
+g=3 w=2 c=11 t0=4 (block 0, r=4): PASS k=4
+g=3 w=2 c=11 t0=5 (block 0, r=5): PASS k=4
+g=3 w=2 c=11 t0=6 (block 0, r=6): PASS k=4
+g=3 w=2 c=11 t0=7 (block 0, r=7): PASS k=4
+g=3 w=2 c=11 t0=8 (block 0, r=8): PASS k=4
+g=3 w=2 c=11 t0=9 (block 0, r=9): FAIL best k=0
+g=3 w=2 c=11 t0=10 (block 0, r=10): FAIL best k=0
+g=3 w=2 c=11 t0=11 (block 0, r=11): PASS k=4
+g=3 w=2 c=11 t0=12 (block 0, r=12): FAIL best k=0
+g=3 w=2 c=11 t0=13 (block 1, r=0): PASS k=4
+g=3 w=2 c=11 t0=14 (block 1, r=1): FAIL best k=3
+g=3 w=2 c=11 t0=15 (block 1, r=2): FAIL best k=3
+g=3 w=2 c=11 t0=16 (block 1, r=3): FAIL best k=3
+g=3 w=2 c=11 t0=17 (block 1, r=4): FAIL best k=3
+g=3 w=2 c=11 t0=18 (block 1, r=5): FAIL best k=3
+g=3 w=2 c=11 t0=19 (block 1, r=6): FAIL best k=3
+g=3 w=2 c=11 t0=20 (block 1, r=7): FAIL best k=2
+g=3 w=2 c=11 t0=21 (block 1, r=8): FAIL best k=2
+g=3 w=2 c=11 t0=22 (block 1, r=9): FAIL best k=1
+g=3 w=2 c=11 t0=23 (block 1, r=10): FAIL best k=1
+g=3 w=2 c=11 t0=24 (block 1, r=11): PASS k=4
+g=3 w=2 c=11 t0=25 (block 1, r=12): FAIL best k=1
+g=3 w=2 c=12 t0=0 (block 0, r=0): PASS k=4
+g=3 w=2 c=12 t0=1 (block 0, r=1): PASS k=4
+g=3 w=2 c=12 t0=2 (block 0, r=2): PASS k=4
+g=3 w=2 c=12 t0=3 (block 0, r=3): PASS k=4
+g=3 w=2 c=12 t0=4 (block 0, r=4): PASS k=4
+g=3 w=2 c=12 t0=5 (block 0, r=5): PASS k=4
+g=3 w=2 c=12 t0=6 (block 0, r=6): PASS k=4
+g=3 w=2 c=12 t0=7 (block 0, r=7): PASS k=4
+g=3 w=2 c=12 t0=8 (block 0, r=8): PASS k=4
+g=3 w=2 c=12 t0=9 (block 0, r=9): FAIL best k=0
+g=3 w=2 c=12 t0=10 (block 0, r=10): FAIL best k=0
+g=3 w=2 c=12 t0=11 (block 0, r=11): PASS k=4
+g=3 w=2 c=12 t0=12 (block 0, r=12): FAIL best k=0
+g=3 w=2 c=12 t0=13 (block 1, r=0): PASS k=4
+g=3 w=2 c=12 t0=14 (block 1, r=1): FAIL best k=3
+g=3 w=2 c=12 t0=15 (block 1, r=2): FAIL best k=3
+g=3 w=2 c=12 t0=16 (block 1, r=3): FAIL best k=3
+g=3 w=2 c=12 t0=17 (block 1, r=4): FAIL best k=3
+g=3 w=2 c=12 t0=18 (block 1, r=5): FAIL best k=3
+g=3 w=2 c=12 t0=19 (block 1, r=6): FAIL best k=3
+g=3 w=2 c=12 t0=20 (block 1, r=7): FAIL best k=2
+g=3 w=2 c=12 t0=21 (block 1, r=8): FAIL best k=2
+g=3 w=2 c=12 t0=22 (block 1, r=9): FAIL best k=1
+g=3 w=2 c=12 t0=23 (block 1, r=10): FAIL best k=1
+g=3 w=2 c=12 t0=24 (block 1, r=11): PASS k=4
+g=3 w=2 c=12 t0=25 (block 1, r=12): FAIL best k=1

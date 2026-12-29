@@ -53,6 +53,36 @@ A set with this valuation is on track at $D^*-26$ and $D^*-13$, since $7\ge2$. $
 * If the first gate is passed, Corollary 3 applies. The condition $a\notin E$ gives the hypothesis on $N_0$, and also $N_0\le D^*-39$.
 * If it is not passed, Fact 0 shows that $M(a,13)$ equals the best valuation reachable below $N_0$. That is $v(a!)$ plus the gain in the table. $\square$
 
+**Corollary 5 (all starting points outside the multiples of $13^8$).** *(29 December 2026.)* Let $Z_8=\bigcup_{v(D)\ge8}[D-39,D)$, a set of density $39/13^8<5\cdot10^{-8}$. For every $a\notin Z_8$, exactly one of the following holds, and finite tables decide which:
+
+* $f(a,13)=v(a!)+\gamma$ with an explicit $\gamma\in\{0,1,\dots,8\}$;
+* $f(a,13)\ge v(D^*!)-v(D^*)+7>6.7\cdot10^7$, where $D^*$ is the least multiple of $13^8$ above $a$.
+
+The first case has density $0.2455$ and the second $0.7545$. No value lies between $v(a!)+8$ and $6.7\cdot10^7$.
+
+*Proof.* If $a$ is not in a runway, that is $a<D-13w(v(D))$ for the first deep gate $D$ above $a$, this is Corollary 4. Note that the deep gates of depth $\le2$ have $w=1$, so the depth-2 column there is the case $g=2$ below.
+
+Otherwise $a=L+t_0$ lies in the runway $[L,D)$, $L=D-13w$, of a gate of depth $g\in\{2,\dots,7\}$.
+
+* Every admissible set contains $a$, and any other element below $D$ lies in $(a,D)$.
+* By Fact 0, $f(a,13)\ge v(D!)$ if and only if $E_{t_0}+\sum_{t\in X}E_t\equiv0\pmod{13^M}$ for some $X\subset(t_0,13w)$, where $E_t=(L+t)!/L!$.
+* If it fails, $f(a,13)=v(L!)+k$, where $k<M$ is the largest exponent for which the congruence modulo $13^k$ is solvable.
+
+[runway/inrunway.c](runway/inrunway.c) decides this exhaustively, by meet in the middle over all subsets $X$. It covers every position $t_0$ and every configuration $c \bmod 13^{w-1}$ with $13\nmid c$. If the congruence holds, $S$ is on track at the deep gate $D$, and Corollary 3 applies from $N_0=D$. If it fails, $\gamma=k-i_0$, where $i_0$ is the block of $a$, since $v(a!)=v(L!)+i_0$.
+
+| depth of the gate | starting points tested | pass | fail | gains $\gamma$ on failure |
+|---|---|---|---|---|
+| 2 | 13 | 8 | 5 | 0 to 1 |
+| 3 | 312 | 144 | 168 | 0 to 2 |
+| 4 | 312 | 102 | 210 | 0 to 4 |
+| 5 | 6084 | 2340 | 3744 | 0 to 5 |
+| 6 | 6084 | 1665 | 4419 | 0 to 7 |
+| 7 | 6084 | 1055 | 5029 | 0 to 8 |
+
+Logs: [logs/inrunway_p13_g3.log](logs/inrunway_p13_g3.log) to [g7](logs/inrunway_p13_g7.log). The density comes from weighting each kind of block by its frequency among 169 consecutive blocks. $\square$
+
+*Check against the exhaustive solver.* At $D=13^3$ the predictions for $a=2171+t_0$ agree with [exactM.py](exactM.py). The passing positions $t_0=0,5,13$ give $f\ge184$. The failing positions give exactly $179,182,181,180,180$ for $t_0=9,17,20,22,25$.
+
 **For $a=1$.** Here $D^*=13^8$ and $v(13^8!)=(13^8-1)/12=67\,977\,560$, so
 $$f(1,13)=M(1,13)\ \ge\ 67\,977\,559 .$$
 

@@ -37,7 +37,7 @@ The split is sharp. Every value is either small, at most a few units above $v(a!
 
 **$p=2$, $1\le a\le40$.** Exact values (a:M):
 1:0 2:254 3:1 4:6 5:3 6:133 7:4 8:13 9:7 10:14 11:8 12:13 13:10 14:1533 15:11 16:548 17:15 18:61 19:16 20:21 21:18 22:30 23:19 24:61 25:22 26:29 27:23 28:28 29:25 30:126 31:26 32:37 33:31 35:32 36:37 37:34 38:828 39:35 40:45.
-Open: $M(34,2)\ge2000$ (explicit set).
+~~Open: $M(34,2)\ge2000$.~~ *Resolved 29 December 2026:* $M(34,2)=18\,444$ exactly, with a witness set of 9216 factorials checked in exact arithmetic. All $a\le20000$ are in [P2.md](P2.md).
 
 The values $f(1..5,2)=0,254,1,6,3$ agree with Lin and the forum. $M(14,2)=1533$, $M(16,2)=548$ and $M(38,2)=828$ were each confirmed by two independent exhaustive searches ([exact_dfs.py](exact_dfs.py) and the breadth-first search). For $p=2$ the values scatter over a wide range, as expected in the critical case of the branching heuristic.
 
