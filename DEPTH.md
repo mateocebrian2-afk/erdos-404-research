@@ -155,3 +155,20 @@ The bound for $j\ge5$ is loose. At $j=5$ the term $t=0$ alone contributes $2^p/p
 For $p=19$ the proved threshold is held down by the loose $A_{\ge5}$. With the true block means it would approach the ideal value.
 
 **Assessment.** Larger primes weaken the missing statement a great deal. A crude decoupling, with a factor of 30 or more per level, would already settle part 2, while the data show a total excess of less than about 3 over all levels. But the obstruction itself is unchanged. Near-aligned lifts exist at every deep level for every $p$, so all bounds that take a supremum are stuck at about $1$ per level (§6). Moreover the exhaustive part of Lemma B costs about $p^{2j}$, so a larger $p$ makes the single-block bounds harder to prove, not easier. The gain is quantitative: the arithmetic input that a proof needs may now be very weak, a bound on near-alignment that is off by a large constant per level.
+
+
+**Update: tightened bounds for $p=19$.** A branch-and-bound refinement uses the fact that the monotone bound decreases separately for each block start. It gives, for every block and every precision:
+
+| $j$ | 1 | 2 | 3 | 4 | 5 | 6 | $\ge7$ |
+|---|---|---|---|---|---|---|---|
+| $A_j$ for $p=19$ | 0.1801 | 2.4958 | 1.6743 | 1.5654 | 1.5323 | 1.5365 | 1.7400 |
+
+How these were obtained:
+
+* $A_5$ is the exact maximum of the block mean over all $130\,321$ block starts mod $19^5$.
+* $R_6$ was computed for all of them: the maximum is $1.9342$, and only 8 starts exceed $1.5$.
+* For the 152 children of those 8 starts, $R_7$ and the exact precision-$19^6$ means give $A_6$ and $A_{\ge7}$.
+
+Details: [logs/block_refinement_p19.log](logs/block_refinement_p19.log); programs: [fourier/refine2.c](fourier/refine2.c), [fourier/refine_list.c](fourier/refine_list.c).
+
+**The threshold for $p=19$ rises from $34.4$ to $C^{**}=102.7$.** If every deep block mean were exactly $(2/\pi)^{19}$, the ceiling of this method would be $153$; with every $A_j=1$ it would be $164$. The value of about 280 in the table above, $1/(p(2/\pi)^p)$, is only the threshold for decay level by level. It ignores the requirement $\sum_kS_k<1$, the gates and the first block. So Part 2 for $p=19$ now follows from decoupling with a constant of up to 102.7 per level.

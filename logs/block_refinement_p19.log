@@ -1,0 +1,16 @@
+p = 19, branch-and-bound refinement of block-mean bounds (DEPTH.md §7).
+Programs: fourier/refine.c (R_j for all classes), fourier/refine2.c (R_{j+1} and exact m_j per class, chunked), fourier/refine_list.c (same, for a list).
+Float table {G, |cos|}, double accumulation; float and double programs agree to 9 digits on the test class n0 = 0.
+R_5 for all 6859 classes mod 19^4: all exceed 4.02 (term t = 0 alone is 2^19/19^4), max 5.7010 (n0 = 30628).
+R_6 and exact m_5 for all 130321 classes mod 19^5 (logs/r6_p19_all.txt.gz, columns n0 R_6 m_5/(2/pi)^19):
+   max R_6 = 1.934194 (n0 = 1011921);  max m_5/(2/pi)^19 = 1.532263 (n0 = 1011921).
+   8 classes have R_6 > 1.5: 0 133133 1011921 1238268 1464159 2342947 2438593 2476080.
+R_7 and exact m_6 for their 152 children mod 19^6 (logs/r7_p19_refined.txt):
+   max R_7 = 1.740007 (n0 = 33201208);  max m_6/(2/pi)^19 = 1.536451 (n0 = 33201208).
+Consequences, for every block and every precision:
+   A_5 = 1.5323 (exact maximum);  A_6 = max(1.5, 1.5365) = 1.5365;  A_{>=7} = max(1.5, 1.7400) = 1.7400.
+Decoupling threshold for p = 19 (sum_k S_k(1,19) < 1 under D(C)):
+   with A_{>=5} = 5.7010 (before):      C** = 34.4
+   with A_5 = 1.5323, A_{>=6} = 1.9342: C** = 93.9
+   with A_5, A_6, A_{>=7} as above:     C** = 102.7
+   ceiling of this method if every deep block mean were exactly (2/pi)^19: 153.0;  if all A_j = 1: 164.4.
