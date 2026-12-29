@@ -1,6 +1,6 @@
 # Erdős #404 for p = 13: every gate of depth at most 7 is transparent
 
-*28 December 2026.* Throughout, $p=13$ and $v=v_{13}$. The statements below are proved. The proof is a finite computation, done in exact arithmetic and checked by independent programs. It does **not** solve the problem. It moves every possible obstruction for $p=13$ to the multiples of $13^8$, and it gives $f(1,13)\ge67\,977\,559$.
+*28 December 2026.* **Credit:** this is T. Tao's block-lemma programme (forum, 29 Sep 2025). N. Durfee carried it out first, with $\mathrm{Cov}$ certified for depths $\le7$ at $p=13$ in October 2026 and larger bounds since; see [PRIOR_WORK.md](PRIOR_WORK.md). Throughout, $p=13$ and $v=v_{13}$. The statements below are proved. The proof is a finite computation, done in exact arithmetic and checked by independent programs. It does **not** solve the problem. It moves every possible obstruction for $p=13$ to the multiples of $13^8$, and it gives $f(1,13)\ge67\,977\,559$.
 
 ## 1. Setting
 
