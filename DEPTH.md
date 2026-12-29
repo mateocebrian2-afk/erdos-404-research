@@ -89,3 +89,41 @@ The relation sets are nested and every weight is positive, so $R_{j+1}(n_0)\le R
 *Proof.* Take the computed $S_k$ for $k\le7$, whose sum is $0.0154$ ([FOURIER.md](FOURIER.md)). For $k\ge8$, bound each level by $p\,C$ times its bound from Lemma B, and each gate by $p\,C$. Sum over $k$ ([logs/decoupling_threshold.log](logs/decoupling_threshold.log)); with $C=8$ the total is at most $0.0221$. Then apply Theorem 1 of [FOURIER.md](FOURIER.md). ∎
 
 So the whole difficulty for $p=13$ is now concentrated in Conjecture D: one decoupling inequality between the 13-adic levels, with a constant of up to $10.9$ per level allowed. The data show a total excess of at most $5.8$ over all levels together.
+
+## 6. An unweighted form of the missing step (29 December 2026, afternoon)
+
+**Truncation inequality (proved).** Every block value satisfies $0\le\beta_v\le1$. So, for any $\tau\in(0,1)$, we have pointwise $\beta_v\le\tau+\mathbf 1_{A_v}$, with $A_v=\{\beta_v>\tau\}$. Hence
+$$S_k\le B_k(\tau):=\varphi(p^k)\,\mathbb E\Big[\prod_v(\tau+\mathbf 1_{A_v})\Big]=\sum_{T}\tau^{L-|T|}\,N_T,$$
+where $L$ is the number of levels and $N_T$ is the number of units $w$ with $\beta_v(w)>\tau$ for every level $v\in T$. Gates count as levels with $\beta_v\equiv1$.
+
+The right-hand side contains no weights: only the numbers of characters lying in intersections of superlevel sets. If those superlevel events were independent, with $\mu_v=\mathbb P(A_v)$, the bound would be $\varphi(p^k)\prod_v(\tau+\mu_v)$. It decays as soon as $\tau+\mu_v<1/p$ on average. Write $\mu(\tau)=\mathbb P(\beta_v>\tau)$ for a single full block with independent uniform phases, estimated by Monte Carlo with $4\cdot10^6$ samples. Then:
+
+| $p$ | 11 | 13 | 17 | 19 | 23 | 29 | 31 |
+|---|---|---|---|---|---|---|---|
+| $p\cdot\min_\tau(\tau+\mu(\tau))$ | 0.886 | 0.639 | 0.311 | 0.214 | 0.097 | 0.029 | 0.019 |
+
+For $p=13$ the optimum is $\tau=0.0277$, with $\mu=0.0215$. The tolerated excess of the joint counts over independence is a factor $K\approx2.3$ per level for $p=13$, about $10$ for $p=19$ and about $80$ for $p=29$.
+
+**Exact check for $p=13$.** See [fourier/trunc.c](fourier/trunc.c) and [logs/truncation_test_p13.log](logs/truncation_test_p13.log). With $\tau=0.0277$:
+
+| $k$ | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|
+| $B_k(\tau)$ | 0.397 | 0.474 | 0.140 | 0.092 | 0.064 |
+| $B_k$ / independent-events value | 1.00 | 1.57 | 0.89 | 0.88 | 0.89 |
+
+So the bound decreases by a factor of about $0.69$ per level from $k=4$ on. The joint superlevel events are slightly sub-independent overall. The largest excess for a single pair of levels is $2.6$.
+
+**Conjecture D′ (counting form).** $B_k(0.0277)\le c\,\theta^k$ for $p=13$, with $c\theta^8/(1-\theta)$ small enough. With the gates, this gives $\sum_kS_k(1,13)<1$, and so part 2. It would follow from sub-independence of the superlevel events with constant $K\lesssim2$ per level. For larger primes the tolerance grows fast.
+
+D′ trades the weighted decoupling of D for a pure counting problem about characters lying in intersections of superlevel sets of block products. Two things remain open:
+
+1. A rigorous single-level bound for $\mu_v$ at high precision. Lemma B's monotone trick needs positive Fourier coefficients, which indicators lack, and even-moment Chernoff bounds are too weak here.
+2. The joint counts themselves.
+
+**Why the elementary routes stop.**
+
+* Every bound obtained by chaining digit by digit uses a supremum over prefixes. Each such supremum contains one near-aligned lift, so it is at least about $1$ per level ($\lambda_\infty=1+\kappa$ in §3; a fibre count of at least $1$ for indicators). Rarity of alignment is a statement about averages and cannot be seen by suprema.
+* Far-apart levels do decouple rigorously, by a Riemann-sum argument over $p^g$ lifts. But that needs a separation of $g\gtrsim(p-1)\log_p(p\,v)$ levels, and keeping only one level in every $g$ throws away more decay than it saves.
+* Absolute-value Fourier bounds pay the factor $2^{p}$ per level that [OBSTRUCTION.md](OBSTRUCTION.md) describes.
+
+So any proof of D or D′ needs genuine arithmetic input on how often characters align at several levels at once.

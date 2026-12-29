@@ -1,0 +1,10 @@
+p=13 k=2 tau=0.0277  S_k=0.000582  bound phi*E[prod(tau+1_A)]=0.3967  independent-events value phi*prod(tau+mu)=0.3967  ratio=1.000  worst pair excess P(Aa&Ac)/(mu_a mu_c)=0.000 (levels -1,-1)
+   mu_v: 0.0641 0.0000
+p=13 k=3 tau=0.0277  S_k=0.0002767  bound phi*E[prod(tau+1_A)]=0.4736  independent-events value phi*prod(tau+mu)=0.3017  ratio=1.570  worst pair excess P(Aa&Ac)/(mu_a mu_c)=2.635 (levels 0,1)
+   mu_v: 0.0730 0.0256 0.0000
+p=13 k=4 tau=0.0277  S_k=3.278e-07  bound phi*E[prod(tau+1_A)]=0.1404  independent-events value phi*prod(tau+mu)=0.1582  ratio=0.887  worst pair excess P(Aa&Ac)/(mu_a mu_c)=2.167 (levels 1,2)
+   mu_v: 0.0617 0.0178 0.0256 0.0000
+p=13 k=5 tau=0.0277  S_k=1.068e-08  bound phi*E[prod(tau+1_A)]=0.09223  independent-events value phi*prod(tau+mu)=0.1046  ratio=0.882  worst pair excess P(Aa&Ac)/(mu_a mu_c)=1.427 (levels 1,3)
+   mu_v: 0.0643 0.0187 0.0207 0.0256 0.0000
+p=13 k=6 tau=0.0277  S_k=7.763e-10  bound phi*E[prod(tau+1_A)]=0.06379  independent-events value phi*prod(tau+mu)=0.07173  ratio=0.889  worst pair excess P(Aa&Ac)/(mu_a mu_c)=1.487 (levels 2,3)
+   mu_v: 0.0640 0.0215 0.0212 0.0217 0.0256 0.0000
