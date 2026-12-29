@@ -185,7 +185,7 @@ for every jointly alignable run inside the fine part. The problem at depth $k$ i
 
 | depth $g$ of the gate right after the first block | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|
-| $T_L$ (range over the starts computed) | 1.0079–1.25 | 1.507–1.510 | 7.37 | 97.7 | 1237 | 15972 |
+| $T_L$ (range over the starts computed) | 1.0079–1.25, up to 46 just below a deeper gate (item 4) | 1.507–1.510 | 7.37 | 97.7 | 1237 | 15972 |
 
 The fine part of $S_k$ contains gates of depth up to about $\log_p(pk)$, so its worst case grows at least linearly in $k$. That is harmless for summability, which is why §6 now states the polynomial Conjecture G′.
 
