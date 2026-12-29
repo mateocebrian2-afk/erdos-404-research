@@ -122,3 +122,41 @@ The gap reaches $p$ once, at $p=5$, depth 3. For $p=3$ no window shorter than th
 * A proof has to show that the misses produced by the harmonic twist never fill a whole pattern $(z-B_r)/Q$. This is a non-alignment statement between the twist $p^tK'\tau$ and the subset sums of one block of units.
 * We found no tool for it. Counting (Lemma 3) is too weak, and the misses are too few to have the structure that additive-combinatorics results need.
 * The conjecture stands on 17 block-level cases and 9 window-length cases, with no exception.
+
+## 5. Search for a counterexample to Conjecture V1
+
+*29 December 2026, later still.* [via1/cov_pos.c](via1/cov_pos.c) is a faster checker for windows of any length, position by position. It enumerates the first 20 elements explicitly, can sample positions at random, and agrees with the earlier checker on four test cases. For each pair (prime, depth) we:
+
+1. found the shortest window $H$ that covers the deepest position;
+2. lengthened the window one element at a time until every exact-depth position was covered;
+3. would have had a counterexample if this needed more than $p$ extra elements.
+
+Summary: [via1/via1_counterexample_search.tsv](via1/via1_counterexample_search.tsv).
+
+| $p$ | depth | deepest position covered at $H=$ | every position covered at $H=$ | gap | method |
+|---|---|---|---|---|---|
+| 7 | 5 | 27 | 28 | 1 | all positions |
+| 7 | 6 | 34 | 34 | 0 | all 2058 positions |
+| 11 | 5 | 29 | 30 | 1 | all positions |
+| 11 | 6 | 33 | 33 | 0 | all positions |
+| 13 | 5 | 32 | 32 | 0 | all positions |
+| 17 | 5 | 29 | 30 | 1 | all positions |
+| 19 | 5 | 31 | 31 | 0 | all positions |
+| 5 | 5 | 35 | — | — | sampled, see below |
+
+**$p=5$, depth 5, the tightest case left.**
+
+* At $H=35$, 77 of 2000 random positions are not covered.
+* At $H=40$, one block longer, every one of the following is covered:
+  * all 380 lifts mod $5^8$ of the 76 distinct failing positions;
+  * 2000 fresh random positions.
+* An exhaustive test at $H=40$ would need all $312\,500$ positions, roughly 80 core-hours here, and was not run.
+
+At $H=36,37$ every position fails, but that is not a counterexample. Here $H-1=35$ is a multiple of 5, so the lowest digit of the window is carried by a single element. At $H=36$ the sums miss $732\,421\,931$ classes, just above $\frac35\cdot5^{13}=732\,421\,875$. Lengths like these are why the conjecture allows up to $p$ extra elements.
+
+**Where no test was possible.**
+
+* For $p=3$ the deepest position is never covered by a window shorter than the gate spacing, at depths 2, 3 and 4, so V1 says nothing there. This matches the special obstruction at $p=3$ (Durfee, Theorem 3.11).
+* For $p=5$ at depth 6 and $p=23$ at depth 6, the deepest position is not covered within $3\cdot10^9$ bits.
+
+**Verdict.** No counterexample. In the cases that could be checked, the gap shrinks as the depth or the prime grows: 0 or 1 at depth 5–6, against $p$ at $p=5$, depth 3. Conjecture V1 looks robust and remains unproved.

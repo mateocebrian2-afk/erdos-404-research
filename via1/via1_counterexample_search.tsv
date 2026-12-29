@@ -1,0 +1,9 @@
+p	depth_t	H_deepest_position_covered	H_every_position_covered	gap	positions_tested	counterexample_found
+5	5	35			sampled: 2000 random at H=35 (77 fail); at H=40 380 lifts of the failing ones + 2000 random	none at H=40 (0 + 0 failures)
+7	5	27	28	1	all positions, exhaustive	none
+7	6	34	34	0	all positions, exhaustive	none
+11	5	29	30	1	all positions, exhaustive	none
+11	6	33	33	0	all positions, exhaustive	none
+13	5	32	32	0	all positions, exhaustive	none
+17	5	29	30	1	all positions, exhaustive	none
+19	5	31	31	0	all positions, exhaustive	none
