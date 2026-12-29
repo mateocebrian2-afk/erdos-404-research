@@ -327,3 +327,42 @@ The majorant windows decouple almost perfectly: the per-level constants of 601 l
 The measured constants, $1.40$ and $6.5$ against the generic model, sit well inside these limits. With the first row, part 2 for $p=13$ needs majorant windows of depth $8$, $13$, $17$, $26$ and $|\cos|$ windows of depth $7$, $10$, $14$, $21$ at $k=100$, $10^3$, $10^4$, $10^6$.
 
 **Limits.** The data reach depth $8$; the required depths grow like $\log k$, and from $k\approx170$ on they exceed depth $9$, the practical limit of exhaustive computation. Conjecture W is still a decoupling statement for many levels at once. It is the localized core of §9–§10, but now with no deterministic regime in it, with the fine part handled exactly, and with a quantified margin.
+
+## 12. The windows at the depths the bootstrap needs
+
+**Majorant windows suffice.** In the corollary of §11, use the majorant window for the final sum too, since $S_k\le S^M_k\le W^M_{k,J}T^M_{k-J}$. Part 2 then follows from
+$$\sum_{k\le9}S_k(1,13)+T^*\sum_{k>9}W^M_{k,J(k)}<1,\qquad T^*=T^M_7\exp\Big(\sum_{k>7}W^M_{k,J(k)}\Big).$$
+For $8\le k\le60$, any depth $J\le7$ is allowed, and the exact sums of §11 give $\sum_{k=8}^{60}\min_JW^M_{k,J}=0.1712$ ([logs/window_sums_p13.log](logs/window_sums_p13.log)). That part is rigorous. For $k>60$, take depth $J(k)=\lfloor\beta\log_{13}k\rfloor$ and suppose $W^M_{k,J(k)}\le A$ times the generic model. Part 2 for $p=13$ then follows when:
+
+| $\beta$ | depth at $k=10^2,10^3,10^4,10^6$ | model sum over $k>60$ | part 2 if $A\le$ |
+|---|---|---|---|
+| 5 | 8, 13, 17, 26 | 0.484 | 0.54 |
+| 6 | 10, 16, 21, 32 | 0.0537 | 4.9 |
+| 7 | 12, 18, 25, 37 | 0.0071 | 37 |
+| 8 | 14, 21, 28, 43 | 0.0021 | 125 |
+
+All these depths stay far below the deterministic threshold $(p-1)\log_p n_0\approx12\log_{13}(12k)$.
+
+**Sampling the windows exactly where they are needed** ([fourier/sis.c](fourier/sis.c)). A window sum is a sum over the leaves of the digit tree of the character $x$. Sequential importance sampling walks down that tree. At depth $i$ it draws the next digit with probability proportional to the value of the level of precision $i$ at each child, and it multiplies the weight by that fibre sum. The product of the fibre sums is an unbiased estimate of every $W_{k,i}$ along the path. Its variance grows only as fast as the fibre sums fluctuate, so it stays small exactly when the levels decouple. Unit parts are kept exactly mod $13^{24}$ with 128-bit arithmetic, and phases are summed digit by digit, so no precision is lost.
+
+* **Validation.** Against the exact depth-8 sums of §11, at $k=40,185,1000,2380,30941$, the estimates with $2\cdot10^5$ paths agree to within $0.25\%$, and to within $0.1\%$ in three of the five cases. One $|\cos|$ check at $k=1000$ agrees to $0.1\%$.
+* **Results** ([logs/sis_windows_p13.log](logs/sis_windows_p13.log)). Majorant windows at depth $\lfloor6\log_{13}k\rfloor$, capped at 24, were sampled with $10^6$ paths each, for $k=61,100,150,183,186,200,300,500,1000,2000,2385,5000,10^4,30941,10^5,10^6$. These include the windows across the gates of depth $3$, $4$ and $5$. The relative standard errors are at most $0.08\%$. Over all $256$ pairs (window, depth $\le24$), $W^M/\text{model}$ lies in $[0.944,1.405]$, against the $4.9$ allowed for $\beta=6$. $|\cos|$ windows at depth $\lfloor4\log_{13}k\rfloor$ ($k=100,1000,10^4$; depths 7, 10, 14) give $0.84$–$1.64$.
+
+**The deviation comes only from the top levels.** Here are the per-level constants along the sampled majorant windows, relative to the generic model:
+
+| depth $j$ | 2 | 3 | 4–5 | 6–9 | 10–14 | 15–24 |
+|---|---|---|---|---|---|---|
+| levels | 11 | 12 | 28 | 58 | 59 | 44 |
+| $c_j$ | 0.968–1.283 | 0.970–1.088 | 0.987–1.054 | 0.997–1.018 | 0.9997–1.0006 | 0.9995–1.0004 |
+
+Missing levels give exactly $13$, as they must. From depth $10$ on, the constants equal $1$ to within sampling error. So in the middle regime the levels decouple essentially exactly, and the window constant is set by the coarsest four or five levels.
+
+**Square-root decoupling (heuristic and conjecture).** With the majorant, $c_j-1$ is a signed sum over relations $\sum\varepsilon_nu_n\equiv0\pmod{p^{j-1}}$ between level $j$ and the coarser levels, weighted by $6^{-|\varepsilon|}$. The signs come from Ramanujan sums: $+1$ for a relation mod $p^j$ and $-1/(p-1)$ for one exactly mod $p^{j-1}$. For relations behaving like random ones, that sum has mean $0$ and size about
+$$\sqrt p\,\theta_p^{\,j},\qquad\theta_p=\sqrt{\big(\mathbb E M^2/(\mathbb EM)^2\big)^p/p}=\sqrt{(19/18)^p/p},$$
+which is $\theta_{13}\approx0.39$. The heuristic gives $0.56$, $0.22$, $0.034$, $0.002$ and $5\cdot10^{-5}$ at depths $2,3,5,8,12$. The measured spreads are $0.28$, $0.09$, $0.05$, $0.018$ and below $6\cdot10^{-4}$: the same geometric decay, without the excess that structured relations would cause. This suggests:
+
+**Conjecture W′.** For majorant windows of depth $J\le c\log_pk$, the per-level constants satisfy $|c_j-1|\le C\theta^j$ for some $\theta<1$, uniformly in $k$.
+
+W′ implies Conjecture W with the constant $\prod_{j\le j_0}c_j\cdot\exp\big(C\theta^{j_0}/(1-\theta)\big)$. The first factor involves only the coarsest $j_0$ levels, which depend on finitely many residues of the window's start. W′ is a square-root cancellation statement, level by level, of the usual shape for equidistribution conjectures. It is the cleanest form of the open core reached so far. For $p\ge13$ the factor $(19/18)^p/p$ is below $1$ up to about $p=60$, which also suggests where this majorant approach is natural.
+
+**Limits.** The sampling is unbiased, but standard errors could miss very rare heavy paths. The validation at depth $8$ and the slow growth of the errors with depth argue against such paths, but do not exclude them. Sixteen windows were sampled, not all $k$. W′ is not proved.
