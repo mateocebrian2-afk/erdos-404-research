@@ -1,0 +1,104 @@
+Joint worst case over unit prefixes of the nested fibre sum of levels 0..s (fourier/nestsup.c), against the product of single-level worst cases (level-by-level chaining).
+p=5 k=8 levels 0..0: joint 1.6759   chained 1.6759   ratio 1.0
+p=5 k=8 levels 0..1: joint 2.0282   chained 2.1929   ratio 1.1
+p=5 k=8 levels 0..2: joint 1.1726   chained 2.9060   ratio 2.5
+p=5 k=8 levels 0..3: joint 0.5514   chained 3.6425   ratio 6.6
+p=5 k=8 levels 0..4: joint 0.2828   chained 4.6149   ratio 16.3
+p=5 k=8 levels 0..5: joint 0.8370   chained 23.0743   ratio 27.6
+p=5 k=9 levels 0..0: joint 1.6759   chained 1.6759   ratio 1.0
+p=5 k=9 levels 0..1: joint 2.0492   chained 2.1933   ratio 1.1
+p=5 k=9 levels 0..2: joint 1.7576   chained 2.9926   ratio 1.7
+p=5 k=9 levels 0..3: joint 0.7713   chained 3.8556   ratio 5.0
+p=5 k=9 levels 0..4: joint 0.3105   chained 4.6699   ratio 15.0
+p=5 k=9 levels 0..5: joint 0.9048   chained 23.3497   ratio 25.8
+p=5 k=10 levels 0..0: joint 1.6759   chained 1.6759   ratio 1.0
+p=5 k=10 levels 0..1: joint 2.0593   chained 2.1933   ratio 1.1
+p=5 k=10 levels 0..2: joint 1.7093   chained 3.0208   ratio 1.8
+p=5 k=10 levels 0..3: joint 1.1625   chained 3.9667   ratio 3.4
+p=5 k=10 levels 0..4: joint 0.4226   chained 5.2100   ratio 12.3
+p=5 k=10 levels 0..5: joint 1.2059   chained 26.0502   ratio 21.6
+p=5 k=11 levels 0..0: joint 1.6759   chained 1.6759   ratio 1.0
+p=5 k=11 levels 0..1: joint 2.0597   chained 2.1933   ratio 1.1
+p=5 k=11 levels 0..2: joint 2.0241   chained 3.0269   ratio 1.5
+p=5 k=11 levels 0..3: joint 1.1518   chained 4.1189   ratio 3.6
+p=5 k=11 levels 0..4: joint 0.5856   chained 5.5994   ratio 9.6
+p=5 k=11 levels 0..5: joint 1.1608   chained 27.9971   ratio 24.1
+p=5 k=12 levels 0..0: joint 1.6759   chained 1.6759   ratio 1.0
+p=5 k=12 levels 0..1: joint 2.0597   chained 2.1933   ratio 1.1
+p=5 k=12 levels 0..2: joint 1.9821   chained 3.0271   ratio 1.5
+p=5 k=12 levels 0..3: joint 1.2807   chained 4.1829   ratio 3.3
+p=5 k=12 levels 0..4: joint 0.7731   chained 5.7352   ratio 7.4
+p=5 k=12 levels 0..5: joint 1.3133   chained 28.6761   ratio 21.8
+p=7 k=7 levels 0..0: joint 1.4054   chained 1.4054   ratio 1.0
+p=7 k=7 levels 0..1: joint 1.0914   chained 1.6993   ratio 1.6
+p=7 k=7 levels 0..2: joint 0.5268   chained 1.7090   ratio 3.2
+p=7 k=7 levels 0..3: joint 0.1174   chained 1.5918   ratio 13.6
+p=7 k=7 levels 0..4: joint 0.0252   chained 1.6277   ratio 64.6
+p=7 k=8 levels 0..0: joint 1.4054   chained 1.4054   ratio 1.0
+p=7 k=8 levels 0..1: joint 1.2347   chained 1.7414   ratio 1.4
+p=7 k=8 levels 0..2: joint 0.6465   chained 2.1026   ratio 3.3
+p=7 k=8 levels 0..3: joint 0.1543   chained 2.3109   ratio 15.0
+p=7 k=8 levels 0..4: joint 0.0315   chained 2.0768   ratio 65.9
+p=7 k=9 levels 0..0: joint 1.4054   chained 1.4054   ratio 1.0
+p=7 k=9 levels 0..1: joint 1.2769   chained 1.7862   ratio 1.4
+p=7 k=9 levels 0..2: joint 0.6977   chained 2.1935   ratio 3.1
+p=7 k=9 levels 0..3: joint 0.2387   chained 2.4708   ratio 10.4
+p=7 k=9 levels 0..4: joint 0.1172   chained 2.7550   ratio 23.5
+p=7 k=10 levels 0..0: joint 1.4054   chained 1.4054   ratio 1.0
+p=7 k=10 levels 0..1: joint 1.4962   chained 1.7897   ratio 1.2
+p=7 k=10 levels 0..2: joint 0.7952   chained 2.2449   ratio 2.8
+p=7 k=10 levels 0..3: joint 0.3074   chained 2.8403   ratio 9.2
+p=7 k=10 levels 0..4: joint 0.0736   chained 3.1618   ratio 42.9
+
+Raw output:
+p=5 k=8  level 0 (prec 8): sup F=1.67591  at w=1: 1.55902
+p=5 k=8  levels 0..1 (prec 7..8): sup F=2.02824  at w=1: 1.85706   single-level sup of level 1: 1.30846
+p=5 k=8  levels 0..2 (prec 6..8): sup F=1.17260  at w=1: 0.38179   single-level sup of level 2: 1.32522
+p=5 k=8  levels 0..3 (prec 5..8): sup F=0.55143  at w=1: 0.14490   single-level sup of level 3: 1.25344
+p=5 k=8  levels 0..4 (prec 4..8): sup F=0.28284  at w=1: 0.28284   single-level sup of level 4: 1.26694
+p=5 k=8  levels 0..5 (prec 3..8) [gate]: sup F=0.83698  at w=1: 0.83698   single-level sup of level 5: 5.00000
+p=5 k=9  level 0 (prec 9): sup F=1.67591  at w=1: 1.55902
+p=5 k=9  levels 0..1 (prec 8..9): sup F=2.04923  at w=1: 1.63348   single-level sup of level 1: 1.30872
+p=5 k=9  levels 0..2 (prec 7..9): sup F=1.75760  at w=1: 0.41696   single-level sup of level 2: 1.36445
+p=5 k=9  levels 0..3 (prec 6..9): sup F=0.77130  at w=1: 0.27869   single-level sup of level 3: 1.28837
+p=5 k=9  levels 0..4 (prec 5..9): sup F=0.31048  at w=1: 0.13118   single-level sup of level 4: 1.21120
+p=5 k=9  levels 0..5 (prec 4..9) [gate]: sup F=0.90475  at w=1: 0.46554   single-level sup of level 5: 5.00000
+p=5 k=10  level 0 (prec 10): sup F=1.67591  at w=1: 1.55902
+p=5 k=10  levels 0..1 (prec 9..10): sup F=2.05931  at w=1: 1.95073   single-level sup of level 1: 1.30873
+p=5 k=10  levels 0..2 (prec 8..10): sup F=1.70933  at w=1: 0.39755   single-level sup of level 2: 1.37729
+p=5 k=10  levels 0..3 (prec 7..10): sup F=1.16249  at w=1: 0.12458   single-level sup of level 3: 1.31311
+p=5 k=10  levels 0..4 (prec 6..10): sup F=0.42262  at w=1: 0.08284   single-level sup of level 4: 1.31345
+p=5 k=10  levels 0..5 (prec 5..10) [gate]: sup F=1.20594  at w=1: 0.62700   single-level sup of level 5: 5.00000
+p=5 k=11  level 0 (prec 11): sup F=1.67591  at w=1: 1.55902
+p=5 k=11  levels 0..1 (prec 10..11): sup F=2.05968  at w=1: 1.96434   single-level sup of level 1: 1.30873
+p=5 k=11  levels 0..2 (prec 9..11): sup F=2.02410  at w=1: 0.31294   single-level sup of level 2: 1.38004
+p=5 k=11  levels 0..3 (prec 8..11): sup F=1.15175  at w=1: 0.13592   single-level sup of level 3: 1.36079
+p=5 k=11  levels 0..4 (prec 7..11): sup F=0.58557  at w=1: 0.10013   single-level sup of level 4: 1.35944
+p=5 k=11  levels 0..5 (prec 6..11) [gate]: sup F=1.16077  at w=1: 0.62585   single-level sup of level 5: 5.00000
+p=5 k=12  level 0 (prec 12): sup F=1.67591  at w=1: 1.55902
+p=5 k=12  levels 0..1 (prec 11..12): sup F=2.05970  at w=1: 1.96489   single-level sup of level 1: 1.30873
+p=5 k=12  levels 0..2 (prec 10..12): sup F=1.98208  at w=1: 0.13829   single-level sup of level 2: 1.38017
+p=5 k=12  levels 0..3 (prec 9..12): sup F=1.28070  at w=1: 0.14835   single-level sup of level 3: 1.38180
+p=5 k=12  levels 0..4 (prec 8..12): sup F=0.77312  at w=1: 0.05825   single-level sup of level 4: 1.37111
+p=5 k=12  levels 0..5 (prec 7..12) [gate]: sup F=1.31327  at w=1: 0.35801   single-level sup of level 5: 5.00000
+p=7 k=7  level 0 (prec 7): sup F=1.40543  at w=1: 1.31249
+p=7 k=7  levels 0..1 (prec 6..7): sup F=1.09137  at w=1: 0.28779   single-level sup of level 1: 1.20911
+p=7 k=7  levels 0..2 (prec 5..7): sup F=0.52684  at w=1: 0.03993   single-level sup of level 2: 1.00571
+p=7 k=7  levels 0..3 (prec 4..7): sup F=0.11739  at w=1: 0.02405   single-level sup of level 3: 0.93140
+p=7 k=7  levels 0..4 (prec 3..7): sup F=0.02521  at w=1: 0.00180   single-level sup of level 4: 1.02258
+p=7 k=8  level 0 (prec 8): sup F=1.40543  at w=1: 1.31250
+p=7 k=8  levels 0..1 (prec 7..8): sup F=1.23470  at w=1: 0.42781   single-level sup of level 1: 1.23903
+p=7 k=8  levels 0..2 (prec 6..8): sup F=0.64651  at w=1: 0.07129   single-level sup of level 2: 1.20744
+p=7 k=8  levels 0..3 (prec 5..8): sup F=0.15432  at w=1: 0.03989   single-level sup of level 3: 1.09907
+p=7 k=8  levels 0..4 (prec 4..8): sup F=0.03150  at w=1: 0.00147   single-level sup of level 4: 0.89870
+p=7 k=9  level 0 (prec 9): sup F=1.40543  at w=1: 1.31250
+p=7 k=9  levels 0..1 (prec 8..9): sup F=1.27685  at w=1: 0.78174   single-level sup of level 1: 1.27093
+p=7 k=9  levels 0..2 (prec 7..9): sup F=0.69769  at w=1: 0.12515   single-level sup of level 2: 1.22802
+p=7 k=9  levels 0..3 (prec 6..9): sup F=0.23865  at w=1: 0.02132   single-level sup of level 3: 1.12641
+p=7 k=9  levels 0..4 (prec 5..9): sup F=0.11721  at w=1: 0.00413   single-level sup of level 4: 1.11505
+p=7 k=10  level 0 (prec 10): sup F=1.40543  at w=1: 1.31250
+p=7 k=10  levels 0..1 (prec 9..10): sup F=1.49619  at w=1: 0.79993   single-level sup of level 1: 1.27341
+p=7 k=10  levels 0..2 (prec 8..10): sup F=0.79524  at w=1: 0.15279   single-level sup of level 2: 1.25435
+p=7 k=10  levels 0..3 (prec 7..10): sup F=0.30742  at w=1: 0.01218   single-level sup of level 3: 1.26521
+p=7 k=10  levels 0..4 (prec 6..10): sup F=0.07365  at w=1: 0.00429   single-level sup of level 4: 1.11322
+

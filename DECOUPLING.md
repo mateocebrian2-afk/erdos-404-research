@@ -126,3 +126,29 @@ So the excess is not one aligned level. It is a mild coincidence at every level 
 
 **Reading.** All 70 levels computed have $c_j\le3.0$. So D(3) holds at every $k$ computed, while the conditional theorem needs only 10.9, 27.3 and 102.7. At the finest level, the first block, the constant stays below 2. This is evidence, not proof: by §3, no argument through suprema over prefixes can establish it.
 
+## 6. A route that survives the barrier: the joint worst case
+
+**Identity (*proved*).** Fix $J<k$. The levels of precision at most $J$ (the coarse levels) depend only on $w\bmod p^J$. So
+$$S_k=\sum_{x\in(\mathbb Z/p^J)^\times}\Big(\prod_{\text{coarse}}\beta_v(x)\Big)F_{k,J}(x)\;\le\;T_J(k)\cdot\sup_xF_{k,J}(x).$$
+Here:
+
+* $F_{k,J}(x)$ is the sum over all extensions $w\equiv x$ of the product of the fine levels;
+* $T_J(k)$ is the coarse sum, over $p^J$ characters and the top $J$ levels only.
+
+The supremum is taken once, over the fine levels together, not level by level. §3 does not apply to it. In the fine regime the jointly aligned character still forces $\sup F\ge\prod\cos(\pi\delta_v)^p\approx1$. But that is a constant, not something growing with $k$.
+
+**Data (exact).** For $p=5$ and $p=7$, the joint worst case over all unit prefixes is computable exhaustively up to 5 or 6 levels ([fourier/nestsup.c](fourier/nestsup.c); [logs/joint_worst_case.log](logs/joint_worst_case.log)). It falls as levels are added, and it falls through a gate as well. Chaining instead grows:
+
+| $p$, $k$ | levels together | joint worst case | product of single-level worst cases |
+|---|---|---|---|
+| 7, 10 | 1, 2, 3, 4, 5 | 1.41, 1.50, 0.80, 0.31, 0.074 | 1.41, 1.79, 2.24, 2.84, 3.16 |
+| 5, 12 | 1, …, 5, then a gate | 1.68, 2.06, 1.98, 1.28, 0.77, 1.31 | 1.68, 2.19, 3.03, 4.18, 5.74, 28.7 |
+
+These primes do not reach the regime that matters, where several fine levels can be aligned together. For $p\ge11$ that regime needs precisions beyond exhaustive computation.
+
+**Conjecture G.** For each $p\ge11$ there is $M_p$ such that $\sup_xF_{k,J}(x)\le M_p$ for all $k$ and $J$.
+
+**Consequence.** Choose $J(k)\approx(1-\varepsilon)(p-1)\log_p(pk)$, so that the coarse levels, whose blocks start near $pk$, generically cannot align at their precisions. Then $S_k\le M_p\,T_{J(k)}(k)$. Heuristically $T_{J}\approx(p\,(2/\pi)^p)^{J}$, which decays like $k^{-c}$ with $c\approx15$ for $p=13$. Conjecture G plus a bound of that kind for $T_J$ would give $\sum_kS_k<\infty$. With explicit constants and the exact sums for small $k$ (§5), it would give $\sum_kS_k<1$, which is part 2.
+
+**Why G is plausible (the mechanism, *proved* in this form).** Let $w^*$ be jointly aligned for a run of levels $f\le v\le a$, with $|w^*u_v \bmod p^{j_a}|<p^{j_a-1}/2$. A sibling $w'$ agrees with $w^*$ below digit $j_a$ and differs at digit $j_a$. Then $w'u_v\equiv w^*u_v+d\,u_vp^{j_a-1}\pmod{p^{j_a}}$ with $d\not\equiv0$. So no descendant of the sibling is aligned, at that threshold, for any level of the run: at most one branch of the tree stays aligned along a run. The siblings' subtrees carry only partial alignments, which is what the computed group fibre sums show (§3, Corollary 3). Turning this into a bound uniform in the number of levels is the open step. It is a statement about one prefix's tree rather than about the global sum, and that is why it might be within reach.
+

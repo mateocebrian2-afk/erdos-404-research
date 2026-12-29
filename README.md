@@ -10,6 +10,8 @@
 
 Question 3 is still open everywhere. The remaining gap is to show that $K_p$, which has positive measure but empty interior, contains a positive integer.
 
+**29 December 2026 · [A route past the barrier](DECOUPLING.md#6-a-route-that-survives-the-barrier-the-joint-worst-case).** Taking the worst case over prefixes once, for all fine levels together, escapes the barrier. For $p=5,7$ the exact joint worst case over 5–6 levels is 20–60 times smaller than level-by-level chaining, and it falls as levels are added, even through a gate. Part 2 would follow from Conjecture G (that joint worst case stays bounded, uniformly in $k$) plus a bound for the sum over the $O(\log k)$ coarse levels. G concerns one prefix's tree, in which at most one branch can stay aligned (proved).
+
 **29 December 2026 · [Part 2 reduced to one decoupling inequality](DECOUPLING.md).** A self-contained summary of what is proved and what is missing. Three new points:
 
 * **A barrier, proved.** No bound that takes suprema over digit prefixes can give $\sum_kS_k<1$, whether it does so one level at a time, over Hölder classes of levels, or over groups of boundedly many consecutive levels. Such bounds grow exponentially in $k$, because near-aligned characters cost about $1+\kappa_p$ per group. Grouping $g$ levels divides the rate by $g$ (an exact check at $p=13$ confirms it), but a proof must treat a growing number of levels jointly and use that the bad characters are rare.
