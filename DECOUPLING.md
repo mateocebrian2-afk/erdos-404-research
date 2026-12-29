@@ -146,11 +146,11 @@ The supremum is taken once, over the fine levels together, not level by level. �
 
 These primes do not reach the regime that matters, where several fine levels can be aligned together. For $p\ge11$ that regime needs precisions beyond exhaustive computation.
 
-**Conjecture G.** As first stated (a bound $M_p$ uniform in $k$ and $J$), this conjecture is **false**; see §7. The corrected form is
+**Conjecture G.** For each $p\ge11$ there is $M_p$ such that $\sup_xF_{k,J}(x)\le M_p$ for all $k$ and $J$. A polynomial bound $C_pk^{c_p}$ would suffice equally well.
 
-**Conjecture G′.** For each $p\ge11$ there are $C_p,c_p$ such that $\sup_xF_{k,J}(x)\le C_p\,k^{c_p}$ for all $k$ and $J$.
+An earlier version of this file called G false. That was a mistake. The counterexamples of §7 are runs that do not contain the finest level. In $F_{k,J}$, the finer levels below such a run are summed as well, at characters where they are not aligned. What §7 does refute is the analogous bound uniform over all starts. §8 gives a rigorous upper bound for $\sup F$.
 
-**Consequence.** Choose $J(k)\approx(1-\varepsilon)(p-1)\log_p(pk)$, so that the coarse levels, whose blocks start near $pk$, generically cannot align at their precisions. Then $S_k\le C_pk^{c_p}\,T_{J(k)}(k)$. Heuristically $T_{J}\approx(p\,(2/\pi)^p)^{J}$, which decays like $k^{-c}$ with $c\approx15$ for $p=13$, so polynomial growth of the fine part is harmless. Conjecture G′ plus a bound of that kind for $T_J$ would give $\sum_kS_k<\infty$. With explicit constants and the exact sums for small $k$ (§5), it would give $\sum_kS_k<1$, which is part 2.
+**Consequence.** Choose $J(k)\approx(1-\varepsilon)(p-1)\log_p(pk)$, so that the coarse levels, whose blocks start near $pk$, generically cannot align at their precisions. Then $S_k\le M_p\,T_{J(k)}(k)$. Heuristically $T_{J}\approx(p\,(2/\pi)^p)^{J}$, which decays like $k^{-c}$ with $c\approx15$ for $p=13$. Conjecture G plus a bound of that kind for $T_J$ would give $\sum_kS_k<\infty$. With explicit constants and the exact sums for small $k$ (§5), it would give $\sum_kS_k<1$, which is part 2.
 
 **Why G is plausible (the mechanism, *proved* in this form).** Let $w^*$ be jointly aligned for a run of levels $f\le v\le a$, with $|w^*u_v \bmod p^{j_a}|<p^{j_a-1}/2$. A sibling $w'$ agrees with $w^*$ below digit $j_a$ and differs at digit $j_a$. Then $w'u_v\equiv w^*u_v+d\,u_vp^{j_a-1}\pmod{p^{j_a}}$ with $d\not\equiv0$. So no descendant of the sibling is aligned, at that threshold, for any level of the run: at most one branch of the tree stays aligned along a run. The siblings' subtrees carry only partial alignments, which is what the computed group fibre sums show (§3, Corollary 3). Turning this into a bound uniform in the number of levels is the open step. It is a statement about one prefix's tree rather than about the global sum, and that is why it might be within reach.
 
@@ -181,13 +181,51 @@ where $N$ is the number of factorials in the run.
 2. **Renormalization inequality.** The coarse sum of §6 is exactly $S_J(a')$, where $a'+1$ is the block start of the top $J$ levels, because a common unit factor can be absorbed into the character. Hence
 $$S_k(a,p)\le S_J(a',p)\cdot\sup_xF_{k,J}(x),\qquad \sup_xF_{k,J}(x)\ge T_L\big(n_0(f)-1\big)-o(1)$$
 for every jointly alignable run inside the fine part. The problem at depth $k$ is bounded by the same problem at depth $J$ for another start, times a worst case that is itself a partial Fourier sum of a third start. This is the Fourier-side form of the "reflected problem" that limits the runway method.
-3. **Conjecture G (bounded) is false.** A run whose finest block sits just below a gate of depth $g$ gives $T\approx(2/\pi)^pp^g$. Computed for $p=13$ ([logs/partial_sums_shifted_starts_p13.log](logs/partial_sums_shifted_starts_p13.log)):
+3. **No bound uniform over starts.** A run whose finest block sits just below a gate of depth $g$ gives $T\approx(2/\pi)^pp^g$. Computed for $p=13$ ([logs/partial_sums_shifted_starts_p13.log](logs/partial_sums_shifted_starts_p13.log)):
 
 | depth $g$ of the gate right after the first block | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|
 | $T_L$ (range over the starts computed) | 1.0079–1.25, up to 46 just below a deeper gate (item 4) | 1.507–1.510 | 7.37 | 97.7 | 1237 | 15972 |
 
-The fine part of $S_k$ contains gates of depth up to about $\log_p(pk)$, so its worst case grows at least linearly in $k$. That is harmless for summability, which is why §6 now states the polynomial Conjecture G′.
+So the partial sums $T_L(a)$ are not bounded uniformly over starts $a\equiv-1\pmod p$. This does not refute Conjecture G for the fine part of $S_k(1)$. There, a run just below a deep gate is not the finest part of the fine levels, and the finer levels below it are summed at characters where they are not aligned. An earlier version of this section drew the wrong conclusion here.
 
 4. **Which starts are bad.** Across the 400 block starts $n_0=13m$, $m\le400$, $T_5$ stays below $1.25$ unless a deep gate lies within a few blocks above $n_0$. The excess then decays by about $(2/\pi)^{13}$ per intervening block: for example $46$ two blocks below a depth-6 gate. These are exactly the starts whose own Fourier criterion fails, consistent with the published fact that $K_p$ is nowhere dense ([PRIOR_WORK.md](PRIOR_WORK.md)).
+
+## 8. Twist control by a positive-definite majorant, and a probabilistic form
+
+Let
+$$M(\theta)=\tfrac12\big(1+\cos^2\pi\theta\big)=\tfrac34+\tfrac18\big(e(\theta)+e(-\theta)\big).$$
+Then:
+
+* $M\ge|\cos\pi\theta|$, because the difference is $\tfrac12(1-|\cos\pi\theta|)^2$;
+* $M(0)=1$;
+* the Fourier coefficients of $M$ are nonnegative.
+
+Among positive-definite majorants with $M(0)=1$, this one has the smallest possible mean, $3/4$. Matching the curvature of $|\cos|$ at $0$ forces $\sum_{e\ne0}a_e\le\sum a_ee^2\le1/4$.
+
+Write $T^M_L(a)$ and $S^M_k(a)$ for the sums of §7 with $M$ in place of $|\cos|$.
+
+**Lemma (twist control, *proved*).** For every start $a$, split $J$ and prefix $x$: $F_{k,J}(x)\le T^M_{k-J}(a)$.
+
+*Proof.* The fine levels' phases at $w=x+p^Jt$ are $(t+s)C_n/p^{m_n}$, with $s=x/p^J$ and $C_n$ the unit parts. So $F(x)=\sum_{t\bmod p^L}G(t+s)$, where $G(\tau)=\prod_n|\cos(\pi\tau C_n/p^{m_n})|$. Replace each factor by $M$. The product expands as $G^M(\tau)=\sum_\varepsilon w(\varepsilon)\,e(\tau\Lambda(\varepsilon))$, with $w\ge0$, $\varepsilon_n\in\{-1,0,1\}$ and $\Lambda=\sum\varepsilon_nC_n/p^{m_n}\in p^{-L}\mathbb Z$. Summing over $t$ kills every $\Lambda\notin\mathbb Z$, so
+$$\sum_tG^M(t+s)=p^L\sum_{\Lambda\in\mathbb Z}w\,e(s\Lambda)\le p^L\sum_{\Lambda\in\mathbb Z}w=T^M_L(a).\qquad∎$$
+
+**Probabilistic meaning.** Let $\varepsilon_n$ be independent lazy signs: $\pm1$ with probability $1/8$ each, $0$ with probability $3/4$. Then $T^M_L(a)=p^L\,\Pr\big(\sum_n\varepsilon_n\,n!/(a+1)!\equiv0\pmod{p^L}\big)$, the sum running over the factorials of relative valuation below $L$. In particular $T^M\ge1$.
+
+**Consequences.**
+
+1. **Renormalization with every twist controlled.** $S_k(a)\le S_J(a'_{k,J})\cdot T^M_{k-J}(a)$ for every $J$, and the same holds with $S^M$ in place of $S$. Conjecture G for start $a$ follows from $\sup_LT^M_L(a)<\infty$.
+2. **A stronger sufficient condition for part 2.** Termwise $|\cos|\le M$, so $S_k\le S^M_k$. Hence part 2 holds for $p$ if $\sum_kS^M_k(1,p)<1$, that is, if a lazy signed sum of the factorials in $E_k$ vanishes mod $p^k$ with probability below $2p^{-k}$ for every $k$. Exact values ([fourier/tsumM.c](fourier/tsumM.c)):
+
+| $p$ | $S^M_1,\dots$ (each term) | $\sum_{k\le K}S^M_k$ | ratio between terms |
+|---|---|---|---|
+| 13 | 0.316, 0.0971, 0.0439, 0.00917, 0.00293, 0.00093, 0.00032 ($K=7$) | 0.4705 | 2.2–4.8 |
+| 17 | 0.127, 0.0222, 0.00244, 3.6e-4, 4.7e-5, 5.7e-6 ($K=6$) | 0.1521 | 5.7–9.1 |
+| 19 | 0.0829, 0.00911, 7.96e-4, 5.2e-5, 4.6e-6, 3.7e-7 ($K=6$) | 0.0928 | 9.1–15.3 |
+
+The majorant costs a factor of $(1.18)^p$ per level, yet the sums still converge geometrically with a wide margin. So the lazy signed problem, which is positive and has the Markov form below, is a legitimate target for $p\ge13$.
+
+3. **Markov-chain form.** Let $B_v=\sum_{n\in\text{block }v}\varepsilon_nu_n$, and let the carry evolve as $c_{v+1}=(c_v+B_v)/p$, killed when $p\nmid c_v+B_v$, starting from $c_0=0$. Then $T^M_k=p^k\Pr(\text{survive }k\text{ steps})$. Haar measure on $\mathbb Z_p$ is exactly invariant under every step, gates included, with survival probability exactly $1/p$. Started from Haar, $T^M_k=1$ for all $k$. So part 2 for $p$ follows from a quantitative statement: the carry chain started at $0$ approaches Haar fast enough. In Fourier terms the chain contracts except at near-aligned frequencies, which is the same obstruction as before, now in the setting of a random walk on $\mathbb Z_p$ with independent steps $\varepsilon_nn!$.
+
+**Direct check.** For feasible sizes the fine part's actual worst case over prefixes is far below these bounds ([fourier/twistchk.c](fourier/twistchk.c)). For $p=13$ and $(k,J)=(5,2)$, $(6,3)$, $(6,2)$, $(7,4)$, $(7,3)$ it is $0.0009$, $0.0029$, $0.0003$, $0.0061$ and $0.0002$; these precisions are below the aligned regime.
 
