@@ -396,3 +396,39 @@ The level factor $17(3/4)^{17}=0.128$ is smaller than $13(3/4)^{13}=0.309$, so s
 * The per-level constants again tend to $1$: $0.90$–$1.16$ at depth 2, then $0.995$–$1.021$ at depths 6–9 and $0.999$–$1.011$ at depths 10–19.
 
 **Summary of the evidence for Conjecture W.** For $p=13$ and $p=17$, every majorant window tested at the depth the bootstrap needs is within $0.88$–$1.42$ of the independent model. The allowed factors are $4.9$ and $18.8$. That covers $880$ sampled windows and $172$ exact ones, from $k=61$ up to $10^6$ and including every gate of depth $3$ and $4$ in range. The only systematic excess is the finite first-block effect above. Below depth about $6$, the levels decouple to within $3\%$, and below depth $10$ to within $1\%$. This is evidence, not a proof. Conjecture W, in the form W′ of §12, remains the open step.
+
+## 14. One prime suffices: the hypothesis weakens fast as $p$ grows
+
+Part 2 asks whether *some* prime $p$ has $f(a,p)=\infty$ for some $a$ ([REDUCTION.md](REDUCTION.md)). So Conjecture W is needed for one prime only, and it can be taken where it is weakest.
+
+**The allowed per-level constant.** Take windows of depth up to $(p-2)\log_pk$; this stays below the deterministic threshold $(p-1)\log_p n_0$ of §9. With missing levels counted as a factor $p$ each, the bootstrap sum converges as soon as each present level multiplies the window by less than $\lambda_p=p^{-2/(p-2)}$. The independent model gives $\rho_p=p(3/4)^p$ per level, so the allowed per-level constant is $c^*_p=\lambda_p/\rho_p$. Its trivial maximum is $(1+W_{1,p})/\rho_p$, because a level's fibre sum never exceeds its value at zero twist, $1+W_{1,p}$ (§8).
+
+| $p$ | $\rho_p=p(3/4)^p$ | $\lambda_p$ | allowed $c^*_p$ | $c^*_p$ / trivial maximum |
+|---|---|---|---|---|
+| 13 | 0.309 | 0.627 | 2.0 | 0.53 |
+| 17 | 0.128 | 0.685 | 5.4 | 0.63 |
+| 19 | 0.080 | 0.707 | 8.8 | 0.67 |
+| 23 | 0.031 | 0.742 | 24 | 0.71 |
+| 29 | 0.0069 | 0.779 | 113 | 0.77 |
+| 31 | 0.0042 | 0.789 | 190 | 0.79 |
+| 41 | $3.1\cdot10^{-4}$ | 0.827 | $2.7\cdot10^3$ | 0.83 |
+| 53 | $1.3\cdot10^{-5}$ | 0.856 | $6.8\cdot10^4$ | 0.86 |
+
+**A weak non-concentration statement.** For large $p$ the hypothesis no longer asks for decoupling, only for a lack of extreme concentration. Fix a window level and let $\mu$ be the normalized product of the coarser window levels on the characters. Its fibre sum $F$ satisfies $F\le1+W_{1,p}$ everywhere and $F\le\tau$ outside the set $A_\tau=\{F>\tau\}$. So the requirement $\mathbb E_\mu F\le\lambda_p$ holds as soon as
+$$\mu(A_\tau)\le\frac{\lambda_p-\tau}{1+W_{1,p}-\tau}.$$
+For $p=29$ and $\tau=0.1$ this says the coarser levels put at most $75\%$ of their weight on the few characters where the next level is close to aligned. By the extreme-value law of §9, that set is a handful of characters out of $p^{j-1}$. The independent model puts about $\rho_p<1\%$ of the weight there.
+
+**$p=29$ in full** ([logs/sis_windows_p29.log](logs/sis_windows_p29.log)).
+
+* Exact values (fourier/window.c with $J=k$): $\sum_{k\le6}S_k(1,29)=2.08\cdot10^{-5}$ and $T^M_6(1,29)=1.0107$. The exact depth-$\le4$ windows for $7\le k\le40$ add $3.5\cdot10^{-5}$ (rigorous).
+* Window constants: part 2 follows if the majorant windows of depth $\lfloor\beta\log_{29}k\rfloor$ are within $A$ of the generic model, with $A\le108$ for $\beta=3$ (depths 4, 6, 8, 12 at $k=10^2,10^3,10^4,10^6$) and $A\le1.2\cdot10^4$ for $\beta=4$ (depths 5, 8, 10, 16).
+* Per-level form: part 2 follows if every present level's constant is at most $79$, $101$ or $107$, for windows of depth $\lfloor10\log_{29}k\rfloor$, $\lfloor20\log_{29}k\rfloor$ or $\lfloor26\log_{29}k\rfloor$. These are computed with the exact gate pattern up to $k=2\cdot10^5$ plus a power-law tail; the binding constraint is the final inequality, not convergence.
+* Measured: the exact depth-4 windows (36 values of $k$) give $0.81$–$1.61$ against each level's exact mean. $20$ windows were sampled at depth $\min(18,\lfloor4\log_{29}k\rfloor)$, for $k$ from $100$ to $10^7$ and every position across the depth-3 gate at $n=29^3$; the sampler agrees with the exact sums to within $0.06\%$. They lie in $[0.69,1.31]$ against $1.2\cdot10^4$ allowed. The per-level constants are $0.77$–$1.32$ at depth 2, $0.97$–$1.04$ at depths 4–5, and $0.998$–$1.002$ at depths 10–18. The allowance is $113$.
+
+**Averaging over window positions (lemma, proved).** Let $m$ be the index of a window's finest block, write $m=m_0+pm'$, and suppose $p\nmid m_0+i$ for $1\le i<J$ (no gate). After the unit part of $(pm)!$ is absorbed into the character, the multipliers are integer polynomials in $m$:
+$$c_{i,r}(m)=\prod_{i'<i}\big[P_{p-1}(p(m+i'))\,(m+i'+1)\big]\,P_r(p(m+i)).$$
+Each has the form $A(m)B(pm)$ with $\deg A=i$, and Taylor expansion then gives
+$$Z_\varepsilon(m)=\sum_{i,r}\varepsilon_{i,r}\,p^i c_{i,r}(m)=\sum_{s\ge0}p^{2s}K_s(\varepsilon)\,m'^s,\qquad K_s\in\mathbb Z,\qquad K_1\equiv\sum_r(\varepsilon_{0,r}H_r-\varepsilon_{1,r})\,r!\pmod p,$$
+with $H_r=1+\tfrac12+\dots+\tfrac1r$ (Wilson's theorem gives the sign). If $K_1(\varepsilon)$ is a unit, then $m'\mapsto(Z_\varepsilon-K_0)/p^2$ is an isometry of $\mathbb Z_p$. So for $J\ge3$, the character $\varepsilon$ contributes exactly $0$ to the average of $W$ over all window positions in the class of $m_0$. Only characters with $K_1(\varepsilon)\equiv0\pmod p$ survive, and by the same argument applied again, only those whose polynomial $Z_\varepsilon$ has a nearly multiple root at scale $p^{-J}$. Exact averages over complete residue systems ([fourier/avgwin.c](fourier/avgwin.c)) are $0.97$–$1.05$ times the model for $p=5$ (depths 2–5), $1.00$–$1.02$ for $p=7$ (depths 2–4), $1.23$ for $p=11$ and $1.07$–$1.08$ for $p=13$ (depths 2–3). The surviving degenerate characters still need cancellation among themselves, so averaging alone does not close the argument. It does say exactly which characters matter.
+
+**Where this leaves part 2.** Part 2 follows if, for a single prime, the far-out majorant windows obey a per-level bound of the size in the table: about $2$ for $p=13$, $107$ for $p=29$, and more than $6\cdot10^4$ for $p=53$. The measured constants are about $1$ for $p=13$, $17$ and $29$. For large $p$ the requirement is the non-concentration statement above: the coarser levels must not put essentially all their weight on the few characters where the next level happens to align. It is still unproved for every prime.

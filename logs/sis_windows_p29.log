@@ -1,0 +1,263 @@
+# Windows for p = 29 at the depths the bootstrap needs
+# exact: T^M_6(1,29) = 1.010689, sum_(k<=6) S_k(1,29) = 2.0835e-05 (fourier/window.c, J = k)
+p = 29: majorant windows at depth min(18, floor(4 log29 k)), 2e5 importance-sampling paths each (fourier/sis.c)
+  validation k=1000 depth 4: 2.98057e-09 vs exact 2.98010e-09 (+0.02%)
+  validation k=10000 depth 4: 2.29456e-09 vs exact 2.29320e-09 (+0.06%)
+k=     100 depth  5: W=1.7730e-11 (rel se 0.0013)  W/model=0.886  missing at depths []
+k=     300 depth  6: W=5.6488e-10 (rel se 0.0017)  W/model=1.148  missing at depths [1]
+k=     869 depth  8: W=4.5601e-18 (rel se 0.0018)  W/model=0.692  missing at depths []
+k=     870 depth  8: W=2.8147e-14 (rel se 0.0022)  W/model=1.200  missing at depths [1]
+k=     871 depth  8: W=9.0795e-11 (rel se 0.0018)  W/model=1.026  missing at depths [1, 2]
+k=     872 depth  8: W=1.0714e-10 (rel se 0.0016)  W/model=1.030  missing at depths [2, 3]
+k=     873 depth  8: W=1.0697e-10 (rel se 0.0015)  W/model=0.926  missing at depths [3, 4]
+k=     874 depth  8: W=1.1833e-10 (rel se 0.0016)  W/model=1.021  missing at depths [4, 5]
+k=     875 depth  8: W=1.3185e-10 (rel se 0.0016)  W/model=1.135  missing at depths [5, 6]
+k=     876 depth  8: W=1.5206e-10 (rel se 0.0018)  W/model=1.309  missing at depths [6, 7]
+k=     877 depth  8: W=1.0023e-10 (rel se 0.0014)  W/model=0.863  missing at depths [7, 8]
+k=     878 depth  8: W=2.8731e-14 (rel se 0.0018)  W/model=1.039  missing at depths [8]
+k=     879 depth  8: W=5.8421e-18 (rel se 0.0018)  W/model=0.887  missing at depths []
+k=     880 depth  8: W=6.9281e-18 (rel se 0.0020)  W/model=1.052  missing at depths []
+k=    1000 depth  8: W=6.7071e-18 (rel se 0.0017)  W/model=1.018  missing at depths []
+k=    3000 depth  9: W=4.6036e-20 (rel se 0.0021)  W/model=1.012  missing at depths []
+k=   10000 depth 10: W=2.4662e-22 (rel se 0.0022)  W/model=0.785  missing at depths []
+k=  100000 depth 13: W=1.2625e-28 (rel se 0.0029)  W/model=1.221  missing at depths []
+k= 1000000 depth 16: W=3.0197e-35 (rel se 0.0036)  W/model=0.887  missing at depths []
+k=10000000 depth 18: W=6.2231e-36 (rel se 0.0036)  W/model=0.915  missing at depths [3]
+all 20 windows: W/model in [0.692, 1.309] (part 2 for p=29 needs <= 1.2e4 at depth 4 log29 k)
+per-level constants, depths 2-2: 18 levels, c_j in [0.7745, 1.3224] (allowed asymptotically: 113)
+per-level constants, depths 3-3: 17 levels, c_j in [0.9221, 1.0845] (allowed asymptotically: 113)
+per-level constants, depths 4-5: 36 levels, c_j in [0.9686, 1.0378] (allowed asymptotically: 113)
+per-level constants, depths 6-9: 54 levels, c_j in [0.9833, 1.0209] (allowed asymptotically: 113)
+per-level constants, depths 10-18: 21 levels, c_j in [0.9983, 1.0022] (allowed asymptotically: 113)
+
+# Raw output
+# p=29 k=100 J=5 paths=200000 mode=M
+k=100 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=100 j=2 nfac=29 W=4.90677e-05 se=9.76e-09 rel=0.0002
+k=100 j=3 nfac=29 W=3.68461e-07 se=3.06e-10 rel=0.0008
+k=100 j=4 nfac=29 W=2.58607e-09 se=2.81e-12 rel=0.0011
+k=100 j=5 nfac=29 W=1.77300e-11 se=2.23e-14 rel=0.0013
+# p=29 k=300 J=6 paths=200000 mode=M
+k=300 j=1 nfac=0 W=2.80000e+01 se=6.53e-10 rel=0.0000
+k=300 j=2 nfac=29 W=2.44825e-01 se=1.88e-04 rel=0.0008
+k=300 j=3 nfac=29 W=1.68168e-03 se=1.64e-06 rel=0.0010
+k=300 j=4 nfac=29 W=1.17646e-05 se=1.46e-08 rel=0.0012
+k=300 j=5 nfac=29 W=8.18162e-08 se=1.23e-10 rel=0.0015
+k=300 j=6 nfac=29 W=5.64880e-10 se=9.62e-13 rel=0.0017
+# p=29 k=1000 J=8 paths=200000 mode=M
+k=1000 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=1000 j=2 nfac=29 W=6.44640e-05 se=2.57e-08 rel=0.0004
+k=1000 j=3 nfac=29 W=4.31435e-07 se=2.58e-10 rel=0.0006
+k=1000 j=4 nfac=29 W=2.98057e-09 se=2.65e-12 rel=0.0009
+k=1000 j=5 nfac=29 W=2.05263e-11 se=2.26e-14 rel=0.0011
+k=1000 j=6 nfac=29 W=1.40501e-13 se=1.83e-16 rel=0.0013
+k=1000 j=7 nfac=29 W=9.72035e-16 se=1.48e-18 rel=0.0015
+k=1000 j=8 nfac=29 W=6.70715e-18 se=1.15e-20 rel=0.0017
+# p=29 k=3000 J=9 paths=200000 mode=M
+k=3000 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=3000 j=2 nfac=29 W=6.26415e-05 se=3.99e-08 rel=0.0006
+k=3000 j=3 nfac=29 W=4.15060e-07 se=3.60e-10 rel=0.0009
+k=3000 j=4 nfac=29 W=2.96209e-09 se=3.55e-12 rel=0.0012
+k=3000 j=5 nfac=29 W=2.03884e-11 se=2.82e-14 rel=0.0014
+k=3000 j=6 nfac=29 W=1.40158e-13 se=2.21e-16 rel=0.0016
+k=3000 j=7 nfac=29 W=9.65920e-16 se=1.70e-18 rel=0.0018
+k=3000 j=8 nfac=29 W=6.66931e-18 se=1.31e-20 rel=0.0020
+k=3000 j=9 nfac=29 W=4.60361e-20 se=9.85e-23 rel=0.0021
+# p=29 k=10000 J=10 paths=200000 mode=M
+k=10000 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=10000 j=2 nfac=29 W=4.68140e-05 se=1.87e-08 rel=0.0004
+k=10000 j=3 nfac=29 W=3.30053e-07 se=2.52e-10 rel=0.0008
+k=10000 j=4 nfac=29 W=2.29456e-09 se=2.34e-12 rel=0.0010
+k=10000 j=5 nfac=29 W=1.57389e-11 se=1.96e-14 rel=0.0012
+k=10000 j=6 nfac=29 W=1.08496e-13 se=1.56e-16 rel=0.0014
+k=10000 j=7 nfac=29 W=7.47791e-16 se=1.22e-18 rel=0.0016
+k=10000 j=8 nfac=29 W=5.17384e-18 se=9.46e-21 rel=0.0018
+k=10000 j=9 nfac=29 W=3.57319e-20 se=7.20e-23 rel=0.0020
+k=10000 j=10 nfac=29 W=2.46624e-22 se=5.46e-25 rel=0.0022
+# p=29 k=100000 J=13 paths=200000 mode=M
+k=100000 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=100000 j=2 nfac=29 W=7.21139e-05 se=3.76e-08 rel=0.0005
+k=100000 j=3 nfac=29 W=5.32149e-07 se=5.74e-10 rel=0.0011
+k=100000 j=4 nfac=29 W=3.62009e-09 se=4.54e-12 rel=0.0013
+k=100000 j=5 nfac=29 W=2.48803e-11 se=3.56e-14 rel=0.0014
+k=100000 j=6 nfac=29 W=1.68934e-13 se=2.66e-16 rel=0.0016
+k=100000 j=7 nfac=29 W=1.16655e-15 se=2.06e-18 rel=0.0018
+k=100000 j=8 nfac=29 W=8.04554e-18 se=1.58e-20 rel=0.0020
+k=100000 j=9 nfac=29 W=5.54832e-20 se=1.19e-22 rel=0.0021
+k=100000 j=10 nfac=29 W=3.83056e-22 se=8.96e-25 rel=0.0023
+k=100000 j=11 nfac=29 W=2.64508e-24 se=6.70e-27 rel=0.0025
+k=100000 j=12 nfac=29 W=1.82828e-26 se=5.04e-29 rel=0.0028
+k=100000 j=13 nfac=29 W=1.26253e-28 se=3.72e-31 rel=0.0029
+# p=29 k=1000000 J=16 paths=200000 mode=M
+k=1000000 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=1000000 j=2 nfac=29 W=5.55237e-05 se=2.75e-08 rel=0.0005
+k=1000000 j=3 nfac=29 W=3.76030e-07 se=3.37e-10 rel=0.0009
+k=1000000 j=4 nfac=29 W=2.52143e-09 se=2.92e-12 rel=0.0012
+k=1000000 j=5 nfac=29 W=1.75498e-11 se=2.41e-14 rel=0.0014
+k=1000000 j=6 nfac=29 W=1.22345e-13 se=2.03e-16 rel=0.0017
+k=1000000 j=7 nfac=29 W=8.43149e-16 se=1.54e-18 rel=0.0018
+k=1000000 j=8 nfac=29 W=5.81489e-18 se=1.17e-20 rel=0.0020
+k=1000000 j=9 nfac=29 W=4.01033e-20 se=8.82e-23 rel=0.0022
+k=1000000 j=10 nfac=29 W=2.77523e-22 se=6.68e-25 rel=0.0024
+k=1000000 j=11 nfac=29 W=1.91923e-24 se=5.01e-27 rel=0.0026
+k=1000000 j=12 nfac=29 W=1.32534e-26 se=3.68e-29 rel=0.0028
+k=1000000 j=13 nfac=29 W=9.15531e-29 se=2.76e-31 rel=0.0030
+k=1000000 j=14 nfac=29 W=6.31097e-31 se=1.99e-33 rel=0.0032
+k=1000000 j=15 nfac=29 W=4.36486e-33 se=1.47e-35 rel=0.0034
+k=1000000 j=16 nfac=29 W=3.01973e-35 se=1.10e-37 rel=0.0037
+# p=29 k=10000000 J=18 paths=200000 mode=M
+k=10000000 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=10000000 j=2 nfac=29 W=5.51373e-05 se=1.68e-08 rel=0.0003
+k=10000000 j=3 nfac=0 W=1.59898e-03 se=4.86e-07 rel=0.0003
+k=10000000 j=4 nfac=29 W=1.10693e-05 se=7.98e-09 rel=0.0007
+k=10000000 j=5 nfac=29 W=7.65427e-08 se=7.65e-11 rel=0.0010
+k=10000000 j=6 nfac=29 W=5.28613e-10 se=6.49e-13 rel=0.0012
+k=10000000 j=7 nfac=29 W=3.65547e-12 se=5.33e-15 rel=0.0015
+k=10000000 j=8 nfac=29 W=2.52264e-14 se=4.19e-17 rel=0.0017
+k=10000000 j=9 nfac=29 W=1.74152e-16 se=3.26e-19 rel=0.0019
+k=10000000 j=10 nfac=29 W=1.20078e-18 se=2.47e-21 rel=0.0021
+k=10000000 j=11 nfac=29 W=8.29562e-21 se=1.87e-23 rel=0.0022
+k=10000000 j=12 nfac=29 W=5.73646e-23 se=1.41e-25 rel=0.0025
+k=10000000 j=13 nfac=29 W=3.95875e-25 se=1.05e-27 rel=0.0026
+k=10000000 j=14 nfac=29 W=2.73105e-27 se=7.69e-30 rel=0.0028
+k=10000000 j=15 nfac=29 W=1.89002e-29 se=5.73e-32 rel=0.0030
+k=10000000 j=16 nfac=29 W=1.30632e-31 se=4.22e-34 rel=0.0032
+k=10000000 j=17 nfac=29 W=9.02525e-34 se=3.09e-36 rel=0.0034
+k=10000000 j=18 nfac=29 W=6.22310e-36 se=2.25e-38 rel=0.0036
+# p=29 k=869 J=8 paths=200000 mode=M
+k=869 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=869 j=2 nfac=29 W=4.68166e-05 se=1.88e-08 rel=0.0004
+k=869 j=3 nfac=29 W=2.98909e-07 se=1.80e-10 rel=0.0006
+k=869 j=4 nfac=29 W=2.01665e-09 se=1.83e-12 rel=0.0009
+k=869 j=5 nfac=29 W=1.39002e-11 se=1.60e-14 rel=0.0012
+k=869 j=6 nfac=29 W=9.56532e-14 se=1.29e-16 rel=0.0014
+k=869 j=7 nfac=29 W=6.60679e-16 se=1.04e-18 rel=0.0016
+k=869 j=8 nfac=29 W=4.56007e-18 se=8.13e-21 rel=0.0018
+# p=29 k=870 J=8 paths=200000 mode=M
+k=870 j=1 nfac=0 W=2.80000e+01 se=6.53e-10 rel=0.0000
+k=870 j=2 nfac=29 W=2.44494e-01 se=1.88e-04 rel=0.0008
+k=870 j=3 nfac=29 W=1.70928e-03 se=1.79e-06 rel=0.0010
+k=870 j=4 nfac=29 W=1.22797e-05 se=1.73e-08 rel=0.0014
+k=870 j=5 nfac=29 W=8.58607e-08 se=1.44e-10 rel=0.0017
+k=870 j=6 nfac=29 W=5.90678e-10 se=1.09e-12 rel=0.0018
+k=870 j=7 nfac=29 W=4.07522e-12 se=8.34e-15 rel=0.0020
+k=870 j=8 nfac=29 W=2.81466e-14 se=6.29e-17 rel=0.0022
+# p=29 k=871 J=8 paths=200000 mode=M
+k=871 j=1 nfac=0 W=2.80000e+01 se=6.53e-10 rel=0.0000
+k=871 j=2 nfac=0 W=8.12000e+02 se=0.00e+00 rel=0.0000
+k=871 j=3 nfac=29 W=5.81912e+00 se=3.79e-03 rel=0.0007
+k=871 j=4 nfac=29 W=4.00007e-02 se=3.73e-05 rel=0.0009
+k=871 j=5 nfac=29 W=2.75529e-04 se=3.31e-07 rel=0.0012
+k=871 j=6 nfac=29 W=1.90358e-06 se=2.71e-09 rel=0.0014
+k=871 j=7 nfac=29 W=1.31484e-08 se=2.15e-11 rel=0.0016
+k=871 j=8 nfac=29 W=9.07951e-11 se=1.67e-13 rel=0.0018
+# p=29 k=872 J=8 paths=200000 mode=M
+k=872 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=872 j=2 nfac=0 W=2.27996e-01 se=8.22e-10 rel=0.0000
+k=872 j=3 nfac=0 W=6.61189e+00 se=0.00e+00 rel=0.0000
+k=872 j=4 nfac=29 W=4.70024e-02 se=3.19e-05 rel=0.0007
+k=872 j=5 nfac=29 W=3.25299e-04 se=3.17e-07 rel=0.0010
+k=872 j=6 nfac=29 W=2.24615e-06 se=2.73e-09 rel=0.0012
+k=872 j=7 nfac=29 W=1.55132e-08 se=2.23e-11 rel=0.0014
+k=872 j=8 nfac=29 W=1.07138e-10 se=1.76e-13 rel=0.0016
+# p=29 k=873 J=8 paths=200000 mode=M
+k=873 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=873 j=2 nfac=29 W=5.51198e-05 se=1.68e-08 rel=0.0003
+k=873 j=3 nfac=0 W=1.59847e-03 se=4.86e-07 rel=0.0003
+k=873 j=4 nfac=0 W=4.63557e-02 se=1.41e-05 rel=0.0003
+k=873 j=5 nfac=29 W=3.25279e-04 se=2.49e-07 rel=0.0008
+k=873 j=6 nfac=29 W=2.24312e-06 se=2.32e-09 rel=0.0010
+k=873 j=7 nfac=29 W=1.54899e-08 se=1.96e-11 rel=0.0013
+k=873 j=8 nfac=29 W=1.06965e-10 se=1.59e-13 rel=0.0015
+# p=29 k=874 J=8 paths=200000 mode=M
+k=874 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=874 j=2 nfac=29 W=5.91831e-05 se=3.04e-08 rel=0.0005
+k=874 j=3 nfac=29 W=4.19510e-07 se=3.84e-10 rel=0.0009
+k=874 j=4 nfac=0 W=1.21658e-05 se=1.11e-08 rel=0.0009
+k=874 j=5 nfac=0 W=3.52808e-04 se=3.23e-07 rel=0.0009
+k=874 j=6 nfac=29 W=2.48716e-06 se=3.01e-09 rel=0.0012
+k=874 j=7 nfac=29 W=1.71514e-08 se=2.45e-11 rel=0.0014
+k=874 j=8 nfac=29 W=1.18327e-10 se=1.93e-13 rel=0.0016
+# p=29 k=875 J=8 paths=200000 mode=M
+k=875 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=875 j=2 nfac=29 W=6.57639e-05 se=4.05e-08 rel=0.0006
+k=875 j=3 nfac=29 W=4.51836e-07 se=4.23e-10 rel=0.0009
+k=875 j=4 nfac=29 W=3.23138e-09 se=3.72e-12 rel=0.0012
+k=875 j=5 nfac=0 W=9.37100e-08 se=1.08e-10 rel=0.0012
+k=875 j=6 nfac=0 W=2.71759e-06 se=3.13e-09 rel=0.0012
+k=875 j=7 nfac=29 W=1.90789e-08 se=2.69e-11 rel=0.0014
+k=875 j=8 nfac=29 W=1.31851e-10 se=2.14e-13 rel=0.0016
+# p=29 k=876 J=8 paths=200000 mode=M
+k=876 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=876 j=2 nfac=29 W=7.99293e-05 se=5.95e-08 rel=0.0007
+k=876 j=3 nfac=29 W=5.28994e-07 se=5.26e-10 rel=0.0010
+k=876 j=4 nfac=29 W=3.72990e-09 se=5.25e-12 rel=0.0014
+k=876 j=5 nfac=29 W=2.58427e-11 se=4.17e-14 rel=0.0016
+k=876 j=6 nfac=0 W=7.49439e-10 se=1.21e-12 rel=0.0016
+k=876 j=7 nfac=0 W=2.17337e-08 se=3.50e-11 rel=0.0016
+k=876 j=8 nfac=29 W=1.52062e-10 se=2.80e-13 rel=0.0018
+# p=29 k=877 J=8 paths=200000 mode=M
+k=877 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=877 j=2 nfac=29 W=5.52949e-05 se=2.81e-08 rel=0.0005
+k=877 j=3 nfac=29 W=3.64226e-07 se=2.50e-10 rel=0.0007
+k=877 j=4 nfac=29 W=2.48540e-09 se=2.36e-12 rel=0.0010
+k=877 j=5 nfac=29 W=1.72456e-11 se=2.06e-14 rel=0.0012
+k=877 j=6 nfac=29 W=1.19184e-13 se=1.71e-16 rel=0.0014
+k=877 j=7 nfac=0 W=3.45633e-12 se=4.96e-15 rel=0.0014
+k=877 j=8 nfac=0 W=1.00234e-10 se=1.44e-13 rel=0.0014
+# p=29 k=878 J=8 paths=200000 mode=M
+k=878 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=878 j=2 nfac=29 W=6.25485e-05 se=2.75e-08 rel=0.0004
+k=878 j=3 nfac=29 W=4.44476e-07 se=3.66e-10 rel=0.0008
+k=878 j=4 nfac=29 W=3.01614e-09 se=3.73e-12 rel=0.0012
+k=878 j=5 nfac=29 W=2.08112e-11 se=2.88e-14 rel=0.0014
+k=878 j=6 nfac=29 W=1.43708e-13 se=2.25e-16 rel=0.0016
+k=878 j=7 nfac=29 W=9.90739e-16 se=1.74e-18 rel=0.0018
+k=878 j=8 nfac=0 W=2.87314e-14 se=5.05e-17 rel=0.0018
+# p=29 k=879 J=8 paths=200000 mode=M
+k=879 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=879 j=2 nfac=29 W=5.10886e-05 se=4.06e-08 rel=0.0008
+k=879 j=3 nfac=29 W=3.66803e-07 se=2.93e-10 rel=0.0008
+k=879 j=4 nfac=29 W=2.60390e-09 se=2.69e-12 rel=0.0010
+k=879 j=5 nfac=29 W=1.77766e-11 se=2.11e-14 rel=0.0012
+k=879 j=6 nfac=29 W=1.22648e-13 se=1.75e-16 rel=0.0014
+k=879 j=7 nfac=29 W=8.45775e-16 se=1.38e-18 rel=0.0016
+k=879 j=8 nfac=29 W=5.84213e-18 se=1.06e-20 rel=0.0018
+# p=29 k=880 J=8 paths=200000 mode=M
+k=880 j=1 nfac=29 W=7.86194e-03 se=0.00e+00 rel=0.0000
+k=880 j=2 nfac=29 W=6.44560e-05 se=2.58e-08 rel=0.0004
+k=880 j=3 nfac=29 W=4.42778e-07 se=3.70e-10 rel=0.0008
+k=880 j=4 nfac=29 W=2.99864e-09 se=3.21e-12 rel=0.0011
+k=880 j=5 nfac=29 W=2.08667e-11 se=2.67e-14 rel=0.0013
+k=880 j=6 nfac=29 W=1.44461e-13 se=2.14e-16 rel=0.0015
+k=880 j=7 nfac=29 W=1.00208e-15 se=1.77e-18 rel=0.0018
+k=880 j=8 nfac=29 W=6.92806e-18 se=1.38e-20 rel=0.0020
+
+# Exact sums S_k, S^M_k (window.c with J = k)
+# p=29 k=1 Jmax=1 window starts at n=2 (27 factorials)
+k=1 j=1 v=0 nfac=27 | cos: W=2.0834e-05 m/(2/pi)^n=0.1468 c=1.0000 A=1.0000 | M: W=1.0592e-02 m/(3/4)^n=0.8936 c=1.0000 A=1.0000
+# p=29 k=2 Jmax=2 window starts at n=2 (56 factorials)
+k=2 j=1 v=1 nfac=29 | cos: W=1.7110e-05 m/(2/pi)^n=0.2976 c=1.0000 A=1.0000 | M: W=7.8619e-03 m/(3/4)^n=1.1792 c=1.0000 A=1.0000
+k=2 j=2 v=0 nfac=27 | cos: W=1.1321e-09 m/(2/pi)^n=0.3999 c=1.1259 A=1.1259 | M: W=9.5897e-05 m/(3/4)^n=1.0548 c=0.9420 A=0.9420
+# p=29 k=3 Jmax=3 window starts at n=2 (85 factorials)
+k=3 j=1 v=2 nfac=29 | cos: W=1.7110e-05 m/(2/pi)^n=0.2976 c=1.0000 A=1.0000 | M: W=7.8619e-03 m/(3/4)^n=1.1792 c=1.0000 A=1.0000
+k=3 j=2 v=1 nfac=29 | cos: W=1.1903e-09 m/(2/pi)^n=0.8590 c=1.3598 A=1.3598 | M: W=5.9222e-05 m/(3/4)^n=1.0474 c=1.0415 A=1.0415
+k=3 j=3 v=0 nfac=27 | cos: W=1.2483e-13 m/(2/pi)^n=1.0274 c=0.6947 A=0.9446 | M: W=7.0840e-07 m/(3/4)^n=0.9937 c=0.9806 A=1.0213
+# p=29 k=4 Jmax=4 window starts at n=2 (114 factorials)
+k=4 j=1 v=3 nfac=29 | cos: W=1.7110e-05 m/(2/pi)^n=0.2976 c=1.0000 A=1.0000 | M: W=7.8619e-03 m/(3/4)^n=1.1792 c=1.0000 A=1.0000
+k=4 j=2 v=2 nfac=29 | cos: W=2.2653e-09 m/(2/pi)^n=1.1004 c=2.0202 A=2.0202 | M: W=6.5751e-05 m/(3/4)^n=1.1015 c=1.0995 A=1.0995
+k=4 j=3 v=1 nfac=29 | cos: W=2.4854e-13 m/(2/pi)^n=0.7890 c=2.3349 A=4.7170 | M: W=4.5152e-07 m/(3/4)^n=0.9906 c=1.0040 A=1.1039
+k=4 j=4 v=0 nfac=27 | cos: W=1.9720e-17 m/(2/pi)^n=1.0030 c=0.5383 A=2.5393 | M: W=5.5754e-09 m/(3/4)^n=0.9995 c=1.0064 A=1.1110
+# p=29 k=5 Jmax=5 window starts at n=2 (143 factorials)
+k=5 j=1 v=4 nfac=29 | cos: W=1.7110e-05 m/(2/pi)^n=0.2976 c=1.0000 A=1.0000 | M: W=7.8619e-03 m/(3/4)^n=1.1792 c=1.0000 A=1.0000
+k=5 j=2 v=3 nfac=29 | cos: W=1.0629e-09 m/(2/pi)^n=1.4630 c=0.7130 A=0.7130 | M: W=7.9856e-05 m/(3/4)^n=1.1842 c=1.2421 A=1.2421
+k=5 j=3 v=2 nfac=29 | cos: W=3.7594e-14 m/(2/pi)^n=0.9473 c=0.6270 A=0.4470 | M: W=5.2870e-07 m/(3/4)^n=1.0003 c=0.9585 A=1.1906
+k=5 j=4 v=1 nfac=29 | cos: W=2.5374e-18 m/(2/pi)^n=1.0072 c=1.1252 A=0.5030 | M: W=3.9389e-09 m/(3/4)^n=1.0011 c=1.0778 A=1.2831
+k=5 j=5 v=0 nfac=27 | cos: W=3.7509e-22 m/(2/pi)^n=1.0205 c=0.9858 A=0.4958 | M: W=4.8636e-11 m/(3/4)^n=1.0000 c=1.0058 A=1.2906
+# p=29 k=6 Jmax=6 window starts at n=2 (172 factorials)
+k=6 j=1 v=5 nfac=29 | cos: W=1.7110e-05 m/(2/pi)^n=0.2976 c=1.0000 A=1.0000 | M: W=7.8619e-03 m/(3/4)^n=1.1792 c=1.0000 A=1.0000
+k=6 j=2 v=4 nfac=29 | cos: W=1.5178e-09 m/(2/pi)^n=1.3105 c=1.1366 A=1.1366 | M: W=5.5316e-05 m/(3/4)^n=1.0442 c=0.9758 A=0.9758
+k=6 j=3 v=3 nfac=29 | cos: W=1.7133e-13 m/(2/pi)^n=1.2742 c=1.4876 A=1.6908 | M: W=3.6392e-07 m/(3/4)^n=1.0004 c=0.9523 A=0.9293
+k=6 j=4 v=2 nfac=29 | cos: W=5.0318e-18 m/(2/pi)^n=1.0019 c=0.4922 A=0.8322 | M: W=2.5258e-09 m/(3/4)^n=0.9998 c=1.0053 A=0.9342
+k=6 j=5 v=1 nfac=29 | cos: W=1.4566e-22 m/(2/pi)^n=0.9831 c=0.4944 A=0.4114 | M: W=1.7354e-11 m/(3/4)^n=0.9999 c=0.9952 A=0.9297
+k=6 j=6 v=0 nfac=27 | cos: W=9.1177e-27 m/(2/pi)^n=1.0159 c=0.4193 A=0.1725 | M: W=2.1305e-13 m/(3/4)^n=1.0000 c=1.0001 A=0.9297
