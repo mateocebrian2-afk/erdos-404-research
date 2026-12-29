@@ -1,7 +1,7 @@
 /* Faster version of runway_cover.c (same mathematics, same output format).
    1. The subset sums of the first k elements are enumerated explicitly (2^k values) and set in the bitset.
    2. Each remaining element e is added by dst = src | rot(src, e) with pointer swapping (no memcpy).
-   Usage: runway_cover2 p g w cmin cmax [k]   (default k = 23; small k tests the shift path) */
+   Usage: runway_cover2 p g w cmin cmax [k [stop_at_first_failure]]   (default k = 23; small k tests the shift path) */
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdint.h>
@@ -19,7 +19,7 @@ static inline uint64_t get64(const uint64_t*src, uint64_t s){
 }
 int main(int argc,char**argv){
   int p=atoi(argv[1]), g=atoi(argv[2]), w=atoi(argv[3]); long cmin=atol(argv[4]), cmax=atol(argv[5]);
-  int kexp = argc>6 ? atoi(argv[6]) : 23;
+  int kexp = argc>6 ? atoi(argv[6]) : 23; int stopfail = argc>7 ? atoi(argv[7]) : 0;
   int M=w-1+g; uint64_t pm=1; for(int i=0;i<M;i++) pm*=p; N=pm;
   uint64_t nw=(N+63)/64; W=nw+2;
   uint64_t *A=calloc(W,8), *B=calloc(W,8);
@@ -60,6 +60,7 @@ int main(int argc,char**argv){
     int full=(cnt==N); if(!full){allok=0;nfail++;}
     printf("p=%d g=%d w=%d c=%ld: covered %llu / %llu %s\n",p,g,w,c,(unsigned long long)cnt,(unsigned long long)N,full?"FULL":"NOT FULL");
     fflush(stdout);
+    if(!full && stopfail){ printf("SUMMARY p=%d g=%d w=%d: stopped at first failure c=%ld\n",p,g,w,c); return 0; }
   }
   printf("SUMMARY p=%d g=%d w=%d c in [%ld,%ld): %s (%ld not full)\n",p,g,w,cmin,cmax,allok?"ALL FULL":"SOME NOT FULL",nfail);
   return 0;

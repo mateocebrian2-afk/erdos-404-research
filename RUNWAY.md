@@ -127,3 +127,28 @@ Logs: [runway_p13.log](logs/runway_p13.log), [runway_p13_small.log](logs/runway_
 Covering $\mathbb Z/13^{w-1+g}$ needs $2^{13w}\ge13^{w-1+g}$, roughly $w\ge0.4(g-1)$, and the bitset has $13^{w-1+g}$ bits. For depth 8, three blocks leave a margin of only 4, and four blocks need $13^{11}$ bits, about 225 GB. So exhaustive verification ends at depth 7.
 
 As $v(D)\to\infty$, the normalised runway converges 13-adically to the signed falling products $(L-1)(L-2)\cdots(L-t)$ with $L=13w$. After dividing by $(L-1)!$, crossing a very deep gate amounts to approximating a target by signed sums $\sum\pm1/s!$, $s<L$, to precision $13^{g}$. That is a question of the same kind as the original one: the reflection of [OBSTRUCTION.md](OBSTRUCTION.md) §5. This is why the finite checks do not feed an induction on depth.
+
+## 6. Other primes (29 December 2026)
+
+The same exact check works for every prime. [runway/scan_primes.py](runway/scan_primes.py) looks, for $g=1,2,\dots$, for the shortest runway of $w\le p$ blocks that covers $\mathbb Z/p^{w-1+g}$ for every configuration $c \bmod p^{w-1}$. Runways of at most $p$ blocks contain no other deep gate.
+
+The scan stops when no admissible $w$ fits in about $10^{10}$ bits. Logs: [logs/scan_primes_a.log](logs/scan_primes_a.log), [logs/scan_primes_b.log](logs/scan_primes_b.log) and [logs/scan_p19_g7.log](logs/scan_p19_g7.log).
+
+| $p$ | runway $w$ for depth $g=1,2,\dots$ | gates transparent up to depth | why it stops | consequence |
+|---|---|---|---|---|
+| 3 | 1 | **1** | depth 2 fails for every $w\le3$ | — |
+| 5 | 1, 2, 4, 5 | **4** | depth 5 fails for every $w\le5$ | $f(1,5)\ge780$ (the certificate $1001$ is better) |
+| 7 | 1, 1, 3, 4, 4, 5 | **6** | depth 7 fails with $w=5$; $w=6$ needs $16\,807$ configurations | $f(1,7)\ge137\,256$ |
+| 11 | 1, 1, 2, 2, 3, 3 | **6** | depth 7 fails with $w=3$; $w=4$ needs $11^{10}$ bits | $f(1,11)\ge1\,948\,716$ |
+| 13 | 1, 1, 2, 2, 3, 3, 3 | **7** | see Section 5 | $f(1,13)\ge67\,977\,559$ |
+| 17 | 1, 1, 1, 2, 2, 2 | **6** | depth 7 fails with $w=2$; $w=3$ needs $17^9$ bits | $f(1,17)\ge25\,646\,166$ |
+| 19 | 1, 1, 1, 2, 2, 2 | **6** | depth 7 fails with $w=2$ (92 100 of $1.7\cdot10^{10}$ classes missing) | $f(1,19)\ge49\,659\,540$ |
+| 23 | 1, 1, 1, 1, 2, 2 | **6** | depth 7 with $w=2$ needs $23^8$ bits | $f(1,23)\ge154\,764\,792$ |
+
+**Where the bounds come from.** For $a=1$ the first gate is always passed, since $1+(p-1)!\equiv0\pmod p$ by Wilson's theorem. Every gate below $p^{G+1}$ is then crossed, where $G$ is the depth in the table.
+
+At $D=p^{G+1}$ the runway for depth $G$ is applied in the configuration $c\equiv0\pmod p$. That configuration was checked as well, and it reaches every residue. The partial sum therefore falls short of the gate by only one digit, which gives $f(1,p)\ge v(p^{G+1}!)-1=(p^{G+1}-1)/(p-1)-1$.
+
+The same reasoning as in Section 3 shows two things for these primes. Only gates at multiples of $p^{G+1}$ can stop a partial sum that is on track. And every starting point that does not lie inside the runway of a deep gate has either an explicit small value, decided at its first gate, or a value of at least $v(p^{G+1}!)-1$. The first-gate tables for $p\ne13$ are not written out here.
+
+**The primes 3 and 5 are genuinely different.** For them the method fails for a mathematical reason, not for lack of memory. A runway short enough to contain no other deep gate cannot reach every residue: $p=3$ fails already at depth 2, and $p=5$ at depth 5. This matches the plateaus for $p=3$ in [EVIDENCE.md](EVIDENCE.md), where reachable classes are lost at the first deep gates but never all of them. For $p\ge7$ the scan always stopped for lack of memory or time, never because every admissible runway had been shown to fail.
