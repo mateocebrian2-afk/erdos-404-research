@@ -1,0 +1,7 @@
+Decoupling threshold for p=13 with the proved constants of Lemma B (DEPTH.md, section 5).
+Inputs: sum_{k<=7} S_k(1,13) = 0.0154 (FOURIER.md); full blocks A_j = 0.2303, 1.7497, 1.3983, 1.3090, 1.3168 (j=1..5), 1.5956 (j>=6);
+first block 0.00706973 (j=8), 0.007409 (j>=9); gates m=1.  Bound: S_k <= (12/13) prod_levels (13*C*bound_level), k=8..600.
+rigorous-constant threshold C** = 10.95
+C= 5  bound on sum_k S_k(1,13): 0.0154
+C= 8  bound on sum_k S_k(1,13): 0.0221
+C= 10  bound on sum_k S_k(1,13): 0.1876

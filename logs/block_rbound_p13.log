@@ -1,0 +1,13 @@
+p=13 j0=2 (mod p^1, 1 classes): max_n0 R=630.381947 at n0=0  => m_j(n0) <= 630.3819 (2/pi)^p for all blocks, all j>=2
+p=13 j0=3 (mod p^2, 13 classes): max_n0 R=50.333863 at n0=13  => m_j(n0) <= 50.3339 (2/pi)^p for all blocks, all j>=3
+p=13 j0=4 (mod p^3, 169 classes): max_n0 R=5.308794 at n0=1950  => m_j(n0) <= 5.3088 (2/pi)^p for all blocks, all j>=4
+p=13 j0=5 (mod p^4, 2197 classes): max_n0 R=1.963246 at n0=0  => m_j(n0) <= 1.9632 (2/pi)^p for all blocks, all j>=5
+p=13 j0=2 first block n=2..12: R=157.733357  => m_j <= 1.09801 for all j>=2
+p=13 j0=3 first block n=2..12: R=12.843798  => m_j <= 0.0894077 for all j>=3
+p=13 j0=4 first block n=2..12: R=2.005299  => m_j <= 0.0139592 for all j>=4
+p=13 j0=5 first block n=2..12: R=1.158796  => m_j <= 0.00806656 for all j>=5
+p=13 j0=6 first block n=2..12: R=1.068771  => m_j <= 0.00743988 for all j>=6
+p=13 j0=7 first block n=2..12: R=1.064683  => m_j <= 0.00741142 for all j>=7
+p=13 j0=8 first block n=2..12: R=1.064336  => m_j <= 0.00740901 for all j>=8
+p=13 j0=9 first block n=2..12: R=1.064335  => m_j <= 0.007409 for all j>=9
+p=13 j0=6 (mod p^5, 28561 classes): max_n0 R=1.595620 at n0=0  => m_j(n0) <= 1.5956 (2/pi)^p for all blocks, all j>=6

@@ -1,0 +1,13 @@
+p=13 j=1 classes=1  max m=0.000649601 (=0.2303 x (2/pi)^p) at n0=0 (v_p=1)   min m=0.000649601 (=0.2303 x) at n0=0
+p=13 j=2 classes=13  max m=0.00493646 (=1.7497 x (2/pi)^p) at n0=13 (v_p=1)   min m=0.00176524 (=0.6257 x) at n0=130
+p=13 j=3 classes=169  max m=0.00394503 (=1.3983 x (2/pi)^p) at n0=1872 (v_p=1)   min m=0.00225264 (=0.7985 x) at n0=1092
+p=13 j=4 classes=2197  max m=0.00369295 (=1.3090 x (2/pi)^p) at n0=20930 (v_p=1)   min m=0.00227587 (=0.8067 x) at n0=14274
+p=13 j=1 level-0 block n=2..12 (11 elements)  m=0.00121244
+p=13 j=2 level-0 block n=2..12 (11 elements)  m=0.00593738
+p=13 j=3 level-0 block n=2..12 (11 elements)  m=0.00734746
+p=13 j=4 level-0 block n=2..12 (11 elements)  m=0.00685793
+p=13 j=5 level-0 block n=2..12 (11 elements)  m=0.00707516
+p=13 j=6 level-0 block n=2..12 (11 elements)  m=0.00707015
+p=13 j=7 level-0 block n=2..12 (11 elements)  m=0.00706974
+p=13 j=8 level-0 block n=2..12 (11 elements)  m=0.00706973
+p=13 j=5 classes=28561  max m=0.0037151 (=1.3168 x (2/pi)^p) at n0=220857 (v_p=1)   min m=0.00234158 (=0.8300 x) at n0=185640
