@@ -252,5 +252,39 @@ For a single block at precision $j$, let $\lambda_j(n_0)$ be its worst fibre sum
 * **High precision**, above $(p-1)\log_p(pv)$: deterministic alignment in joint runs. The alignment identity (§7) and twist control (§8) describe the worst case exactly.
 * **Middle**: everything in between, about $(p-1)\log_p(pk)-p/2$ levels. That is logarithmically many, but unbounded. Near-alignments occur by chance, as extreme values of pseudo-random points. Worst-case chaining fails, and there is no deterministic structure to exploit.
 
-**The open core, localized.** What part 2 needs, beyond the structure already established, is decoupling for the middle levels. Near-alignments that occur by chance at different middle levels must not be positively correlated by more than a constant per level. This is a pseudo-randomness statement about the residues of factorial unit parts at moderate precision. The exact data of §5 (precision up to 8 for $p=13$, up to 7 for $p=17,19$) lie mostly in the low regime, with $p=13$ reaching the start of the middle one. There the per-level constants never exceed $3$.
+**The open core, localized.** What part 2 needs, beyond the structure already established, is decoupling for the middle levels. Near-alignments that occur by chance at different middle levels must not be positively correlated by more than a constant per level. This is a pseudo-randomness statement about the residues of factorial unit parts at moderate precision. The exact data of §5 (precision up to 8 for $p=13$, up to 7 for $p=17,19$) lie mostly in the low regime, with $p=13$ reaching the start of the middle one. There the per-level constants never exceed $3$. §10 tests the middle regime directly.
 
+
+## 10. The middle regime, tested directly
+
+Two computations probe the levels where §9 locates the open core.
+
+**Exact $S_9(1,13)$.** $S_9(1,13)=2.2724\cdot10^{-14}$ ([fourier/pc_last2.c](fourier/pc_last2.c); [logs/S9_p13_per_level.log](logs/S9_p13_per_level.log)). The program tabulates the levels of precision at most $7$ by dynamic programming and evaluates the two finest levels on the fly. The run is split into two halves, which agree by the symmetry $w\to-w$, and the same program reproduces $S_8(1,13)$. The per-level constants of §5 are:
+
+| precision $j$ | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|
+| level $v$ | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| $c_j$ | 1.590 | 0.504 | 0.774 | 0.862 | 0.881 | 0.826 | 0.927 | 0.981 |
+
+The total ratio to the independent model is $0.353$. Level $1$ at precision $8$ sits at the crossover into the middle regime ($j\approx8.3$, §9). Level $0$ at precision $9$ is the first block at the onset of deterministic alignment: $12!<13^9$, so its residues are the integers themselves. Neither shows an excess, and every constant from precision $3$ on is below $1$. The partial sum $\sum_{k\le9}S_k(1,13)$ is still $0.0154084$, so the finite form of Theorem 1 of [FOURIER.md](FOURIER.md) covers every residue mod $13^9$.
+
+**Do chance near-alignments at adjacent levels attract each other?** This is the two-level case of the decoupling that §9 asks for. Take block $v$ at precision $j$ and block $v+1$ at precision $j-1$, with a random start $n_0\equiv0\pmod p$ and no gate in between. After absorbing the unit part of $n_0!$ into the character $w$, their values are
+$$b_1(w)=\prod_{r<p}\Big|\cos\frac{\pi wP_r}{p^{j}}\Big|,\qquad b_2(w)=\prod_{r<p}\Big|\cos\frac{\pi wQP'_r}{p^{j-1}}\Big|,$$
+where $P_r=\prod_{s\le r}(n_0+s)$, $P'_r=\prod_{s\le r}(n_0+p+s)$, and $Q=P_{p-1}$ times the unit part of $n_0+p$. For thresholds $\tau$ we measure $r_{21}=\mathbb E[b_2\mid b_1>\tau]/\mathbb E[b_2]$ and $r_{12}=\mathbb E[b_1\mid b_2>\tau]/\mathbb E[b_1]$, over all units $w$ mod $13^j$ for $j=7,8$ ([fourier/pairtest.c](fourier/pairtest.c)) and over $2\cdot10^8$ random units for $j=9$–$12$ ([fourier/pairsample.c](fourier/pairsample.c), exact 128-bit reduction). A value of $1$ means no correlation. The sampled program agrees with the exhaustive one on a common start at $j=8$ to within sampling error ([logs/pair_correlation_p13.log](logs/pair_correlation_p13.log)).
+
+Pooled over starts, weighted by counts; $\pm$ is the standard error under independent phases, $3.79/\sqrt{\text{count}}$:
+
+| $j$ | starts | $r_{21}$ at $\tau=0.3$ | $r_{12}$ at $\tau=0.3$ | $r_{21}$ at $\tau=0.1$ | $r_{12}$ at $\tau=0.1$ | $\mathbb E[b_1b_2]/\mathbb E b_1\mathbb E b_2$ |
+|---|---|---|---|---|---|---|
+| 7 | 10 (all $w$) | $0.943\pm0.021$ | $0.985\pm0.020$ | $1.000\pm0.003$ | $1.000\pm0.003$ | 0.997–1.008 |
+| 8 | 2 (all $w$) | $1.001\pm0.013$ | $1.003\pm0.013$ | $1.003\pm0.002$ | $1.000\pm0.002$ | 1.0000–1.0003 |
+| 9 | 4 (sampled) | $1.008\pm0.018$ | $0.988\pm0.018$ | $0.999\pm0.003$ | $0.999\pm0.003$ | 0.998–1.001 |
+| 10 | 4 (sampled) | $0.999\pm0.018$ | $0.984\pm0.018$ | $1.000\pm0.003$ | $0.999\pm0.003$ | 0.998–1.000 |
+| 11 | 4 (sampled) | $0.968\pm0.018$ | $1.014\pm0.018$ | $0.998\pm0.003$ | $0.997\pm0.003$ | 0.999–1.001 |
+| 12 | 1 (sampled) | $0.994\pm0.036$ | $0.967\pm0.036$ | $1.007\pm0.006$ | $1.004\pm0.006$ | 1.001 |
+
+At $\tau=0.3$ a block is about $100$ times its mean, a near-alignment that occurs for roughly one unit in $20\,000$. The thresholds $0.5$, $0.2$ and $0.05$ give the same picture. Over all $60$ pooled ratios the largest excess above $1$ is $2.3$ standard errors, about what $60$ draws from noise give. The only systematic deviation is a slight *anti*-correlation at $j=7$ ($r_{21}=0.943$ and $0.970$ at $\tau=0.3,0.2$), which helps.
+
+**Why this is plausible (heuristic).** Put $x=wP_{p-1}$; this determines $w$, because $P_{p-1}$ is a unit. Block $v$ then has phases $x\,d_r/p^j$ with $d_r=P_r/P_{p-1}$, and block $v+1$ has phases $x\,c_r/p^j$ with $c_r=p\,u\,P'_r$, where $u$ is the unit part of $n_0+p$. Both sets of multipliers are fixed residues mod $p^j$ that do not depend on $w$. The $x$ at which block $v$ is near-aligned lie close to points of the lattice generated by $(d_0,\dots,d_{p-1})$ and $p^j\mathbb Z^p$, and similarly for block $v+1$ with the $c_r$. The two blocks can correlate only if the joint lattice, built from all $2p$ multipliers, has short vectors beyond those the two lattices have separately. Generic multipliers give none. This suggests a route to a proof: count lattice points level by level, and control the exceptional starts $n_0$ by how rarely lattices have short vectors. It is not a proof.
+
+**What this does and does not show.** In the middle regime of $p=13$, up to precision $13^{12}$, the two-level decoupling constant shows no excess over $1$ beyond sampling error (at most about $2\%$ where the counts are large), against the $10.9$ that the conditional theorem allows per level. The test covers adjacent pairs, random starts and finite samples. What part 2 needs is the joint statement for all middle levels together, uniformly in $k$, and that remains open.

@@ -1,0 +1,21 @@
+S_9(1,13) = 2.272371e-14  (fourier/pc_last2.c; two halves agree by the symmetry w -> -w; test at k=8 reproduces S_8 = 5.654902e-13)
+j=1 level v=8: m/(2/pi)^nfac=0.2303  c_j=1.0000  cumulative=1.0000
+j=2 level v=7: m/(2/pi)^nfac=1.1185  c_j=1.5899  cumulative=1.5899
+j=3 level v=6: m/(2/pi)^nfac=0.9145  c_j=0.5039  cumulative=0.8010
+j=4 level v=5: m/(2/pi)^nfac=0.9865  c_j=0.7739  cumulative=0.6199
+j=5 level v=4: m/(2/pi)^nfac=0.9977  c_j=0.8621  cumulative=0.5344
+j=6 level v=3: m/(2/pi)^nfac=0.9989  c_j=0.8808  cumulative=0.4707
+j=7 level v=2: m/(2/pi)^nfac=1.0002  c_j=0.8257  cumulative=0.3887
+j=8 level v=1: m/(2/pi)^nfac=1.0000  c_j=0.9271  cumulative=0.3603
+j=9 level v=0: m/(2/pi)^nfac=1.0156  c_j=0.9805  cumulative=0.3533
+
+# Raw output of fourier/pc_last2.c 13 9 (two halves; M_j, m_j for j <= 7, partial M_8, M_9 and block sums):
+j=1 v=8 nfac=13 M=7.7952140992e-03 m=6.4960117493e-04
+j=2 v=7 nfac=13 M=5.0840947114e-04 m=3.1556279837e-03
+j=3 v=6 nfac=13 M=8.5922768940e-06 m=2.5801688911e-03
+j=4 v=5 nfac=13 M=2.4057305235e-07 m=2.7830629832e-03
+j=5 v=4 nfac=13 M=7.5887981091e-09 m=2.8146667099e-03
+j=6 v=3 nfac=13 M=2.4488003634e-10 m=2.8180768670e-03
+j=7 v=2 nfac=13 M=7.4166451798e-12 m=2.8217003586e-03
+part=0/2 M_8=1.2608386644e-13 M_9=1.1361853535e-14 sumb_8=1.0621527891e+06 sumb_9=3.4601974647e+07
+part=1/2 M_8=1.2608386644e-13 M_9=1.1361853535e-14 sumb_8=1.0621528776e+06 sumb_9=3.4601978551e+07
