@@ -432,3 +432,68 @@ $$Z_\varepsilon(m)=\sum_{i,r}\varepsilon_{i,r}\,p^i c_{i,r}(m)=\sum_{s\ge0}p^{2s
 with $H_r=1+\tfrac12+\dots+\tfrac1r$ (Wilson's theorem gives the sign). If $K_1(\varepsilon)$ is a unit, then $m'\mapsto(Z_\varepsilon-K_0)/p^2$ is an isometry of $\mathbb Z_p$. So for $J\ge3$, the character $\varepsilon$ contributes exactly $0$ to the average of $W$ over all window positions in the class of $m_0$. Only characters with $K_1(\varepsilon)\equiv0\pmod p$ survive, and by the same argument applied again, only those whose polynomial $Z_\varepsilon$ has a nearly multiple root at scale $p^{-J}$. Exact averages over complete residue systems ([fourier/avgwin.c](fourier/avgwin.c)) are $0.97$–$1.05$ times the model for $p=5$ (depths 2–5), $1.00$–$1.02$ for $p=7$ (depths 2–4), $1.23$ for $p=11$ and $1.07$–$1.08$ for $p=13$ (depths 2–3). The surviving degenerate characters still need cancellation among themselves, so averaging alone does not close the argument. It does say exactly which characters matter.
 
 **Where this leaves part 2.** Part 2 follows if, for a single prime, the far-out majorant windows obey a per-level bound of the size in the table: about $2$ for $p=13$, $107$ for $p=29$, and more than $6\cdot10^4$ for $p=53$. The measured constants are about $1$ for $p=13$, $17$ and $29$. For large $p$ the requirement is the non-concentration statement above: the coarser levels must not put essentially all their weight on the few characters where the next level happens to align. It is still unproved for every prime.
+
+## 15. Deep gates repeat the start of the problem
+
+Windows across deep gates are the critical case. §13 traced the largest window ratio to a gate. Durfee's exact-vanishing reduction ([AstroCat93/erdos-404-research](https://github.com/AstroCat93/erdos-404-research), Theorem 10.18) leaves, at $p=13$, only the Fourier shells next to gates of depth at least $8$. These windows have a simple exact structure.
+
+**Lemma (*proved*).** Let $n=c\,p^r$ with $p\nmid c$, and write $u(x)$ for the part of $x$ prime to $p$.
+* *Above the gate.* For $1\le j<p^r$, $(n+j)!/n!=j!\prod_{i\le j}(1+n/i)$, so $u((n+j)!)/u(n!)\equiv u(j!)\pmod{p^{\,r-\lfloor\log_pj\rfloor}}$.
+* *Below the gate.* For $0\le i<n$, $(n-1-i)!/(n-1)!=(-1)^i/\big(i!\prod_{t\le i}(1-n/t)\big)$ and $u((n-1)!)=u(n!)/c$, so $u((n-1-i)!)/u(n!)\equiv c^{-1}(-1)^i/u(i!)\pmod{p^{\,r-1-\lfloor\log_pi\rfloor}}$.
+
+*Proof.* $v_p(n/i)=r-v_p(i)\ge r-\lfloor\log_pi\rfloor$. ∎
+
+This was checked with exact integers for the first $40p$ terms at $(p,r,c)=(13,6,1)$, $(13,6,2)$, $(13,7,5)$, $(29,4,1)$, $(29,5,3)$ and $(5,8,2)$. The second half is Durfee's covering-side self-similarity (his Theorem 11.45, and Lemma 11.37 for the block at the gate). The first half extends §13's observation from one block to every block after the gate.
+
+**Consequence for windows (*proved*).** Take a window across a gate of depth $r$ whose first block after the gate sits at depth $j_0$, with $1\le j_0\le\min(r,p)$, and absorb $u(n!)$ into the character.
+* By the lemma, the levels of precision at most $j_0$ are exactly the first $j_0$ levels of $0!,1!,2!,\dots$; the next $r-1$ levels are missing.
+* Write $W^{\rm start}_{j_0,j}$ for the depth-$j$ window of the levels $t=0,\dots,j_0-1$ of $0!,1!,2!,\dots$, with level $t$ at precision $j_0-t$. Then, for every $c$,
+$$W_{k,j}=W^{\rm start}_{j_0,j}\quad(j\le j_0),\qquad W_{k,j}=p^{\,j-j_0}\,W^{\rm start}_{j_0,j_0}\quad(j_0<j<j_0+r).$$
+* Against the model, those $j_0+r-1$ levels contribute exactly a number $R_{\rm start}(j_0)$ that depends only on $p$ and $j_0$.
+* Only the levels below the gate, all at precision at least $j_0+r$, depend on where the gate is: through $c^{-1}$ and the factors $\prod(1-n/t)^{-1}$.
+
+So **a gate costs exactly what the beginning of the problem costs.** Here are the start windows, computed exactly:
+
+| $j_0$ | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| $R_{\rm start}$, $p=13$ | 1.000 | 1.118 | 1.376 | 0.962 | 1.014 | 1.049 |
+| $R_{\rm start}$, $p=29$ | 1.000 | 0.921 | 1.017 | 1.190 | 1.430 | |
+
+The model here is fixed precision level by precision level:
+* precision 1: the exact value of a full block;
+* precision 2: $p(3/4)^p g_2$, where $g_2$ is the precision-2 block mean averaged over block positions ($1.0426$ for $p=13$, $1.1023$ for $p=29$);
+* higher precision: $p(3/4)^p$.
+
+It is within 2% of the generic model of §§12–14.
+
+**Checks** ([logs/deep_gate_windows.log](logs/deep_gate_windows.log), [fourier/deep_gates.py](fourier/deep_gates.py)).
+* *Exact.* Take the depth-4 gates at $n=c\cdot13^4$ for $c=1,2,3,5,7$, with $j_0=1,2,3$, and compute their windows exactly. For all five $c$ they agree to every printed digit with the start window extended by the missing levels, at every depth up to $j_0+3$. They first differ, in the fourth digit, at the levels below the gate.
+* *Sampled at the depths the bootstrap needs.* Every window from inside the gap through $j_0=24$ was sampled:
+  * $p=13$, at depth $24$: the gates of depth $6$ ($n=13^6$; also $j_0=1$–$5$ at $n=2\cdot13^6$) and $7$ ($n=13^7$);
+  * $p=29$, at depth $\lfloor4\log_{29}k\rfloor$ (12 and 16): the gates of depth $4$ ($n=29^4$) and $5$ ($n=29^5$).
+* *Results.*
+  * The $64$ windows for $p=13$ lie in $[0.889,1.402]$; the $35$ for $p=29$ lie in $[0.797,1.451]$.
+  * In every window with $1\le j_0\le r$, the sampled top part equals $R_{\rm start}(j_0)$ within the sampling error. For example, $1.3775$ was sampled against $1.3763$ exact for $p=13$, and $1.4308$ against $1.4303$ for $p=29$.
+  * The levels below the gate multiply the top part by $1.009$–$1.040$.
+* *The largest ratios are start windows.*
+  * $1.40$ for $p=13$ is $R_{\rm start}(3)$, and $1.45$ for $p=29$ is $R_{\rm start}(5)$. The $1.451$ across the depth-4 gate has $j_0=5>r$, so it lies just outside the exact range, but it takes the same value.
+  * They do not grow with the gate's depth: §13 and these runs give the same values for gates of depth $3$ to $7$.
+
+**What this changes.** The windows next to deep gates are the shells left by Durfee's Theorem 10.18, and the source of every large ratio found here. They are no longer a separate family. Each splits exactly into two parts:
+* a start window, whose ratio is a fixed number per depth (above);
+* the levels below the gate, all of precision above $r$.
+
+So the excess at a gate is the excess at the start of the problem. For these windows, the open step is the same per-level decoupling as Conjecture W′, at precisions above $r$, where the measured constants are within about 4% of $1$.
+
+*Not proved:*
+* the start windows are exact only up to depth $6$ ($p=13$) and $5$ ($p=29$);
+* the decoupling of the levels below the gate from the top part is the open step itself.
+
+**Remark: sums over $k$.** The corollary of §11 needs only the sum $\sum_kW_{k,J(k)}$, never a bound for each window separately.
+* As $k$ runs through an interval, the finest blocks of the windows run through consecutive block indices.
+* Away from gates deeper than $V+1$, a window depends only on its index mod $p^{J+V}$, because its multipliers are integer polynomials in the index (§14).
+* So, with the depth fixed on intervals that are unions of complete residue systems, the sum over $k$ is exactly a class average, and the averaging lemma of §14 applies to it directly.
+
+This would replace per-window bounds by averaged ones, except in two places:
+* Complete residue systems need $J\le\log_pk-O(1)$. In the model that sum converges only when $p\,\rho_{\rm eff}<1$, where $\rho_{\rm eff}=\rho_p^{\,1-1/p}p^{1/p}$. This holds from $p=23$ on, with values $0.94$ for $p=23$, $0.27$ for $p=29$ and $0.017$ for $p=41$.
+* Windows next to deeper gates need deeper windows. Those are exactly the windows that the lemma above reduces to the start.
