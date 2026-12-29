@@ -366,3 +366,33 @@ which is $\theta_{13}\approx0.39$. The heuristic gives $0.56$, $0.22$, $0.034$, 
 W′ implies Conjecture W with the constant $\prod_{j\le j_0}c_j\cdot\exp\big(C\theta^{j_0}/(1-\theta)\big)$. The first factor involves only the coarsest $j_0$ levels, which depend on finitely many residues of the window's start. W′ is a square-root cancellation statement, level by level, of the usual shape for equidistribution conjectures. It is the cleanest form of the open core reached so far. The factor $(19/18)^p/p$ is below $1$ exactly for $p\le81$, which also suggests the range of primes where this majorant approach is natural.
 
 **Limits.** The sampling is unbiased, but standard errors could miss very rare heavy paths. The validation at depth $8$ and the slow growth of the errors with depth argue against such paths, but do not exclude them. Sixteen windows were sampled, not all $k$. W′ is not proved.
+
+## 13. A survey of 840 windows, the source of the largest ratio, and a second prime
+
+**Survey, $p=13$** ([logs/survey_windows_p13.log](logs/survey_windows_p13.log)). These are majorant windows at the depth $\min(24,\lfloor6\log_{13}k\rfloor)$ that §12 needs, for $840$ values of $k$ between $62$ and $28\,561$, with $5\cdot10^4$ paths each and relative standard errors below $0.35\%$. They are every window next to each of the $156$ gates of depth $3$ and $4$ below valuation $28\,561$ ($690$ windows), plus $150$ windows at log-uniform random positions.
+
+* $W^M/\text{model}$ lies in $[0.876,1.414]$, against the $4.9$ allowed.
+* The $284$ windows whose top five levels are all present lie in $[0.876,1.233]$.
+* Per-level constants over $14\,028$ levels: $0.914$–$1.287$ at depth 2; $0.953$–$1.104$ at depth 3; $0.965$–$1.057$ at depths 4–5; $0.990$–$1.028$ at depths 6–9; $0.997$–$1.011$ at depths 10–14; $0.997$–$1.003$ at depths 15–24. The last two ranges are at the level of the sampling noise with this number of paths.
+
+**Where the maximum comes from.** All $123$ windows with a ratio above $1.4$ have their missing levels at window depths $4$ and $5$. The block that then sits at depth $3$ is the first block after a gate at a multiple of $13^3$. For such a block $n_0\equiv0\pmod{13^3}$, so $P_r(n_0)\equiv r!\pmod{13^3}$: modulo $13^3$ it is the first block. This is the configuration behind the largest deviation in §5, $S_3(1,13)$ at $5.8$ times the model. In a window it costs a fixed factor $1.41$. It is a finite, deterministic effect and does not grow:
+
+* at depth $2$ the same block gives about $1.15$;
+* at depth $4$ it gives about $0.98$, even after a gate of depth $4$, where $n_0\equiv0\pmod{13^4}$;
+* the windows across all twelve gates of depth $4$ stay below $1.41$.
+
+**Second prime, $p=17$** ([logs/sis_windows_p17.log](logs/sis_windows_p17.log)). The same route uses exact windows for $7\le k\le60$ at depth $\le5$, which give $0.0379$; the exact $T^M_6(1,17)=1.1521$ and $\sum_{k\le7}S_k(1,17)=0.0020967$; and depth $\lfloor\beta\log_{17}k\rfloor$ for $k>60$. Part 2 for $p=17$ then follows if the majorant windows are within $A$ of the generic model:
+
+| $\beta$ | depth at $k=10^2,10^3,10^4,10^6$ | model sum over $k>60$ | part 2 if $A\le$ |
+|---|---|---|---|
+| 3 | 4, 7, 9, 14 | 1.84 | 0.26 |
+| 4 | 6, 9, 13, 19 | 0.0254 | 18.8 |
+| 5 | 8, 12, 16, 24 | 0.0011 | 437 |
+
+The level factor $17(3/4)^{17}=0.128$ is smaller than $13(3/4)^{13}=0.309$, so shallower windows suffice. Measured values:
+
+* The exact windows ($59$ values of $k$, depth $\le5$) give $0.91$–$1.12$ against each level's exact mean, and $0.85$–$1.29$ against the generic model.
+* $24$ windows were sampled at depth $\lfloor4\log_{17}k\rfloor$, for $k=61,100,300,1000,3000,10^4,10^5,10^6$ and every position across the gates of depth $3$ ($n=17^3$) and $4$ ($n=17^4$). The sampler agrees with the exact depth-5 sums to within $0.22\%$. The ratios lie in $[0.905,1.235]$, against $18.8$ allowed.
+* The per-level constants again tend to $1$: $0.90$–$1.16$ at depth 2, then $0.995$–$1.021$ at depths 6–9 and $0.999$–$1.011$ at depths 10–19.
+
+**Summary of the evidence for Conjecture W.** For $p=13$ and $p=17$, every majorant window tested at the depth the bootstrap needs is within $0.88$–$1.42$ of the independent model. The allowed factors are $4.9$ and $18.8$. That covers $880$ sampled windows and $172$ exact ones, from $k=61$ up to $10^6$ and including every gate of depth $3$ and $4$ in range. The only systematic excess is the finite first-block effect above. Below depth about $6$, the levels decouple to within $3\%$, and below depth $10$ to within $1\%$. This is evidence, not a proof. Conjecture W, in the form W′ of §12, remains the open step.

@@ -8,7 +8,7 @@
    F_i = sum over the p (or p-1) children of B_i. The product F_1...F_j is an unbiased estimate of W_{k,j}.
    Unit parts u(n!) are computed exactly mod p^J with 128-bit arithmetic; phases are accumulated digit by
    digit from exact fractions frac(u/p^m), so no precision is lost at large J.
-   Usage: sis p k J npaths seed mode       Output: estimate and standard error of W_{k,j} for j = 1..J. */
+   Usage: sis p k J npaths seed mode   (p <= 31)       Output: estimate and standard error of W_{k,j} for j = 1..J. */
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
@@ -22,7 +22,7 @@ int main(int argc,char**argv){
   if(J>k) J=(int)k; if(J>24){ fprintf(stderr,"J<=24\n"); return 1; }
   u128 pw[26]; pw[0]=1; for(int i=1;i<=J;i++) pw[i]=pw[i-1]*(u128)p;
   u128 Q=pw[J], u=1; long val=0;
-  static double Fr[25][16][25];   /* Fr[i][r][m] = frac(u_r / p^m) for the factorials of the level of precision i */
+  static double Fr[25][32][25];   /* Fr[i][r][m] = frac(u_r / p^m) for the factorials of the level of precision i */
   int nf[25]; for(int i=0;i<=J;i++) nf[i]=0;
   for(long n=2;;n++){ long m=n; int e=0; while(m%p==0){m/=p;e++;} val+=e; if(val>=k) break;
     u=mulmod(u,(u128)m%Q,Q);
@@ -32,9 +32,9 @@ int main(int argc,char**argv){
   for(long t=0;t<np;t++){
     double logw=0;
     for(int i=1;i<=J;i++){
-      double base[16]; int nc=nf[i];
+      double base[32]; int nc=nf[i];
       for(int r=0;r<nc;r++){ double s=0; for(int a=0;a<i-1;a++) s+=dig[a]*Fr[i][r][i-a]; base[r]=s; }
-      double B[16], F=0; int d0=(i==1)?1:0;
+      double B[32], F=0; int d0=(i==1)?1:0;
       for(int d=d0; d<p; d++){ double b=1;
         for(int r=0;r<nc;r++){ double th=base[r]+d*Fr[i][r][1]; double c=cos(M_PI*th); b*= (mode==0)? 0.5+0.5*c*c : fabs(c); }
         B[d]=b; F+=b; }

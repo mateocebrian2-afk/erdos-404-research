@@ -1,0 +1,310 @@
+# Windows for p = 17 at the depths the bootstrap needs
+p = 17: majorant windows at depth floor(4 log17 k), 2e5 importance-sampling paths each (fourier/sis.c)
+validation against exact sums (fourier/window.c): k=100 depth 5: 2.45528e-05 vs 2.44990e-05 (+0.22%); k=300 depth 5: 2.85515e-05 vs 2.85520e-05 (-0.00%); k=1000 depth 5: 2.81017e-05 vs 2.80760e-05 (+0.09%); k=3000 depth 5: 2.98848e-03 vs 2.98900e-03 (-0.02%); k=10000 depth 5: 2.72853e-05 vs 2.73050e-05 (-0.07%)
+k=     61 depth  5: W=2.9317e-05 (rel se 0.0010)  W/model=1.181  missing at depths []
+k=    100 depth  6: W=3.1239e-06 (rel se 0.0011)  W/model=0.985  missing at depths []
+k=    300 depth  8: W=5.9257e-08 (rel se 0.0012)  W/model=1.144  missing at depths []
+k=    306 depth  8: W=8.8390e-06 (rel se 0.0012)  W/model=0.963  missing at depths [1]
+k=    307 depth  8: W=1.2564e-03 (rel se 0.0011)  W/model=1.058  missing at depths [1, 2]
+k=    308 depth  8: W=9.1276e-04 (rel se 0.0010)  W/model=1.027  missing at depths [2, 3]
+k=    309 depth  8: W=9.0503e-04 (rel se 0.0011)  W/model=0.990  missing at depths [3, 4]
+k=    310 depth  8: W=9.0106e-04 (rel se 0.0011)  W/model=0.982  missing at depths [4, 5]
+k=    311 depth  8: W=9.5188e-04 (rel se 0.0009)  W/model=1.038  missing at depths [5, 6]
+k=    312 depth  8: W=9.8844e-04 (rel se 0.0011)  W/model=1.078  missing at depths [6, 7]
+k=   1000 depth  9: W=9.9901e-07 (rel se 0.0012)  W/model=1.134  missing at depths [8]
+k=   3000 depth 11: W=1.3022e-08 (rel se 0.0013)  W/model=0.905  missing at depths [4]
+k=   5218 depth 12: W=2.3382e-09 (rel se 0.0015)  W/model=0.955  missing at depths [1]
+k=   5219 depth 12: W=3.2895e-07 (rel se 0.0015)  W/model=1.039  missing at depths [1, 2]
+k=   5220 depth 12: W=4.4406e-05 (rel se 0.0014)  W/model=1.057  missing at depths [1, 2, 3]
+k=   5221 depth 12: W=3.2540e-05 (rel se 0.0013)  W/model=1.032  missing at depths [2, 3, 4]
+k=   5222 depth 12: W=3.2168e-05 (rel se 0.0014)  W/model=0.992  missing at depths [3, 4, 5]
+k=   5223 depth 12: W=3.1987e-05 (rel se 0.0014)  W/model=0.983  missing at depths [4, 5, 6]
+k=   5224 depth 12: W=3.6821e-05 (rel se 0.0013)  W/model=1.132  missing at depths [5, 6, 7]
+k=   5225 depth 12: W=3.4261e-05 (rel se 0.0013)  W/model=1.053  missing at depths [6, 7, 8]
+k=   5226 depth 12: W=3.3381e-05 (rel se 0.0013)  W/model=1.026  missing at depths [7, 8, 9]
+k=  10000 depth 13: W=1.9383e-12 (rel se 0.0016)  W/model=1.098  missing at depths []
+k= 100000 depth 16: W=6.0518e-13 (rel se 0.0019)  W/model=1.235  missing at depths [8]
+k=1000000 depth 19: W=1.0853e-15 (rel se 0.0020)  W/model=1.061  missing at depths [9]
+all 24 windows: W/model in [0.905, 1.235] (part 2 for p=17 needs <= 18.8 at this depth)
+per-level constants, depths 2-2: 19 levels, c_j in [0.8973, 1.1566]
+per-level constants, depths 3-3: 19 levels, c_j in [0.9639, 1.1005]
+per-level constants, depths 4-5: 37 levels, c_j in [0.9756, 1.0704]
+per-level constants, depths 6-9: 66 levels, c_j in [0.9951, 1.0212]
+per-level constants, depths 10-19: 50 levels, c_j in [0.9987, 1.0109]
+
+# Raw output
+# p=17 k=61 J=5 paths=200000 mode=M
+k=61 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=61 j=2 nfac=17 W=1.32744e-02 se=5.66e-06 rel=0.0004
+k=61 j=3 nfac=17 W=1.81999e-03 se=1.32e-06 rel=0.0007
+k=61 j=4 nfac=17 W=2.26831e-04 se=1.77e-07 rel=0.0008
+k=61 j=5 nfac=17 W=2.93175e-05 se=2.85e-08 rel=0.0010
+# p=17 k=100 J=6 paths=200000 mode=M
+k=100 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=100 j=2 nfac=17 W=1.06467e-02 se=3.10e-06 rel=0.0003
+k=100 j=3 nfac=17 W=1.45458e-03 se=9.25e-07 rel=0.0006
+k=100 j=4 nfac=17 W=1.93668e-04 se=1.78e-07 rel=0.0009
+k=100 j=5 nfac=17 W=2.45528e-05 se=2.45e-08 rel=0.0010
+k=100 j=6 nfac=17 W=3.12387e-06 se=3.37e-09 rel=0.0011
+# p=17 k=300 J=8 paths=200000 mode=M
+k=300 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=300 j=2 nfac=17 W=1.27908e-02 se=6.29e-06 rel=0.0005
+k=300 j=3 nfac=17 W=1.74242e-03 se=1.10e-06 rel=0.0006
+k=300 j=4 nfac=17 W=2.22806e-04 se=1.58e-07 rel=0.0007
+k=300 j=5 nfac=17 W=2.85515e-05 se=2.43e-08 rel=0.0009
+k=300 j=6 nfac=17 W=3.63056e-06 se=3.50e-09 rel=0.0010
+k=300 j=7 nfac=17 W=4.63706e-07 se=4.98e-10 rel=0.0011
+k=300 j=8 nfac=17 W=5.92568e-08 se=6.95e-11 rel=0.0012
+# p=17 k=1000 J=9 paths=200000 mode=M
+k=1000 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=1000 j=2 nfac=17 W=1.32713e-02 se=5.65e-06 rel=0.0004
+k=1000 j=3 nfac=17 W=1.72943e-03 se=9.36e-07 rel=0.0005
+k=1000 j=4 nfac=17 W=2.20620e-04 se=1.42e-07 rel=0.0006
+k=1000 j=5 nfac=17 W=2.81017e-05 se=2.18e-08 rel=0.0008
+k=1000 j=6 nfac=17 W=3.59821e-06 se=3.31e-09 rel=0.0009
+k=1000 j=7 nfac=17 W=4.59958e-07 se=4.79e-10 rel=0.0010
+k=1000 j=8 nfac=0 W=7.81929e-06 se=8.14e-09 rel=0.0010
+k=1000 j=9 nfac=17 W=9.99009e-07 se=1.15e-09 rel=0.0011
+# p=17 k=3000 J=11 paths=200000 mode=M
+k=3000 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=3000 j=2 nfac=17 W=1.06944e-02 se=2.77e-06 rel=0.0003
+k=3000 j=3 nfac=17 W=1.36362e-03 se=5.59e-07 rel=0.0004
+k=3000 j=4 nfac=0 W=2.31815e-02 se=9.51e-06 rel=0.0004
+k=3000 j=5 nfac=17 W=2.98848e-03 se=1.85e-06 rel=0.0006
+k=3000 j=6 nfac=17 W=3.82020e-04 se=2.93e-07 rel=0.0008
+k=3000 j=7 nfac=17 W=4.88207e-05 se=4.36e-08 rel=0.0009
+k=3000 j=8 nfac=17 W=6.24169e-06 se=6.32e-09 rel=0.0010
+k=3000 j=9 nfac=17 W=7.97513e-07 se=8.92e-10 rel=0.0011
+k=3000 j=10 nfac=17 W=1.01901e-07 se=1.24e-10 rel=0.0012
+k=3000 j=11 nfac=17 W=1.30224e-08 se=1.71e-11 rel=0.0013
+# p=17 k=10000 J=13 paths=200000 mode=M
+k=10000 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=10000 j=2 nfac=17 W=1.37241e-02 se=5.50e-06 rel=0.0004
+k=10000 j=3 nfac=17 W=1.71384e-03 se=9.64e-07 rel=0.0006
+k=10000 j=4 nfac=17 W=2.14256e-04 se=1.47e-07 rel=0.0007
+k=10000 j=5 nfac=17 W=2.72853e-05 se=2.25e-08 rel=0.0008
+k=10000 j=6 nfac=17 W=3.48795e-06 se=3.25e-09 rel=0.0009
+k=10000 j=7 nfac=17 W=4.45342e-07 se=4.65e-10 rel=0.0010
+k=10000 j=8 nfac=17 W=5.68994e-08 se=6.53e-11 rel=0.0011
+k=10000 j=9 nfac=17 W=7.26832e-09 se=9.07e-12 rel=0.0012
+k=10000 j=10 nfac=17 W=9.29234e-10 se=1.25e-12 rel=0.0013
+k=10000 j=11 nfac=17 W=1.18746e-10 se=1.70e-13 rel=0.0014
+k=10000 j=12 nfac=17 W=1.51671e-11 se=2.31e-14 rel=0.0015
+k=10000 j=13 nfac=17 W=1.93833e-12 se=3.14e-15 rel=0.0016
+# p=17 k=100000 J=16 paths=200000 mode=M
+k=100000 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=100000 j=2 nfac=17 W=1.32810e-02 se=5.67e-06 rel=0.0004
+k=100000 j=3 nfac=17 W=1.87325e-03 se=1.22e-06 rel=0.0007
+k=100000 j=4 nfac=17 W=2.41318e-04 se=1.97e-07 rel=0.0008
+k=100000 j=5 nfac=17 W=3.07722e-05 se=2.93e-08 rel=0.0010
+k=100000 j=6 nfac=17 W=3.92077e-06 se=4.08e-09 rel=0.0010
+k=100000 j=7 nfac=17 W=5.01004e-07 se=5.72e-10 rel=0.0011
+k=100000 j=8 nfac=0 W=8.51707e-06 se=9.72e-09 rel=0.0011
+k=100000 j=9 nfac=17 W=1.08778e-06 se=1.35e-09 rel=0.0012
+k=100000 j=10 nfac=17 W=1.38960e-07 se=1.85e-10 rel=0.0013
+k=100000 j=11 nfac=17 W=1.77535e-08 se=2.52e-11 rel=0.0014
+k=100000 j=12 nfac=17 W=2.26836e-09 se=3.41e-12 rel=0.0015
+k=100000 j=13 nfac=17 W=2.89994e-10 se=4.61e-13 rel=0.0016
+k=100000 j=14 nfac=17 W=3.70292e-11 se=6.19e-14 rel=0.0017
+k=100000 j=15 nfac=17 W=4.73501e-12 se=8.35e-15 rel=0.0018
+k=100000 j=16 nfac=17 W=6.05184e-13 se=1.12e-15 rel=0.0018
+# p=17 k=1000000 J=19 paths=200000 mode=M
+k=1000000 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=1000000 j=2 nfac=17 W=1.31129e-02 se=3.47e-06 rel=0.0003
+k=1000000 j=3 nfac=17 W=1.62005e-03 se=7.65e-07 rel=0.0005
+k=1000000 j=4 nfac=17 W=2.05913e-04 se=1.41e-07 rel=0.0007
+k=1000000 j=5 nfac=17 W=2.63155e-05 se=2.14e-08 rel=0.0008
+k=1000000 j=6 nfac=17 W=3.36714e-06 se=3.14e-09 rel=0.0009
+k=1000000 j=7 nfac=17 W=4.30240e-07 se=4.52e-10 rel=0.0010
+k=1000000 j=8 nfac=17 W=5.49712e-08 se=6.36e-11 rel=0.0012
+k=1000000 j=9 nfac=0 W=9.34510e-07 se=1.08e-09 rel=0.0012
+k=1000000 j=10 nfac=17 W=1.19455e-07 se=1.50e-10 rel=0.0013
+k=1000000 j=11 nfac=17 W=1.52748e-08 se=2.07e-11 rel=0.0014
+k=1000000 j=12 nfac=17 W=1.95132e-09 se=2.81e-12 rel=0.0014
+k=1000000 j=13 nfac=17 W=2.49432e-10 se=3.82e-13 rel=0.0015
+k=1000000 j=14 nfac=17 W=3.18625e-11 se=5.18e-14 rel=0.0016
+k=1000000 j=15 nfac=17 W=4.06956e-12 se=6.96e-15 rel=0.0017
+k=1000000 j=16 nfac=17 W=5.19985e-13 se=9.34e-16 rel=0.0018
+k=1000000 j=17 nfac=17 W=6.64489e-14 se=1.25e-16 rel=0.0019
+k=1000000 j=18 nfac=17 W=8.49146e-15 se=1.67e-17 rel=0.0020
+k=1000000 j=19 nfac=17 W=1.08527e-15 se=2.21e-18 rel=0.0020
+# p=17 k=306 J=8 paths=200000 mode=M
+k=306 j=1 nfac=0 W=1.60000e+01 se=3.77e-10 rel=0.0000
+k=306 j=2 nfac=17 W=2.02588e+00 se=8.69e-04 rel=0.0004
+k=306 j=3 nfac=17 W=2.60450e-01 se=1.46e-04 rel=0.0006
+k=306 j=4 nfac=17 W=3.33043e-02 se=2.39e-05 rel=0.0007
+k=306 j=5 nfac=17 W=4.24005e-03 se=3.52e-06 rel=0.0008
+k=306 j=6 nfac=17 W=5.41435e-04 se=5.10e-07 rel=0.0009
+k=306 j=7 nfac=17 W=6.91613e-05 se=7.28e-08 rel=0.0011
+k=306 j=8 nfac=17 W=8.83904e-06 se=1.02e-08 rel=0.0012
+# p=17 k=307 J=8 paths=200000 mode=M
+k=307 j=1 nfac=0 W=1.60000e+01 se=3.77e-10 rel=0.0000
+k=307 j=2 nfac=0 W=2.72000e+02 se=9.05e-09 rel=0.0000
+k=307 j=3 nfac=17 W=3.63605e+01 se=1.49e-02 rel=0.0004
+k=307 j=4 nfac=17 W=4.70548e+00 se=2.97e-03 rel=0.0006
+k=307 j=5 nfac=17 W=6.02457e-01 se=4.73e-04 rel=0.0008
+k=307 j=6 nfac=17 W=7.70011e-02 se=6.93e-05 rel=0.0009
+k=307 j=7 nfac=17 W=9.83522e-03 se=9.96e-06 rel=0.0010
+k=307 j=8 nfac=17 W=1.25644e-03 se=1.41e-06 rel=0.0011
+# p=17 k=308 J=8 paths=200000 mode=M
+k=308 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=308 j=2 nfac=0 W=1.53460e+00 se=0.00e+00 rel=0.0000
+k=308 j=3 nfac=0 W=2.60883e+01 se=9.03e-08 rel=0.0000
+k=308 j=4 nfac=17 W=3.42924e+00 se=1.58e-03 rel=0.0005
+k=308 j=5 nfac=17 W=4.38301e-01 se=2.83e-04 rel=0.0006
+k=308 j=6 nfac=17 W=5.59268e-02 se=4.40e-05 rel=0.0008
+k=308 j=7 nfac=17 W=7.14818e-03 se=6.52e-06 rel=0.0009
+k=308 j=8 nfac=17 W=9.12764e-04 se=9.32e-07 rel=0.0010
+# p=17 k=309 J=8 paths=200000 mode=M
+k=309 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=309 j=2 nfac=17 W=1.16349e-02 se=5.66e-06 rel=0.0005
+k=309 j=3 nfac=0 W=1.97793e-01 se=9.62e-05 rel=0.0005
+k=309 j=4 nfac=0 W=3.36248e+00 se=1.64e-03 rel=0.0005
+k=309 j=5 nfac=17 W=4.33912e-01 se=3.00e-04 rel=0.0007
+k=309 j=6 nfac=17 W=5.54133e-02 se=4.56e-05 rel=0.0008
+k=309 j=7 nfac=17 W=7.07760e-03 se=6.66e-06 rel=0.0009
+k=309 j=8 nfac=17 W=9.05028e-04 se=9.53e-07 rel=0.0011
+# p=17 k=310 J=8 paths=200000 mode=M
+k=310 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=310 j=2 nfac=17 W=1.06891e-02 se=2.77e-06 rel=0.0003
+k=310 j=3 nfac=17 W=1.46304e-03 se=9.75e-07 rel=0.0007
+k=310 j=4 nfac=0 W=2.48717e-02 se=1.66e-05 rel=0.0007
+k=310 j=5 nfac=0 W=4.22820e-01 se=2.82e-04 rel=0.0007
+k=310 j=6 nfac=17 W=5.51429e-02 se=4.66e-05 rel=0.0008
+k=310 j=7 nfac=17 W=7.04875e-03 se=6.82e-06 rel=0.0010
+k=310 j=8 nfac=17 W=9.01063e-04 se=9.74e-07 rel=0.0011
+# p=17 k=311 J=8 paths=200000 mode=M
+k=311 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=311 j=2 nfac=17 W=1.22944e-02 se=3.14e-06 rel=0.0003
+k=311 j=3 nfac=17 W=1.57648e-03 se=6.18e-07 rel=0.0004
+k=311 j=4 nfac=17 W=2.00289e-04 se=1.14e-07 rel=0.0006
+k=311 j=5 nfac=0 W=3.40492e-03 se=1.93e-06 rel=0.0006
+k=311 j=6 nfac=0 W=5.78836e-02 se=3.29e-05 rel=0.0006
+k=311 j=7 nfac=17 W=7.45155e-03 se=5.46e-06 rel=0.0007
+k=311 j=8 nfac=17 W=9.51883e-04 se=8.20e-07 rel=0.0009
+# p=17 k=312 J=8 paths=200000 mode=M
+k=312 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=312 j=2 nfac=17 W=1.20938e-02 se=4.97e-06 rel=0.0004
+k=312 j=3 nfac=17 W=1.60883e-03 se=9.55e-07 rel=0.0006
+k=312 j=4 nfac=17 W=2.03921e-04 se=1.55e-07 rel=0.0008
+k=312 j=5 nfac=17 W=2.64657e-05 se=2.43e-08 rel=0.0009
+k=312 j=6 nfac=0 W=4.49917e-04 se=4.14e-07 rel=0.0009
+k=312 j=7 nfac=0 W=7.64859e-03 se=7.03e-06 rel=0.0009
+k=312 j=8 nfac=17 W=9.88442e-04 se=1.04e-06 rel=0.0011
+# p=17 k=5218 J=12 paths=200000 mode=M
+k=5218 j=1 nfac=0 W=1.60000e+01 se=3.77e-10 rel=0.0000
+k=5218 j=2 nfac=17 W=2.02685e+00 se=8.71e-04 rel=0.0004
+k=5218 j=3 nfac=17 W=2.60497e-01 se=1.47e-04 rel=0.0006
+k=5218 j=4 nfac=17 W=3.30266e-02 se=2.31e-05 rel=0.0007
+k=5218 j=5 nfac=17 W=4.18974e-03 se=3.44e-06 rel=0.0008
+k=5218 j=6 nfac=17 W=5.36683e-04 se=5.08e-07 rel=0.0009
+k=5218 j=7 nfac=17 W=6.85515e-05 se=7.22e-08 rel=0.0011
+k=5218 j=8 nfac=17 W=8.75465e-06 se=1.01e-08 rel=0.0012
+k=5218 j=9 nfac=17 W=1.11933e-06 se=1.41e-09 rel=0.0013
+k=5218 j=10 nfac=17 W=1.43129e-07 se=1.94e-10 rel=0.0014
+k=5218 j=11 nfac=17 W=1.82885e-08 se=2.65e-11 rel=0.0014
+k=5218 j=12 nfac=17 W=2.33821e-09 se=3.60e-12 rel=0.0015
+# p=17 k=5219 J=12 paths=200000 mode=M
+k=5219 j=1 nfac=0 W=1.60000e+01 se=3.77e-10 rel=0.0000
+k=5219 j=2 nfac=0 W=2.72000e+02 se=9.05e-09 rel=0.0000
+k=5219 j=3 nfac=17 W=3.63775e+01 se=1.49e-02 rel=0.0004
+k=5219 j=4 nfac=17 W=4.63347e+00 se=2.79e-03 rel=0.0006
+k=5219 j=5 nfac=17 W=5.92067e-01 se=4.52e-04 rel=0.0008
+k=5219 j=6 nfac=17 W=7.57069e-02 se=6.83e-05 rel=0.0009
+k=5219 j=7 nfac=17 W=9.67193e-03 se=9.86e-06 rel=0.0010
+k=5219 j=8 nfac=17 W=1.23602e-03 se=1.39e-06 rel=0.0011
+k=5219 j=9 nfac=17 W=1.57825e-04 se=1.93e-07 rel=0.0012
+k=5219 j=10 nfac=17 W=2.01649e-05 se=2.66e-08 rel=0.0013
+k=5219 j=11 nfac=17 W=2.57752e-06 se=3.63e-09 rel=0.0014
+k=5219 j=12 nfac=17 W=3.28951e-07 se=4.91e-10 rel=0.0015
+# p=17 k=5220 J=12 paths=200000 mode=M
+k=5220 j=1 nfac=0 W=1.60000e+01 se=3.77e-10 rel=0.0000
+k=5220 j=2 nfac=0 W=2.72000e+02 se=9.05e-09 rel=0.0000
+k=5220 j=3 nfac=0 W=4.62400e+03 se=1.53e-07 rel=0.0000
+k=5220 j=4 nfac=17 W=6.23348e+02 se=3.12e-01 rel=0.0005
+k=5220 j=5 nfac=17 W=7.96796e+01 se=5.33e-02 rel=0.0007
+k=5220 j=6 nfac=17 W=1.01884e+01 se=8.28e-03 rel=0.0008
+k=5220 j=7 nfac=17 W=1.30279e+00 se=1.22e-03 rel=0.0009
+k=5220 j=8 nfac=17 W=1.66510e-01 se=1.75e-04 rel=0.0010
+k=5220 j=9 nfac=17 W=2.13035e-02 se=2.46e-05 rel=0.0012
+k=5220 j=10 nfac=17 W=2.72090e-03 se=3.40e-06 rel=0.0012
+k=5220 j=11 nfac=17 W=3.47322e-04 se=4.66e-07 rel=0.0013
+k=5220 j=12 nfac=17 W=4.44056e-05 se=6.37e-08 rel=0.0014
+# p=17 k=5221 J=12 paths=200000 mode=M
+k=5221 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=5221 j=2 nfac=0 W=1.53460e+00 se=0.00e+00 rel=0.0000
+k=5221 j=3 nfac=0 W=2.60883e+01 se=9.03e-08 rel=0.0000
+k=5221 j=4 nfac=0 W=4.43501e+02 se=0.00e+00 rel=0.0000
+k=5221 j=5 nfac=17 W=5.84154e+01 se=2.71e-02 rel=0.0005
+k=5221 j=6 nfac=17 W=7.47072e+00 se=4.87e-03 rel=0.0007
+k=5221 j=7 nfac=17 W=9.54321e-01 se=7.57e-04 rel=0.0008
+k=5221 j=8 nfac=17 W=1.21959e-01 se=1.12e-04 rel=0.0009
+k=5221 j=9 nfac=17 W=1.55792e-02 se=1.61e-05 rel=0.0010
+k=5221 j=10 nfac=17 W=1.99043e-03 se=2.25e-06 rel=0.0011
+k=5221 j=11 nfac=17 W=2.54485e-04 se=3.13e-07 rel=0.0012
+k=5221 j=12 nfac=17 W=3.25398e-05 se=4.32e-08 rel=0.0013
+# p=17 k=5222 J=12 paths=200000 mode=M
+k=5222 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=5222 j=2 nfac=17 W=1.16340e-02 se=5.65e-06 rel=0.0005
+k=5222 j=3 nfac=0 W=1.97779e-01 se=9.61e-05 rel=0.0005
+k=5222 j=4 nfac=0 W=3.36224e+00 se=1.63e-03 rel=0.0005
+k=5222 j=5 nfac=0 W=5.71581e+01 se=2.78e-02 rel=0.0005
+k=5222 j=6 nfac=17 W=7.38037e+00 se=5.12e-03 rel=0.0007
+k=5222 j=7 nfac=17 W=9.43426e-01 se=7.87e-04 rel=0.0008
+k=5222 j=8 nfac=17 W=1.20549e-01 se=1.15e-04 rel=0.0010
+k=5222 j=9 nfac=17 W=1.54061e-02 se=1.64e-05 rel=0.0011
+k=5222 j=10 nfac=17 W=1.96875e-03 se=2.30e-06 rel=0.0012
+k=5222 j=11 nfac=17 W=2.51682e-04 se=3.19e-07 rel=0.0013
+k=5222 j=12 nfac=17 W=3.21678e-05 se=4.38e-08 rel=0.0014
+# p=17 k=5223 J=12 paths=200000 mode=M
+k=5223 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=5223 j=2 nfac=17 W=1.06931e-02 se=2.77e-06 rel=0.0003
+k=5223 j=3 nfac=17 W=1.46549e-03 se=9.77e-07 rel=0.0007
+k=5223 j=4 nfac=0 W=2.49133e-02 se=1.66e-05 rel=0.0007
+k=5223 j=5 nfac=0 W=4.23527e-01 se=2.82e-04 rel=0.0007
+k=5223 j=6 nfac=0 W=7.19996e+00 se=4.80e-03 rel=0.0007
+k=5223 j=7 nfac=17 W=9.39616e-01 se=7.92e-04 rel=0.0008
+k=5223 j=8 nfac=17 W=1.20068e-01 se=1.16e-04 rel=0.0010
+k=5223 j=9 nfac=17 W=1.53335e-02 se=1.65e-05 rel=0.0011
+k=5223 j=10 nfac=17 W=1.95847e-03 se=2.29e-06 rel=0.0012
+k=5223 j=11 nfac=17 W=2.50405e-04 se=3.18e-07 rel=0.0013
+k=5223 j=12 nfac=17 W=3.19868e-05 se=4.36e-08 rel=0.0014
+# p=17 k=5224 J=12 paths=200000 mode=M
+k=5224 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=5224 j=2 nfac=17 W=1.22949e-02 se=3.14e-06 rel=0.0003
+k=5224 j=3 nfac=17 W=1.57648e-03 se=6.21e-07 rel=0.0004
+k=5224 j=4 nfac=17 W=2.15574e-04 se=1.56e-07 rel=0.0007
+k=5224 j=5 nfac=0 W=3.66475e-03 se=2.66e-06 rel=0.0007
+k=5224 j=6 nfac=0 W=6.23008e-02 se=4.52e-05 rel=0.0007
+k=5224 j=7 nfac=0 W=1.05911e+00 se=7.69e-04 rel=0.0007
+k=5224 j=8 nfac=17 W=1.38072e-01 se=1.23e-04 rel=0.0009
+k=5224 j=9 nfac=17 W=1.76426e-02 se=1.78e-05 rel=0.0010
+k=5224 j=10 nfac=17 W=2.25472e-03 se=2.52e-06 rel=0.0011
+k=5224 j=11 nfac=17 W=2.88070e-04 se=3.51e-07 rel=0.0012
+k=5224 j=12 nfac=17 W=3.68211e-05 se=4.85e-08 rel=0.0013
+# p=17 k=5225 J=12 paths=200000 mode=M
+k=5225 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=5225 j=2 nfac=17 W=1.20951e-02 se=4.98e-06 rel=0.0004
+k=5225 j=3 nfac=17 W=1.60824e-03 se=9.53e-07 rel=0.0006
+k=5225 j=4 nfac=17 W=2.06409e-04 se=1.55e-07 rel=0.0007
+k=5225 j=5 nfac=17 W=2.60113e-05 se=2.25e-08 rel=0.0009
+k=5225 j=6 nfac=0 W=4.42193e-04 se=3.82e-07 rel=0.0009
+k=5225 j=7 nfac=0 W=7.51728e-03 se=6.50e-06 rel=0.0009
+k=5225 j=8 nfac=0 W=1.27794e-01 se=1.11e-04 rel=0.0009
+k=5225 j=9 nfac=17 W=1.64269e-02 se=1.63e-05 rel=0.0010
+k=5225 j=10 nfac=17 W=2.09839e-03 se=2.30e-06 rel=0.0011
+k=5225 j=11 nfac=17 W=2.68077e-04 se=3.21e-07 rel=0.0012
+k=5225 j=12 nfac=17 W=3.42607e-05 se=4.44e-08 rel=0.0013
+# p=17 k=5226 J=12 paths=200000 mode=M
+k=5226 j=1 nfac=17 W=9.02709e-02 se=0.00e+00 rel=0.0000
+k=5226 j=2 nfac=17 W=1.18394e-02 se=2.03e-06 rel=0.0002
+k=5226 j=3 nfac=17 W=1.49215e-03 se=7.45e-07 rel=0.0005
+k=5226 j=4 nfac=17 W=1.95603e-04 se=1.34e-07 rel=0.0007
+k=5226 j=5 nfac=17 W=2.49079e-05 se=1.98e-08 rel=0.0008
+k=5226 j=6 nfac=17 W=3.22333e-06 se=3.00e-09 rel=0.0009
+k=5226 j=7 nfac=0 W=5.47966e-05 se=5.10e-08 rel=0.0009
+k=5226 j=8 nfac=0 W=9.31541e-04 se=8.68e-07 rel=0.0009
+k=5226 j=9 nfac=0 W=1.58362e-02 se=1.47e-05 rel=0.0009
+k=5226 j=10 nfac=17 W=2.04573e-03 se=2.16e-06 rel=0.0011
+k=5226 j=11 nfac=17 W=2.61203e-04 se=3.03e-07 rel=0.0012
+k=5226 j=12 nfac=17 W=3.33805e-05 se=4.19e-08 rel=0.0013
