@@ -1,0 +1,59 @@
+p=5 a=1 k=10 elements=43
+  level  0 precision p^10: block 3 elements, m=0.2609  p*m=1.304  lam=1.676  <- near-aligned fibre
+  level  1 precision p^9: block 5 elements, m=0.1044  p*m=0.5222  lam=1.309  <- near-aligned fibre
+  level  2 precision p^8: block 5 elements, m=0.1046  p*m=0.5232  lam=1.377  <- near-aligned fibre
+  level  3 precision p^7: block 5 elements, m=0.1046  p*m=0.5228  lam=1.313  <- near-aligned fibre
+  level  4 precision p^6: block 5 elements, m=0.1045  p*m=0.5224  lam=1.313  <- near-aligned fibre
+  level  5 precision p^5: no elements (gate) m=1 lam=5
+  level  6 precision p^4: block 5 elements, m=0.1046  p*m=0.5228  lam=1.248  <- near-aligned fibre
+  level  7 precision p^3: block 5 elements, m=0.1024  p*m=0.5118  lam=0.8767  <- near-aligned fibre
+  level  8 precision p^2: block 5 elements, m=0.08263  p*m=0.4131  lam=0.5347  <- near-aligned fibre
+  level  9 precision p^1: block 5 elements, m=0.06988  p*m=0.3494  lam=0.2795
+  model I_k=0.01504   rigorous bound prod lam=4.258
+p=7 a=1 k=9 elements=54
+  level  0 precision p^9: block 5 elements, m=0.106  p*m=0.7419  lam=1.405  <- near-aligned fibre
+  level  1 precision p^8: block 7 elements, m=0.04236  p*m=0.2965  lam=1.271  <- near-aligned fibre
+  level  2 precision p^7: block 7 elements, m=0.0424  p*m=0.2968  lam=1.228  <- near-aligned fibre
+  level  3 precision p^6: block 7 elements, m=0.04238  p*m=0.2966  lam=1.126  <- near-aligned fibre
+  level  4 precision p^5: block 7 elements, m=0.04235  p*m=0.2964  lam=1.115  <- near-aligned fibre
+  level  5 precision p^4: block 7 elements, m=0.04163  p*m=0.2914  lam=0.942  <- near-aligned fibre
+  level  6 precision p^3: block 7 elements, m=0.0421  p*m=0.2947  lam=0.672  <- near-aligned fibre
+  level  7 precision p^2: no elements (gate) m=1 lam=7
+  level  8 precision p^1: block 7 elements, m=0.03385  p*m=0.237  lam=0.2031
+  model I_k=0.000701   rigorous bound prod lam=2.48
+p=11 a=1 k=7 elements=75
+  level  0 precision p^7: block 9 elements, m=0.01744  p*m=0.1919  lam=1.057  <- near-aligned fibre
+  level  1 precision p^6: block 11 elements, m=0.006962  p*m=0.07658  lam=0.9403  <- near-aligned fibre
+  level  2 precision p^5: block 11 elements, m=0.006968  p*m=0.07665  lam=0.5742  <- near-aligned fibre
+  level  3 precision p^4: block 11 elements, m=0.008255  p*m=0.0908  lam=0.4552
+  level  4 precision p^3: block 11 elements, m=0.00652  p*m=0.07172  lam=0.5063  <- near-aligned fibre
+  level  5 precision p^2: block 11 elements, m=0.006293  p*m=0.06922  lam=0.1386
+  level  6 precision p^1: block 11 elements, m=0.006037  p*m=0.06641  lam=0.06037
+  model I_k=3.065e-08   rigorous bound prod lam=0.0011
+p=13 a=1 k=6 elements=76
+  level  0 precision p^6: block 11 elements, m=0.00707  p*m=0.09191  lam=0.8216  <- near-aligned fibre
+  level  1 precision p^5: block 13 elements, m=0.002825  p*m=0.03672  lam=0.4448
+  level  2 precision p^4: block 13 elements, m=0.002782  p*m=0.03616  lam=0.3502
+  level  3 precision p^3: block 13 elements, m=0.003048  p*m=0.03962  lam=0.2119
+  level  4 precision p^2: block 13 elements, m=0.002061  p*m=0.0268  lam=0.05047
+  level  5 precision p^1: block 13 elements, m=0.0006496  p*m=0.008445  lam=0.007795
+  model I_k=1.01e-09   rigorous bound prod lam=1.067e-05
+p=13 a=1 k=7 elements=89
+  level  0 precision p^7: block 11 elements, m=0.00707  p*m=0.09191  lam=0.8877  <- near-aligned fibre
+  level  1 precision p^6: block 13 elements, m=0.002823  p*m=0.0367  lam=0.5611  <- near-aligned fibre
+  level  2 precision p^5: block 13 elements, m=0.002818  p*m=0.03663  lam=0.3964
+  level  3 precision p^4: block 13 elements, m=0.002826  p*m=0.03674  lam=0.3229
+  level  4 precision p^3: block 13 elements, m=0.002775  p*m=0.03607  lam=0.2334
+  level  5 precision p^2: block 13 elements, m=0.003504  p*m=0.04555  lam=0.09123
+  level  6 precision p^1: block 13 elements, m=0.0006496  p*m=0.008445  lam=0.007795
+  model I_k=5.815e-11   rigorous bound prod lam=1.058e-05
+p=13 a=1 k=8 elements=102
+  level  0 precision p^8: block 11 elements, m=0.00707  p*m=0.09191  lam=0.9665  <- near-aligned fibre
+  level  1 precision p^7: block 13 elements, m=0.002821  p*m=0.03667  lam=0.7408  <- near-aligned fibre
+  level  2 precision p^6: block 13 elements, m=0.002823  p*m=0.0367  lam=0.6054  <- near-aligned fibre
+  level  3 precision p^5: block 13 elements, m=0.002805  p*m=0.03646  lam=0.4795
+  level  4 precision p^4: block 13 elements, m=0.002915  p*m=0.03789  lam=0.6107  <- near-aligned fibre
+  level  5 precision p^3: block 13 elements, m=0.002846  p*m=0.037  lam=0.1722
+  level  6 precision p^2: block 13 elements, m=0.002247  p*m=0.02921  lam=0.05724
+  level  7 precision p^1: block 13 elements, m=0.0006496  p*m=0.008445  lam=0.007795
+  model I_k=1.44e-12   rigorous bound prod lam=9.754e-06

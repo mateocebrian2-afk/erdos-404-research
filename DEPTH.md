@@ -1,0 +1,65 @@
+# Erdős #404: do the $p$-adic depths act independently in the Fourier sums?
+
+**Mateo Cebrián Fraile** · 29 December 2026 · Numerical experiment, plus one rigorous bound. It sharpens the missing step of [FOURIER.md](FOURIER.md) into a decoupling statement. The problem remains open.
+
+## Setup
+
+Take $S_k(a,p)=\sum_{w}\prod_{n\in E_k(a)}|\cos(\pi w\,n!/p^k)|$ from [FOURIER.md](FOURIER.md), with $w$ running over the units mod $p^k$.
+
+Group the factors by the level $v=v_p(n!)$, and write $n!=p^vu_n$. The phase of $n$ is $w\,u_n/p^{k-v}$, so the block product
+$$\beta_v(w)=\prod_{v_p(n!)=v}\Big|\cos\frac{\pi\,w\,u_n}{p^{k-v}}\Big|$$
+depends only on $w \bmod p^{j}$, where $j=k-v$ is the precision of level $v$.
+
+* Put $m(v)$ for the mean of $\beta_v$ over the units.
+* The **independent-depth model** is $I_k=\varphi(p^k)\prod_vm(v)$. The exact value is $S_k=\varphi(p^k)\,\mathbb E\big[\prod_v\beta_v\big]$.
+* A level with no factorial, a gate, has $\beta_v\equiv1$.
+
+Programs: [fourier/depthmodel.c](fourier/depthmodel.c) and [fourier/depthlevels.c](fourier/depthlevels.c). Logs: [logs/depth_independence.log](logs/depth_independence.log) and [logs/depth_levels.log](logs/depth_levels.log). Table: [fourier/depth_independence.tsv](fourier/depth_independence.tsv). Here $a=1$ throughout.
+
+## 1. The model reproduces the exact sums
+
+There are 40 pairs: $p=3$ ($k\le12$), $p=5$ ($k\le10$), $p=7$ ($k\le9$), $p=11$ ($k\le7$) and $p=13$ ($k\le7$). Sixteen of them include gate levels. The ratio $R_k=S_k/I_k$ stays between $0.31$ and $5.79$, and between $0.45$ and $1.96$ for $p\le11$.
+
+For $p=3$, where the criterion fails because $S_k$ does not decrease, $R_k$ stays between $0.88$ and $1.30$. So the failure at $p=3$ comes from the block means themselves, not from correlations.
+
+Pairs of adjacent levels show the same thing. The ratio $\mathbb E[\beta_v\beta_{v'}]/(m(v)m(v'))$ lies in $[0.89,1.20]$ whenever the coarser level has precision at least $p^4$. For $p\ge11$ that range narrows to $[0.969,1.047]$ (12 pairs). Ratios up to $3.0$ occur only when the coarser level has precision $p$ or $p^2$, and across gates they lie in $[0.97,1.27]$.
+
+## 2. Within one block, the phases behave as independent uniforms
+
+From precision $p^5$ on, the full-block means agree with $(2/\pi)^p$ to within 0.6%. At precision $p^4$ the deviation reaches 19% (for $p=11$), and at $p^2$ or $p^3$ it reaches 24% (for $p=13$).
+
+| $p$ | observed $m(v)$, precision $\ge p^5$ | $(2/\pi)^p$ |
+|---|---|---|
+| 5 | 0.1044–0.1046 | 0.10457 |
+| 7 | 0.04235–0.0424 | 0.04238 |
+| 11 | 0.006962–0.006968 | 0.0069612 |
+| 13 | 0.002805–0.002825 | 0.0028213 |
+
+This is a statement about a single block, and it looks provable. As $j\to\infty$ the mean tends to $\int_0^1\prod_{r<p}|\cos(\pi xP_r)|\,dx$, where $P_r=\prod_{s\le r}(n_0+s)$. The $P_r$ form a lacunary sequence, with ratios at least $p+1$, and the integral equals $(2/\pi)^p$ up to $O(1/n_0)$. What remains is to control the aliasing at finite $j$.
+
+## 3. A rigorous bound, and why it cannot suffice
+
+Sum over the highest digit of $w$ first. It enters only the level of highest precision. Repeating level by level gives
+$$S_k\le\prod_v\lambda_v,\qquad \lambda_v=\max_{w'}\sum_{d=0}^{p-1}\beta_v\big(w'+d\,p^{j-1}\big),$$
+where the maximum runs over unit prefixes $w' \bmod p^{j-1}$. A gate contributes $\lambda=p$.
+
+For $p=13$ the product is $1.07\cdot10^{-5}$, $1.06\cdot10^{-5}$ and $9.75\cdot10^{-6}$ at $k=6,7,8$, up to floating-point rounding. In particular $S_8(1,13)\le9.8\cdot10^{-6}$ is now proved, against a model value of $1.4\cdot10^{-12}$. The proved partial sum is therefore $\sum_{k\le8}S_k(1,13)<0.0155$.
+
+But $\lambda_v$ rises with the precision. The worst fibre is a near-aligned one, with $w\,u_{n_0}$ close to $0$ mod $p^j$, and $\lambda_v$ tends to
+$$\lambda_\infty=1+\kappa_p,\qquad \kappa_p=\sum_{i=1}^{p-1}\prod_{r=0}^{p-1}\Big|\cos\frac{\pi\,i\,r!}{p}\Big|.$$
+The values are $\kappa_{13}=0.0078$, $\kappa_{11}=0.060$, $\kappa_7=0.20$ and $\kappa_5=0.28$. The level-0 block of $p=13$ already has $\lambda=0.9665$ at precision $13^8$. Together with the factor $p$ at each gate, the bound grows like $(1.0078\cdot13^{1/13})^k$. This is the alignment obstruction of [OBSTRUCTION.md](OBSTRUCTION.md), now with its exact limiting constant.
+
+## 4. The sharpened missing step
+
+The gap between §1 and §3 is the gap between means and suprema. Near-aligned fibres exist at every deep level, but they are rare, and the data say that they do not line up across levels.
+
+**Conjecture D($C$) (decoupling across depths).** For all $k$,
+$$\mathbb E\Big[\prod_v\beta_v\Big]\le\prod_v C\,m(v).$$
+
+For $p=13$, take the computed $S_k$ for $k\le7$, the observed means, and $m=1$ at gates. The means are $0.00707$ for the level-0 block; for full blocks, at most $1.05\,(2/\pi)^{13}$ at precision $p^4$ or more and at most $1.25\,(2/\pi)^{13}$ below that. Then D($C$) gives $\sum_kS_k(1,13)<1$ for every $C$ below $14.6$; for $C=10$ the sum is $0.021$. By Theorem 1 of [FOURIER.md](FOURIER.md), that answers part 2 for $p=13$, as long as the full-block means also stay within those margins at every precision. That is the one-block statement of §2.
+
+The observed total excess is $R_k\le5.8$ over all levels together, so the conjecture asks for far less than the data show.
+
+D($C$) is a statement about joint near-alignment. It would follow from upper bounds of the expected order for the number of $w$ with $\|w\,u_{n_v}/p^{k-v}\|$ small at several levels at once. Such a count is a lattice-point problem in a Bohr set. The relevant lattices are generated by ratios of factorial unit parts modulo $p^j$, and the needed input is that they have no exceptionally short vectors.
+
+For two levels this is visible directly. When the alignment window at the lower level covers a full period of the upper one, independence holds exactly by periodicity. When it does not, the two phases are related by multiplication by an integer $R$ without wrap-around, and the correlation is negative. Only the intermediate range depends on the residue of $R$.

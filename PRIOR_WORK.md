@@ -74,7 +74,7 @@ Both notes list constraints that any proof must respect:
 * E. C. Wang, Ethan-prog-netizen/erdos-404-progress (Lean, Parts I–XXII, last commit 28 Dec 2026).
 * K. Kitamura, KitaKen1/erdos-404-odd-prime-landscape (July 2026), plus the $p=2$ material cited by Durfee.
 * J. Branch, oakplank/mathematics, `erdos/404`. We could not read it: the fetch service was refused by the site.
-* G. Bado, IJAMS 12(2) (2026).
+* I. O. Bado, *Automatic p-adic lifting and exact values for factorial subsums*, Int. J. Adv. Math. Sci. 12(2) (2026), 127–136, doi:10.14419/n7vecj22.
 * E. Lipka, *Automaticity of the sequence of the last nonzero digits of n! in a fixed base*, JTNB 31 (2019).
 * M. Z. Garaev, F. Luca, I. E. Shparlinski, *Exponential sums and congruences with factorials*, J. reine angew. Math. (2005).
 * D. W. Boyd, *A p-adic study of the partial sums of the harmonic series*, Experiment. Math. 3 (1994).

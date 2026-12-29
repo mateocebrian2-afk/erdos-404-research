@@ -1,0 +1,247 @@
+p=3 a=1 k=2 elements=4 S_exact=0.469846 I_model=0.469846 R=S/I=1.0000 missing_levels=
+  pair levels 0,1 (precisions p^2,p^1): ratio 1.0000
+  pair ratio range 1.0000 (levels from 0) .. 1.0000 (levels from 0)
+p=3 a=1 k=3 elements=7 S_exact=0.178745 I_model=0.178745 R=S/I=1.0000 missing_levels=
+  pair levels 0,1 (precisions p^3,p^2): ratio 1.0000
+  pair levels 1,2 (precisions p^2,p^1): ratio 1.0000
+  pair ratio range 1.0000 (levels from 1) .. 1.0000 (levels from 0)
+p=3 a=1 k=4 elements=7 S_exact=2.20492 I_model=2.24722 R=S/I=0.9812 missing_levels=3,
+  pair levels 0,1 (precisions p^4,p^3): ratio 1.0187
+  pair levels 1,2 (precisions p^3,p^2): ratio 0.9717
+  pair ratio range 0.9717 (levels from 1) .. 1.0187 (levels from 0)
+p=3 a=1 k=5 elements=10 S_exact=0.629852 I_model=0.713514 R=S/I=0.8827 missing_levels=3,
+  pair levels 0,1 (precisions p^5,p^4): ratio 1.0217
+  pair levels 1,2 (precisions p^4,p^3): ratio 0.8704
+  pair levels 2,4 (precisions p^3,p^1): ratio 1.0000  [across a gate]
+  pair ratio range 0.8704 (levels from 1) .. 1.0217 (levels from 0)
+p=3 a=1 k=6 elements=13 S_exact=0.67566 I_model=0.716839 R=S/I=0.9426 missing_levels=3,
+  pair levels 0,1 (precisions p^6,p^5): ratio 1.0217
+  pair levels 1,2 (precisions p^5,p^4): ratio 0.9182
+  pair levels 2,4 (precisions p^4,p^2): ratio 1.1648  [across a gate]
+  pair levels 4,5 (precisions p^2,p^1): ratio 1.0000
+  pair ratio range 0.9182 (levels from 1) .. 1.1648 (levels from 2)
+p=3 a=1 k=7 elements=16 S_exact=0.2096 I_model=0.206613 R=S/I=1.0145 missing_levels=3,
+  pair levels 0,1 (precisions p^7,p^6): ratio 1.0214
+  pair levels 1,2 (precisions p^6,p^5): ratio 1.0114
+  pair levels 2,4 (precisions p^5,p^3): ratio 1.0156  [across a gate]
+  pair levels 4,5 (precisions p^3,p^2): ratio 1.0000
+  pair levels 5,6 (precisions p^2,p^1): ratio 1.0000
+  pair ratio range 1.0000 (levels from 4) .. 1.0214 (levels from 0)
+p=3 a=1 k=8 elements=16 S_exact=2.99849 I_model=2.77307 R=S/I=1.0813 missing_levels=3,7,
+  pair levels 0,1 (precisions p^8,p^7): ratio 1.0214
+  pair levels 1,2 (precisions p^7,p^6): ratio 0.9907
+  pair levels 2,4 (precisions p^6,p^4): ratio 1.0743  [across a gate]
+  pair levels 4,5 (precisions p^4,p^3): ratio 0.9683
+  pair levels 5,6 (precisions p^3,p^2): ratio 1.0289
+  pair ratio range 0.9683 (levels from 4) .. 1.0743 (levels from 2)
+p=3 a=1 k=9 elements=19 S_exact=1.2202 I_model=1.06859 R=S/I=1.1419 missing_levels=3,7,
+  pair levels 0,1 (precisions p^9,p^8): ratio 1.0214
+  pair levels 1,2 (precisions p^8,p^7): ratio 0.9898
+  pair levels 2,4 (precisions p^7,p^5): ratio 0.9653  [across a gate]
+  pair levels 4,5 (precisions p^5,p^4): ratio 1.0087
+  pair levels 5,6 (precisions p^4,p^3): ratio 1.1376
+  pair levels 6,8 (precisions p^3,p^1): ratio 1.0000  [across a gate]
+  pair ratio range 0.9653 (levels from 2) .. 1.1376 (levels from 5)
+p=3 a=1 k=10 elements=22 S_exact=1.26758 I_model=0.976332 R=S/I=1.2983 missing_levels=3,7,
+  pair levels 0,1 (precisions p^10,p^9): ratio 1.0214
+  pair levels 1,2 (precisions p^9,p^8): ratio 0.9984
+  pair levels 2,4 (precisions p^8,p^6): ratio 0.9999  [across a gate]
+  pair levels 4,5 (precisions p^6,p^5): ratio 1.0158
+  pair levels 5,6 (precisions p^5,p^4): ratio 1.1974
+  pair levels 6,8 (precisions p^4,p^2): ratio 1.1544  [across a gate]
+  pair levels 8,9 (precisions p^2,p^1): ratio 1.0000
+  pair ratio range 0.9984 (levels from 1) .. 1.1974 (levels from 5)
+p=3 a=1 k=11 elements=25 S_exact=0.251679 I_model=0.276567 R=S/I=0.9100 missing_levels=3,7,
+  pair levels 0,1 (precisions p^11,p^10): ratio 1.0214
+  pair levels 1,2 (precisions p^10,p^9): ratio 0.9956
+  pair levels 2,4 (precisions p^9,p^7): ratio 1.0032  [across a gate]
+  pair levels 4,5 (precisions p^7,p^6): ratio 1.0172
+  pair levels 5,6 (precisions p^6,p^5): ratio 0.8904
+  pair levels 6,8 (precisions p^5,p^3): ratio 1.0039  [across a gate]
+  pair levels 8,9 (precisions p^3,p^2): ratio 1.0000
+  pair levels 9,10 (precisions p^2,p^1): ratio 1.0000
+  pair ratio range 0.8904 (levels from 5) .. 1.0214 (levels from 0)
+p=3 a=1 k=12 elements=25 S_exact=4.54017 I_model=4.44318 R=S/I=1.0218 missing_levels=3,7,11,
+  pair levels 0,1 (precisions p^12,p^11): ratio 1.0214
+  pair levels 1,2 (precisions p^11,p^10): ratio 0.9956
+  pair levels 2,4 (precisions p^10,p^8): ratio 1.0022  [across a gate]
+  pair levels 4,5 (precisions p^8,p^7): ratio 0.9863
+  pair levels 5,6 (precisions p^7,p^6): ratio 1.0057
+  pair levels 6,8 (precisions p^6,p^4): ratio 1.0717  [across a gate]
+  pair levels 8,9 (precisions p^4,p^3): ratio 0.9114
+  pair levels 9,10 (precisions p^3,p^2): ratio 1.2210
+  pair ratio range 0.9114 (levels from 8) .. 1.2210 (levels from 9)
+p=5 a=1 k=2 elements=8 S_exact=0.405892 I_model=0.323553 R=S/I=1.2545 missing_levels=
+  pair levels 0,1 (precisions p^2,p^1): ratio 1.2545
+  pair ratio range 1.2545 (levels from 0) .. 1.2545 (levels from 0)
+p=5 a=1 k=3 elements=13 S_exact=0.166319 I_model=0.201201 R=S/I=0.8266 missing_levels=
+  pair levels 0,1 (precisions p^3,p^2): ratio 1.0640
+  pair levels 1,2 (precisions p^2,p^1): ratio 0.8858
+  pair ratio range 0.8858 (levels from 1) .. 1.0640 (levels from 0)
+p=5 a=1 k=4 elements=18 S_exact=0.0820459 I_model=0.0741255 R=S/I=1.1069 missing_levels=
+  pair levels 0,1 (precisions p^4,p^3): ratio 0.9849
+  pair levels 1,2 (precisions p^3,p^2): ratio 0.8791
+  pair levels 2,3 (precisions p^2,p^1): ratio 1.2631
+  pair ratio range 0.8791 (levels from 1) .. 1.2631 (levels from 2)
+p=5 a=1 k=5 elements=23 S_exact=0.0426751 I_model=0.0560807 R=S/I=0.7610 missing_levels=
+  pair levels 0,1 (precisions p^5,p^4): ratio 1.0056
+  pair levels 1,2 (precisions p^4,p^3): ratio 1.1176
+  pair levels 2,3 (precisions p^3,p^2): ratio 0.8262
+  pair levels 3,4 (precisions p^2,p^1): ratio 1.1843
+  pair ratio range 0.8262 (levels from 2) .. 1.1843 (levels from 3)
+p=5 a=1 k=6 elements=23 S_exact=0.430282 I_model=0.493416 R=S/I=0.8720 missing_levels=5,
+  pair levels 0,1 (precisions p^6,p^5): ratio 1.0066
+  pair levels 1,2 (precisions p^5,p^4): ratio 1.0449
+  pair levels 2,3 (precisions p^4,p^3): ratio 0.9799
+  pair levels 3,4 (precisions p^3,p^2): ratio 0.7917
+  pair ratio range 0.7917 (levels from 3) .. 1.0449 (levels from 1)
+p=5 a=1 k=7 elements=28 S_exact=0.143883 I_model=0.15692 R=S/I=0.9169 missing_levels=5,
+  pair levels 0,1 (precisions p^7,p^6): ratio 1.0068
+  pair levels 1,2 (precisions p^6,p^5): ratio 0.9710
+  pair levels 2,3 (precisions p^5,p^4): ratio 1.0264
+  pair levels 3,4 (precisions p^4,p^3): ratio 0.8322
+  pair levels 4,6 (precisions p^3,p^1): ratio 1.2053  [across a gate]
+  pair ratio range 0.8322 (levels from 3) .. 1.2053 (levels from 4)
+p=5 a=1 k=8 elements=33 S_exact=0.230331 I_model=0.135073 R=S/I=1.7052 missing_levels=5,
+  pair levels 0,1 (precisions p^8,p^7): ratio 1.0071
+  pair levels 1,2 (precisions p^7,p^6): ratio 0.9999
+  pair levels 2,3 (precisions p^6,p^5): ratio 0.9981
+  pair levels 3,4 (precisions p^5,p^4): ratio 1.0195
+  pair levels 4,6 (precisions p^4,p^2): ratio 1.2703  [across a gate]
+  pair levels 6,7 (precisions p^2,p^1): ratio 1.3245
+  pair ratio range 0.9981 (levels from 2) .. 1.3245 (levels from 6)
+p=5 a=1 k=9 elements=38 S_exact=0.0259175 I_model=0.0265112 R=S/I=0.9776 missing_levels=5,
+  pair levels 0,1 (precisions p^9,p^8): ratio 1.0070
+  pair levels 1,2 (precisions p^8,p^7): ratio 0.9982
+  pair levels 2,3 (precisions p^7,p^6): ratio 1.0046
+  pair levels 3,4 (precisions p^6,p^5): ratio 1.0064
+  pair levels 4,6 (precisions p^5,p^3): ratio 1.0702  [across a gate]
+  pair levels 6,7 (precisions p^3,p^2): ratio 1.0546
+  pair levels 7,8 (precisions p^2,p^1): ratio 0.8858
+  pair ratio range 0.8858 (levels from 7) .. 1.0702 (levels from 4)
+p=5 a=1 k=10 elements=43 S_exact=0.0123844 I_model=0.0150366 R=S/I=0.8236 missing_levels=5,
+  pair levels 0,1 (precisions p^10,p^9): ratio 1.0070
+  pair levels 1,2 (precisions p^9,p^8): ratio 0.9984
+  pair levels 2,3 (precisions p^8,p^7): ratio 1.0004
+  pair levels 3,4 (precisions p^7,p^6): ratio 0.9978
+  pair levels 4,6 (precisions p^6,p^4): ratio 1.0316  [across a gate]
+  pair levels 6,7 (precisions p^4,p^3): ratio 0.8672
+  pair levels 7,8 (precisions p^3,p^2): ratio 0.9182
+  pair levels 8,9 (precisions p^2,p^1): ratio 1.2631
+  pair ratio range 0.8672 (levels from 6) .. 1.2631 (levels from 8)
+p=7 a=1 k=2 elements=12 S_exact=0.143212 I_model=0.134634 R=S/I=1.0637 missing_levels=
+  pair levels 0,1 (precisions p^2,p^1): ratio 1.0637
+  pair ratio range 1.0637 (levels from 0) .. 1.0637 (levels from 0)
+p=7 a=1 k=3 elements=19 S_exact=0.0510506 I_model=0.0433825 R=S/I=1.1768 missing_levels=
+  pair levels 0,1 (precisions p^3,p^2): ratio 1.1386
+  pair levels 1,2 (precisions p^2,p^1): ratio 0.9923
+  pair ratio range 0.9923 (levels from 1) .. 1.1386 (levels from 0)
+p=7 a=1 k=4 elements=26 S_exact=0.0295315 I_model=0.0173743 R=S/I=1.6997 missing_levels=
+  pair levels 0,1 (precisions p^4,p^3): ratio 1.0191
+  pair levels 1,2 (precisions p^3,p^2): ratio 1.0740
+  pair levels 2,3 (precisions p^2,p^1): ratio 1.0974
+  pair ratio range 1.0191 (levels from 0) .. 1.0974 (levels from 2)
+p=7 a=1 k=5 elements=33 S_exact=0.00135117 I_model=0.00200089 R=S/I=0.6753 missing_levels=
+  pair levels 0,1 (precisions p^5,p^4): ratio 0.9674
+  pair levels 1,2 (precisions p^4,p^3): ratio 0.9979
+  pair levels 2,3 (precisions p^3,p^2): ratio 0.8933
+  pair levels 3,4 (precisions p^2,p^1): ratio 1.0684
+  pair ratio range 0.8933 (levels from 2) .. 1.0684 (levels from 3)
+p=7 a=1 k=6 elements=40 S_exact=0.00160468 I_model=0.00131237 R=S/I=1.2227 missing_levels=
+  pair levels 0,1 (precisions p^6,p^5): ratio 1.0039
+  pair levels 1,2 (precisions p^5,p^4): ratio 1.0077
+  pair levels 2,3 (precisions p^4,p^3): ratio 1.0216
+  pair levels 3,4 (precisions p^3,p^2): ratio 0.9426
+  pair levels 4,5 (precisions p^2,p^1): ratio 1.4582
+  pair ratio range 0.9426 (levels from 3) .. 1.4582 (levels from 4)
+p=7 a=1 k=7 elements=47 S_exact=0.000580532 I_model=0.000441924 R=S/I=1.3136 missing_levels=
+  pair levels 0,1 (precisions p^7,p^6): ratio 1.0039
+  pair levels 1,2 (precisions p^6,p^5): ratio 1.0133
+  pair levels 2,3 (precisions p^5,p^4): ratio 0.9827
+  pair levels 3,4 (precisions p^4,p^3): ratio 1.1488
+  pair levels 4,5 (precisions p^3,p^2): ratio 0.8943
+  pair levels 5,6 (precisions p^2,p^1): ratio 1.1352
+  pair ratio range 0.8943 (levels from 4) .. 1.1488 (levels from 3)
+p=7 a=1 k=8 elements=47 S_exact=0.00360975 I_model=0.00183856 R=S/I=1.9634 missing_levels=7,
+  pair levels 0,1 (precisions p^8,p^7): ratio 1.0036
+  pair levels 1,2 (precisions p^7,p^6): ratio 1.0073
+  pair levels 2,3 (precisions p^6,p^5): ratio 0.9985
+  pair levels 3,4 (precisions p^5,p^4): ratio 1.0260
+  pair levels 4,5 (precisions p^4,p^3): ratio 1.0324
+  pair levels 5,6 (precisions p^3,p^2): ratio 1.1932
+  pair ratio range 0.9985 (levels from 2) .. 1.1932 (levels from 5)
+p=7 a=1 k=9 elements=54 S_exact=0.00101305 I_model=0.000701044 R=S/I=1.4451 missing_levels=7,
+  pair levels 0,1 (precisions p^9,p^8): ratio 1.0036
+  pair levels 1,2 (precisions p^8,p^7): ratio 0.9994
+  pair levels 2,3 (precisions p^7,p^6): ratio 1.0023
+  pair levels 3,4 (precisions p^6,p^5): ratio 0.9931
+  pair levels 4,5 (precisions p^5,p^4): ratio 1.0804
+  pair levels 5,6 (precisions p^4,p^3): ratio 0.9564
+  pair levels 6,8 (precisions p^3,p^1): ratio 1.1883  [across a gate]
+  pair ratio range 0.9564 (levels from 5) .. 1.1883 (levels from 6)
+p=11 a=1 k=2 elements=20 S_exact=0.00929805 I_model=0.0146516 R=S/I=0.6346 missing_levels=
+  pair levels 0,1 (precisions p^2,p^1): ratio 0.6346
+  pair ratio range 0.6346 (levels from 0) .. 0.6346 (levels from 0)
+p=11 a=1 k=3 elements=31 S_exact=0.000759815 I_model=0.00100777 R=S/I=0.7540 missing_levels=
+  pair levels 0,1 (precisions p^3,p^2): ratio 0.8375
+  pair levels 1,2 (precisions p^2,p^1): ratio 1.1263
+  pair ratio range 0.8375 (levels from 0) .. 1.1263 (levels from 1)
+p=11 a=1 k=4 elements=42 S_exact=4.21772e-05 I_model=8.40019e-05 R=S/I=0.5021 missing_levels=
+  pair levels 0,1 (precisions p^4,p^3): ratio 0.9840
+  pair levels 1,2 (precisions p^3,p^2): ratio 1.2155
+  pair levels 2,3 (precisions p^2,p^1): ratio 0.9131
+  pair ratio range 0.9131 (levels from 2) .. 1.2155 (levels from 1)
+p=11 a=1 k=5 elements=53 S_exact=3.19152e-06 I_model=7.11328e-06 R=S/I=0.4487 missing_levels=
+  pair levels 0,1 (precisions p^5,p^4): ratio 0.9832
+  pair levels 1,2 (precisions p^4,p^3): ratio 0.9517
+  pair levels 2,3 (precisions p^3,p^2): ratio 0.9369
+  pair levels 3,4 (precisions p^2,p^1): ratio 0.6449
+  pair ratio range 0.6449 (levels from 3) .. 0.9832 (levels from 0)
+p=11 a=1 k=6 elements=64 S_exact=1.83599e-06 I_model=1.2383e-06 R=S/I=1.4827 missing_levels=
+  pair levels 0,1 (precisions p^6,p^5): ratio 0.9986
+  pair levels 1,2 (precisions p^5,p^4): ratio 0.9688
+  pair levels 2,3 (precisions p^4,p^3): ratio 1.0958
+  pair levels 3,4 (precisions p^3,p^2): ratio 0.8731
+  pair levels 4,5 (precisions p^2,p^1): ratio 1.5573
+  pair ratio range 0.8731 (levels from 3) .. 1.5573 (levels from 4)
+p=11 a=1 k=7 elements=75 S_exact=2.52772e-08 I_model=3.06487e-08 R=S/I=0.8247 missing_levels=
+  pair levels 0,1 (precisions p^7,p^6): ratio 1.0025
+  pair levels 1,2 (precisions p^6,p^5): ratio 0.9967
+  pair levels 2,3 (precisions p^5,p^4): ratio 1.0050
+  pair levels 3,4 (precisions p^4,p^3): ratio 1.1405
+  pair levels 4,5 (precisions p^3,p^2): ratio 1.1161
+  pair levels 5,6 (precisions p^2,p^1): ratio 1.8557
+  pair ratio range 0.9967 (levels from 1) .. 1.8557 (levels from 5)
+p=13 a=1 k=2 elements=24 S_exact=0.000582028 I_model=0.000601681 R=S/I=0.9673 missing_levels=
+  pair levels 0,1 (precisions p^2,p^1): ratio 0.9673
+  pair ratio range 0.9673 (levels from 0) .. 0.9673 (levels from 0)
+p=13 a=1 k=3 elements=37 S_exact=0.000276743 I_model=4.77824e-05 R=S/I=5.7917 missing_levels=
+  pair levels 0,1 (precisions p^3,p^2): ratio 1.5468
+  pair levels 1,2 (precisions p^2,p^1): ratio 2.9979
+  pair ratio range 1.5468 (levels from 0) .. 2.9979 (levels from 1)
+p=13 a=1 k=4 elements=50 S_exact=3.27801e-07 I_model=7.11969e-07 R=S/I=0.4604 missing_levels=
+  pair levels 0,1 (precisions p^4,p^3): ratio 1.0819
+  pair levels 1,2 (precisions p^3,p^2): ratio 2.1480
+  pair levels 2,3 (precisions p^2,p^1): ratio 0.9746
+  pair ratio range 0.9746 (levels from 2) .. 2.1480 (levels from 1)
+p=13 a=1 k=5 elements=63 S_exact=1.06787e-08 I_model=3.43336e-08 R=S/I=0.3110 missing_levels=
+  pair levels 0,1 (precisions p^5,p^4): ratio 1.0466
+  pair levels 1,2 (precisions p^4,p^3): ratio 0.9845
+  pair levels 2,3 (precisions p^3,p^2): ratio 0.8384
+  pair levels 3,4 (precisions p^2,p^1): ratio 0.4998
+  pair ratio range 0.4998 (levels from 3) .. 1.0466 (levels from 0)
+p=13 a=1 k=6 elements=76 S_exact=7.7634e-10 I_model=1.01017e-09 R=S/I=0.7685 missing_levels=
+  pair levels 0,1 (precisions p^6,p^5): ratio 0.9970
+  pair levels 1,2 (precisions p^5,p^4): ratio 1.0410
+  pair levels 2,3 (precisions p^4,p^3): ratio 1.1741
+  pair levels 3,4 (precisions p^3,p^2): ratio 0.9227
+  pair levels 4,5 (precisions p^2,p^1): ratio 1.6507
+  pair ratio range 0.9227 (levels from 3) .. 1.6507 (levels from 4)
+p=13 a=1 k=7 elements=89 S_exact=1.23579e-10 I_model=5.81478e-11 R=S/I=2.1253 missing_levels=
+  pair levels 0,1 (precisions p^7,p^6): ratio 0.9991
+  pair levels 1,2 (precisions p^6,p^5): ratio 0.9898
+  pair levels 2,3 (precisions p^5,p^4): ratio 1.0029
+  pair levels 3,4 (precisions p^4,p^3): ratio 1.0869
+  pair levels 4,5 (precisions p^3,p^2): ratio 1.2014
+  pair levels 5,6 (precisions p^2,p^1): ratio 0.9652
+  pair ratio range 0.9652 (levels from 5) .. 1.2014 (levels from 4)
