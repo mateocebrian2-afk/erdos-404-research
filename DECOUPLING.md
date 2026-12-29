@@ -146,9 +146,48 @@ The supremum is taken once, over the fine levels together, not level by level. �
 
 These primes do not reach the regime that matters, where several fine levels can be aligned together. For $p\ge11$ that regime needs precisions beyond exhaustive computation.
 
-**Conjecture G.** For each $p\ge11$ there is $M_p$ such that $\sup_xF_{k,J}(x)\le M_p$ for all $k$ and $J$.
+**Conjecture G.** As first stated (a bound $M_p$ uniform in $k$ and $J$), this conjecture is **false**; see §7. The corrected form is
 
-**Consequence.** Choose $J(k)\approx(1-\varepsilon)(p-1)\log_p(pk)$, so that the coarse levels, whose blocks start near $pk$, generically cannot align at their precisions. Then $S_k\le M_p\,T_{J(k)}(k)$. Heuristically $T_{J}\approx(p\,(2/\pi)^p)^{J}$, which decays like $k^{-c}$ with $c\approx15$ for $p=13$. Conjecture G plus a bound of that kind for $T_J$ would give $\sum_kS_k<\infty$. With explicit constants and the exact sums for small $k$ (§5), it would give $\sum_kS_k<1$, which is part 2.
+**Conjecture G′.** For each $p\ge11$ there are $C_p,c_p$ such that $\sup_xF_{k,J}(x)\le C_p\,k^{c_p}$ for all $k$ and $J$.
+
+**Consequence.** Choose $J(k)\approx(1-\varepsilon)(p-1)\log_p(pk)$, so that the coarse levels, whose blocks start near $pk$, generically cannot align at their precisions. Then $S_k\le C_pk^{c_p}\,T_{J(k)}(k)$. Heuristically $T_{J}\approx(p\,(2/\pi)^p)^{J}$, which decays like $k^{-c}$ with $c\approx15$ for $p=13$, so polynomial growth of the fine part is harmless. Conjecture G′ plus a bound of that kind for $T_J$ would give $\sum_kS_k<\infty$. With explicit constants and the exact sums for small $k$ (§5), it would give $\sum_kS_k<1$, which is part 2.
 
 **Why G is plausible (the mechanism, *proved* in this form).** Let $w^*$ be jointly aligned for a run of levels $f\le v\le a$, with $|w^*u_v \bmod p^{j_a}|<p^{j_a-1}/2$. A sibling $w'$ agrees with $w^*$ below digit $j_a$ and differs at digit $j_a$. Then $w'u_v\equiv w^*u_v+d\,u_vp^{j_a-1}\pmod{p^{j_a}}$ with $d\not\equiv0$. So no descendant of the sibling is aligned, at that threshold, for any level of the run: at most one branch of the tree stays aligned along a run. The siblings' subtrees carry only partial alignments, which is what the computed group fibre sums show (§3, Corollary 3). Turning this into a bound uniform in the number of levels is the open step. It is a statement about one prefix's tree rather than about the global sum, and that is why it might be within reach.
+
+## 7. Self-similarity: at the aligned character, the fine part is a partial Fourier sum
+
+For a start $a$, write $T_L(a)=1+\sum_{i\le L}S_i(a,p)$, where $S_i(a,p)$ is built from the factorials $n!/(a+1)!$ with $n>a$, units and valuations taken relative to $(a+1)!$. Summing over all characters mod $p^L$, units or not, gives exactly $T_L$: the character $0$ contributes $1$, and those of valuation $L-i$ contribute $S_i$.
+
+**Alignment identity (*proved*).** Let a run of consecutive levels $f\le v\le a$ (gates allowed) be jointly aligned at $w^*$, with every phase at most $\delta$, and let $L$ be the number of its digits. Then the fibre sum over the run's digits satisfies
+$$\big|F(w^*)-T_L\big(n_0(f)-1\big)\big|\le\pi\,\delta\,N\,p^L ,$$
+where $N$ is the number of factorials in the run.
+
+*Proof.* Write $w=w^*+p^{j_a-1}t$ with $t$ mod $p^L$. The phase of the factor $n=n_0(v)+r$ is $w^*u_vP_r/p^{j_v}+t\,u_vP_r/p^{m_v}$, with $m_v=j_v-j_a+1$, and the first term is at most $\delta$. Replace $t$ by $t\,u_f^{-1}$. Then $u_vP_r/u_f$ is the unit part of $n!/n_0(f)!$, and $L-m_v$ is its relative valuation. So the $\delta$-free product, summed over all $t$, is $T_L(n_0(f)-1)$, and each factor moves by at most $\pi\delta$. ∎
+
+**Check.** With exact integer residues ($p=13$; [logs/group_fibre_p13.log](logs/group_fibre_p13.log)) and independent Fourier sums ([fourier/tsum.c](fourier/tsum.c)):
+
+| run (finest block start) | aligned fibre sum | $T_L$ of the shifted start |
+|---|---|---|
+| levels 1 ($n_0=13$) | 1.007795 | $T_1(12)=1.007795$ |
+| levels 2, 1 | 1.009295 | $T_2(12)=1.009295$ |
+| levels 3, 2, 1 | 1.009299 | $T_3(12)=1.009299$ |
+| levels 3, 2 ($n_0=26$) | 1.008046 | $T_2(25)=1.008046$ |
+| levels 1, 0 (first block) | 1.015131 | $T_2(1)=1+S_1+S_2=1.015131$ |
+| levels 2, 1, 0 | 1.015408 | $T_3(1)=1.015408$ |
+
+**Consequences.**
+
+1. **The barrier's excess is a Fourier sum.** $\kappa_p=S_1(a,p)$ for every $a\equiv-1\pmod p$, and the group values of §3 are the partial sums $T_L$ of shifted starts.
+2. **Renormalization inequality.** The coarse sum of §6 is exactly $S_J(a')$, where $a'+1$ is the block start of the top $J$ levels, because a common unit factor can be absorbed into the character. Hence
+$$S_k(a,p)\le S_J(a',p)\cdot\sup_xF_{k,J}(x),\qquad \sup_xF_{k,J}(x)\ge T_L\big(n_0(f)-1\big)-o(1)$$
+for every jointly alignable run inside the fine part. The problem at depth $k$ is bounded by the same problem at depth $J$ for another start, times a worst case that is itself a partial Fourier sum of a third start. This is the Fourier-side form of the "reflected problem" that limits the runway method.
+3. **Conjecture G (bounded) is false.** A run whose finest block sits just below a gate of depth $g$ gives $T\approx(2/\pi)^pp^g$. Computed for $p=13$ ([logs/partial_sums_shifted_starts_p13.log](logs/partial_sums_shifted_starts_p13.log)):
+
+| depth $g$ of the gate right after the first block | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| $T_L$ (range over the starts computed) | 1.0079–1.25 | 1.507–1.510 | 7.37 | 97.7 | 1237 | 15972 |
+
+The fine part of $S_k$ contains gates of depth up to about $\log_p(pk)$, so its worst case grows at least linearly in $k$. That is harmless for summability, which is why §6 now states the polynomial Conjecture G′.
+
+4. **Which starts are bad.** Across the 400 block starts $n_0=13m$, $m\le400$, $T_5$ stays below $1.25$ unless a deep gate lies within a few blocks above $n_0$. The excess then decays by about $(2/\pi)^{13}$ per intervening block: for example $46$ two blocks below a depth-6 gate. These are exactly the starts whose own Fourier criterion fails, consistent with the published fact that $K_p$ is nowhere dense ([PRIOR_WORK.md](PRIOR_WORK.md)).
 
