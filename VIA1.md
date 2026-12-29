@@ -193,7 +193,7 @@ So absorption is not fragile: even at the worst target, about half to three quar
 These tools fall short:
 
 * counting (Lemma 3);
-* second moments (Parseval gives $|C|\le p^{t+c}\cdot\#\{\text{classes}\}/2^H$ in mean, which is useless near the threshold);
+* second moments: Parseval gives $|C|\le p^{t+c}\sum_{\xi\ne0}\prod_i\cos^2(\pi\xi y_i/p^{t+c})$, which is about $p^{2(t+c)}/2^H$ and useless near the threshold;
 * sum-set theorems, which need far larger sets.
 
 **Conclusion.** Conjecture V1 is well supported: no counterexample in exhaustive and targeted searches, and a large worst-case slack. A proof would need a new decorrelation input of the same nature as the Missing Lemma. So V1 is a genuine reduction of the problem, not a shortcut around its difficulty.
