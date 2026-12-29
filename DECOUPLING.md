@@ -229,3 +229,28 @@ The majorant costs a factor of $(1.18)^p$ per level, yet the sums still converge
 
 **Direct check.** For feasible sizes the fine part's actual worst case over prefixes is far below these bounds ([fourier/twistchk.c](fourier/twistchk.c)). For $p=13$ and $(k,J)=(5,2)$, $(6,3)$, $(6,2)$, $(7,4)$, $(7,3)$ it is $0.0009$, $0.0029$, $0.0003$, $0.0061$ and $0.0002$; these precisions are below the aligned regime.
 
+## 9. Where worst-case methods break down: an extreme-value law
+
+For a single block at precision $j$, let $\lambda_j(n_0)$ be its worst fibre sum over unit prefixes. Chaining gains over a period of $p+1$ levels only if $\lambda<p^{-1/p}$, which is $0.821$ for $p=13$ and $0.856$ for $p=19$. I computed $\lambda_j$ exhaustively over prefixes, for random block starts (uniform mod $p^j$) and for two special ones: $n_0\equiv0$, which looks like the first block, and $n_0\equiv-p$, just below a deep gate ([fourier/blockworst.c](fourier/blockworst.c); [logs/block_worst_fibre_sums.log](logs/block_worst_fibre_sums.log)):
+
+| $p$ | $j$ | median (random starts) | max (random starts) | $n_0\equiv0$ | $n_0\equiv-p$ |
+|---|---|---|---|---|---|
+| 13 | 2, 3, 4, 5, 6, 7 | 0.08, 0.17, 0.33, 0.48, 0.60, 0.72 | 0.22, 0.42, 0.61, 0.66, 0.79, 0.78 | 0.12, 0.26, 0.53, 0.64, 0.75, 0.86 | 0.07, 0.15, 0.56, 0.51, 0.77, 0.84 |
+| 19 | 2, 3, 4, 5, 6 | 0.017, 0.033, 0.11, 0.19, 0.32 | 0.05, 0.09, 0.24, 0.42, 0.34 | 0.02, 0.08, 0.09, 0.23, 0.42 | 0.01, 0.04, 0.08, 0.29, 0.43 |
+
+**The law.** $\ln(1/\lambda_j)$ shrinks by a constant factor per digit: $0.667$ for $p=13$ and $0.720$ for $p=19$, fitted to the medians. The predicted factor is $p^{-2/p}$, which is $0.674$ and $0.733$. Here is why. A fibre sum is large only if one of its terms $\prod_r|\cos\pi\theta_r|$ is close to $1$. Near $\theta=0$ the set $\{\ln(1/\beta)<\ell\}$ is a ball in $p$ dimensions, of volume proportional to $\ell^{p/2}$. The maximum over about $p^{\,j}$ pseudo-random points therefore sits at $\ell_j\propto p^{-2j/p}$.
+
+**Crossovers.**
+
+* The median block crosses the chaining threshold at $j\approx8.3$ for $p=13$ and $j\approx12.1$ for $p=19$.
+* Deterministic alignment of the residue $n_0\equiv0$ begins at $j=9$ and $j=14$.
+* For large $p$ the law puts the crossover at about $p/2$. Deterministic alignment of a block starting near $n_0$ needs $j\approx(p-1)\log_pn_0$.
+
+**Three regimes for the levels of $S_k(1)$** (level $v$ at precision $k-v$, block start about $pv$):
+
+* **Low precision** (the top $\approx p/2$ levels): worst-case chaining works.
+* **High precision**, above $(p-1)\log_p(pv)$: deterministic alignment in joint runs. The alignment identity (§7) and twist control (§8) describe the worst case exactly.
+* **Middle**: everything in between, about $(p-1)\log_p(pk)-p/2$ levels. That is logarithmically many, but unbounded. Near-alignments occur by chance, as extreme values of pseudo-random points. Worst-case chaining fails, and there is no deterministic structure to exploit.
+
+**The open core, localized.** What part 2 needs, beyond the structure already established, is decoupling for the middle levels. Near-alignments that occur by chance at different middle levels must not be positively correlated by more than a constant per level. This is a pseudo-randomness statement about the residues of factorial unit parts at moderate precision. The exact data of §5 (precision up to 8 for $p=13$, up to 7 for $p=17,19$) lie mostly in the low regime, with $p=13$ reaching the start of the middle one. There the per-level constants never exceed $3$.
+
