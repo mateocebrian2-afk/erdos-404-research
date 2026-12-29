@@ -160,3 +160,40 @@ At $H=36,37$ every position fails, but that is not a counterexample. Here $H-1=3
 * For $p=5$ at depth 6 and $p=23$ at depth 6, the deepest position is not covered within $3\cdot10^9$ bits.
 
 **Verdict.** No counterexample. In the cases that could be checked, the gap shrinks as the depth or the prime grows: 0 or 1 at depth 5–6, against $p$ at $p=5$, depth 3. Conjecture V1 looks robust and remains unproved.
+
+## 6. Attempt at a proof of Conjecture V1: what is proved and what is missing
+
+*29 December 2026.* **V1 is not proved.** This section records how far the argument gets and exactly where it stops.
+
+**Setting.** Fix a position $K'$ and a window length $H$ for which the new block adds exactly one factor of $p$ (Lemma 2). Write $C\subset\mathbb Z/p^{t+c}$ for the classes that $W_H(K')$ misses, and $C'$ for those that $W_{H+p}(K')$ misses. For a target $z$, let $Z_z=\{(z-b)/Q:\ b\in B,\ b\equiv z \bmod p\}$ be the $m_z\ge m$ points where the old window must hit. By Lemma 2, $z\in C'$ exactly when $Z_z\subset C$.
+
+**Lemma 4 (the hole fraction cannot grow by more than the block's imbalance) [proved].**
+$$\frac{|C'|}{p^{t+c+1}}\ \le\ \frac{|C|}{p^{t+c}}\cdot\frac{|B|}{p\,m},\qquad m=\min_r|B_r|.$$
+
+*Proof.* Count pairs $(z,x)$ with $x\in Z_z\cap C$. Each $x\in C$ lies in $Z_z$ for at most $|B|$ targets, namely $z=b+Qx$. Each $z\in C'$ contributes at least $m$ pairs. So $m|C'|\le|B|\,|C|$. $\square$
+
+When the residue classes of $B$ are balanced, $|B|=pm$, so adding a block never increases the fraction of misses. This counting argument cannot show that the fraction *drops*, let alone to zero. For that it would have to show that the misses are not concentrated along the patterns $Z_z$.
+
+**How much slack the data show.** For each position and each target we counted how many of the tries $b$ succeed, that is, give $(z-b)/Q\notin C$. In the worst case:
+
+| case | positions with misses at $H$ | worst-case successful tries | mean tries |
+|---|---|---|---|
+| $p=5$, depth 3, $H=15\to20$ | 8 of 20 | 3 | 6.4 |
+| $p=7$, depth 3, $H=14\to21$ | 3 of 6 | 8 | 17.3 |
+| $p=7$, depth 4, $H=21\to28$ | 7 of 42 | 14 (at $K'=1$, the position with 120 misses) | 18.3 |
+
+So absorption is not fragile: even at the worst target, about half to three quarters of the tries succeed.
+
+**What is missing.** To prove V1 one needs a *decorrelation lemma*: the misses produced by the harmonic twist meet each pattern $Z_z$ in fewer than $|Z_z|$ points.
+
+* The misses inside a low class $L$ are the top values that the twisted sums $m_S+K'\tau_S$ over the fibre $F_L$ do not reach.
+* Their positions depend on the joint distribution, in each fibre, of the high digits of $\sigma_S$ and of $\tau_S$.
+* The patterns $Z_z$ cross $m$ different fibres. So the lemma is a statement that misses in different fibres behave independently. That is the same kind of pseudo-randomness of high $p$-adic digits that blocks the Missing Lemma itself.
+
+These tools fall short:
+
+* counting (Lemma 3);
+* second moments (Parseval gives $|C|\le p^{t+c}\cdot\#\{\text{classes}\}/2^H$ in mean, which is useless near the threshold);
+* sum-set theorems, which need far larger sets.
+
+**Conclusion.** Conjecture V1 is well supported: no counterexample in exhaustive and targeted searches, and a large worst-case slack. A proof would need a new decorrelation input of the same nature as the Missing Lemma. So V1 is a genuine reduction of the problem, not a shortcut around its difficulty.
