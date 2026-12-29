@@ -1,0 +1,116 @@
+Exact per-level decoupling constants for S_k(1,p) (DECOUPLING.md); program fourier/percond.c
+p=13 k=1 j=1 v=0 nfac=11 gate=0 m/(2/pi)^nfac=0.1742 c_j=1.0000 cumprod=1.0000
+p=13 k=1 S_k=1.454933e-02 S_k/model=1.0000
+p=13 k=2 j=1 v=1 nfac=13 gate=0 m/(2/pi)^nfac=0.2303 c_j=1.0000 cumprod=1.0000
+p=13 k=2 j=2 v=0 nfac=11 gate=0 m/(2/pi)^nfac=0.8529 c_j=0.9673 cumprod=0.9673
+p=13 k=2 S_k=5.820284e-04 S_k/model=0.9673
+p=13 k=3 j=1 v=2 nfac=13 gate=0 m/(2/pi)^nfac=0.2303 c_j=1.0000 cumprod=1.0000
+p=13 k=3 j=2 v=1 nfac=13 gate=0 m/(2/pi)^nfac=1.7497 c_j=2.9979 cumprod=2.9979
+p=13 k=3 j=3 v=0 nfac=11 gate=0 m/(2/pi)^nfac=1.0555 c_j=1.9319 cumprod=5.7917
+p=13 k=3 S_k=2.767434e-04 S_k/model=5.7917
+p=13 k=4 j=1 v=3 nfac=13 gate=0 m/(2/pi)^nfac=0.2303 c_j=1.0000 cumprod=1.0000
+p=13 k=4 j=2 v=2 nfac=13 gate=0 m/(2/pi)^nfac=0.9004 c_j=0.9746 cumprod=0.9746
+p=13 k=4 j=3 v=1 nfac=13 gate=0 m/(2/pi)^nfac=0.8459 c_j=0.4819 cumprod=0.4697
+p=13 k=4 j=4 v=0 nfac=11 gate=0 m/(2/pi)^nfac=0.9852 c_j=0.9803 cumprod=0.4604
+p=13 k=4 S_k=3.278011e-07 S_k/model=0.4604
+p=13 k=5 j=1 v=4 nfac=13 gate=0 m/(2/pi)^nfac=0.2303 c_j=1.0000 cumprod=1.0000
+p=13 k=5 j=2 v=3 nfac=13 gate=0 m/(2/pi)^nfac=1.0286 c_j=0.4998 cumprod=0.4998
+p=13 k=5 j=3 v=2 nfac=13 gate=0 m/(2/pi)^nfac=0.9949 c_j=0.7302 cumprod=0.3650
+p=13 k=5 j=4 v=1 nfac=13 gate=0 m/(2/pi)^nfac=0.9485 c_j=0.7606 cumprod=0.2776
+p=13 k=5 j=5 v=0 nfac=11 gate=0 m/(2/pi)^nfac=1.0164 c_j=1.1204 cumprod=0.3110
+p=13 k=5 S_k=1.067871e-08 S_k/model=0.3110
+p=13 k=6 j=1 v=5 nfac=13 gate=0 m/(2/pi)^nfac=0.2303 c_j=1.0000 cumprod=1.0000
+p=13 k=6 j=2 v=4 nfac=13 gate=0 m/(2/pi)^nfac=0.7306 c_j=1.6507 cumprod=1.6507
+p=13 k=6 j=3 v=3 nfac=13 gate=0 m/(2/pi)^nfac=1.0803 c_j=0.5429 cumprod=0.8962
+p=13 k=6 j=4 v=2 nfac=13 gate=0 m/(2/pi)^nfac=0.9859 c_j=1.0774 cumprod=0.9656
+p=13 k=6 j=5 v=1 nfac=13 gate=0 m/(2/pi)^nfac=1.0013 c_j=0.8379 cumprod=0.8090
+p=13 k=6 j=6 v=0 nfac=11 gate=0 m/(2/pi)^nfac=1.0157 c_j=0.9499 cumprod=0.7685
+p=13 k=6 S_k=7.763405e-10 S_k/model=0.7685
+p=13 k=7 j=1 v=6 nfac=13 gate=0 m/(2/pi)^nfac=0.2303 c_j=1.0000 cumprod=1.0000
+p=13 k=7 j=2 v=5 nfac=13 gate=0 m/(2/pi)^nfac=1.2420 c_j=0.9652 cumprod=0.9652
+p=13 k=7 j=3 v=4 nfac=13 gate=0 m/(2/pi)^nfac=0.9835 c_j=1.0529 cumprod=1.0162
+p=13 k=7 j=4 v=3 nfac=13 gate=0 m/(2/pi)^nfac=1.0018 c_j=0.9061 cumprod=0.9208
+p=13 k=7 j=5 v=2 nfac=13 gate=0 m/(2/pi)^nfac=0.9987 c_j=1.6962 cumprod=1.5618
+p=13 k=7 j=6 v=1 nfac=13 gate=0 m/(2/pi)^nfac=1.0007 c_j=1.1794 cumprod=1.8420
+p=13 k=7 j=7 v=0 nfac=11 gate=0 m/(2/pi)^nfac=1.0156 c_j=1.1538 cumprod=2.1253
+p=13 k=7 S_k=1.235790e-10 S_k/model=2.1253
+p=17 k=1 j=1 v=0 nfac=15 gate=0 m/(2/pi)^nfac=0.1121 c_j=1.0000 cumprod=1.0000
+p=17 k=1 S_k=2.051106e-03 S_k/model=1.0000
+p=17 k=2 j=1 v=1 nfac=17 gate=0 m/(2/pi)^nfac=0.2008 c_j=1.0000 cumprod=1.0000
+p=17 k=2 j=2 v=0 nfac=15 gate=0 m/(2/pi)^nfac=1.3476 c_j=1.1666 cumprod=1.1666
+p=17 k=2 S_k=4.548604e-05 S_k/model=1.1666
+p=17 k=3 j=1 v=2 nfac=17 gate=0 m/(2/pi)^nfac=0.2008 c_j=1.0000 cumprod=1.0000
+p=17 k=3 j=2 v=1 nfac=17 gate=0 m/(2/pi)^nfac=0.6887 c_j=0.5066 cumprod=0.5066
+p=17 k=3 j=3 v=0 nfac=15 gate=0 m/(2/pi)^nfac=1.1180 c_j=1.3736 cumprod=0.6959
+p=17 k=3 S_k=1.221301e-07 S_k/model=0.6959
+p=17 k=4 j=1 v=3 nfac=17 gate=0 m/(2/pi)^nfac=0.2008 c_j=1.0000 cumprod=1.0000
+p=17 k=4 j=2 v=2 nfac=17 gate=0 m/(2/pi)^nfac=1.6049 c_j=2.3182 cumprod=2.3182
+p=17 k=4 j=3 v=1 nfac=17 gate=0 m/(2/pi)^nfac=0.9288 c_j=0.9630 cumprod=2.2323
+p=17 k=4 j=4 v=0 nfac=15 gate=0 m/(2/pi)^nfac=1.0139 c_j=1.3874 cumprod=3.0972
+p=17 k=4 S_k=8.405803e-09 S_k/model=3.0972
+p=17 k=5 j=1 v=4 nfac=17 gate=0 m/(2/pi)^nfac=0.2008 c_j=1.0000 cumprod=1.0000
+p=17 k=5 j=2 v=3 nfac=17 gate=0 m/(2/pi)^nfac=1.3157 c_j=0.4149 cumprod=0.4149
+p=17 k=5 j=3 v=2 nfac=17 gate=0 m/(2/pi)^nfac=1.0863 c_j=1.5401 cumprod=0.6390
+p=17 k=5 j=4 v=1 nfac=17 gate=0 m/(2/pi)^nfac=0.9916 c_j=1.3033 cumprod=0.8328
+p=17 k=5 j=5 v=0 nfac=15 gate=0 m/(2/pi)^nfac=1.0157 c_j=1.0992 cumprod=0.9154
+p=17 k=5 S_k=1.863862e-11 S_k/model=0.9154
+p=17 k=6 j=1 v=5 nfac=17 gate=0 m/(2/pi)^nfac=0.2008 c_j=1.0000 cumprod=1.0000
+p=17 k=6 j=2 v=4 nfac=17 gate=0 m/(2/pi)^nfac=1.4904 c_j=0.3693 cumprod=0.3693
+p=17 k=6 j=3 v=3 nfac=17 gate=0 m/(2/pi)^nfac=1.1151 c_j=0.5416 cumprod=0.2000
+p=17 k=6 j=4 v=2 nfac=17 gate=0 m/(2/pi)^nfac=0.9815 c_j=1.0024 cumprod=0.2005
+p=17 k=6 j=5 v=1 nfac=17 gate=0 m/(2/pi)^nfac=0.9950 c_j=0.8383 cumprod=0.1681
+p=17 k=6 j=6 v=0 nfac=15 gate=0 m/(2/pi)^nfac=1.0163 c_j=1.3124 cumprod=0.2206
+p=17 k=6 S_k=4.054675e-14 S_k/model=0.2206
+p=19 k=1 j=1 v=0 nfac=17 gate=0 m/(2/pi)^nfac=0.1368 c_j=1.0000 cumprod=1.0000
+p=19 k=1 S_k=1.141000e-03 S_k/model=1.0000
+p=19 k=2 j=1 v=1 nfac=19 gate=0 m/(2/pi)^nfac=0.1801 c_j=1.0000 cumprod=1.0000
+p=19 k=2 j=2 v=0 nfac=17 gate=0 m/(2/pi)^nfac=1.8839 c_j=1.8153 cumprod=1.8153
+p=19 k=2 S_k=1.833730e-05 S_k/model=1.8153
+p=19 k=3 j=1 v=2 nfac=19 gate=0 m/(2/pi)^nfac=0.1801 c_j=1.0000 cumprod=1.0000
+p=19 k=3 j=2 v=1 nfac=19 gate=0 m/(2/pi)^nfac=2.4958 c_j=0.4520 cumprod=0.4520
+p=19 k=3 j=3 v=0 nfac=17 gate=0 m/(2/pi)^nfac=0.9667 c_j=0.8038 cumprod=0.3633
+p=19 k=3 S_k=1.677320e-08 S_k/model=0.3633
+p=19 k=4 j=1 v=3 nfac=19 gate=0 m/(2/pi)^nfac=0.1801 c_j=1.0000 cumprod=1.0000
+p=19 k=4 j=2 v=2 nfac=19 gate=0 m/(2/pi)^nfac=2.0360 c_j=0.2580 cumprod=0.2580
+p=19 k=4 j=3 v=1 nfac=19 gate=0 m/(2/pi)^nfac=0.8671 c_j=0.9553 cumprod=0.2465
+p=19 k=4 j=4 v=0 nfac=17 gate=0 m/(2/pi)^nfac=1.0255 c_j=1.0177 cumprod=0.2508
+p=19 k=4 S_k=3.100559e-11 S_k/model=0.2508
+p=19 k=5 j=1 v=4 nfac=19 gate=0 m/(2/pi)^nfac=0.1801 c_j=1.0000 cumprod=1.0000
+p=19 k=5 j=2 v=3 nfac=19 gate=0 m/(2/pi)^nfac=1.0284 c_j=1.8738 cumprod=1.8738
+p=19 k=5 j=3 v=2 nfac=19 gate=0 m/(2/pi)^nfac=1.4362 c_j=1.1922 cumprod=2.2340
+p=19 k=5 j=4 v=1 nfac=19 gate=0 m/(2/pi)^nfac=0.9938 c_j=0.9564 cumprod=2.1365
+p=19 k=5 j=5 v=0 nfac=17 gate=0 m/(2/pi)^nfac=1.0139 c_j=0.8204 cumprod=1.7528
+p=19 k=5 S_k=6.355543e-13 S_k/model=1.7528
+p=19 k=6 j=1 v=5 nfac=19 gate=0 m/(2/pi)^nfac=0.1801 c_j=1.0000 cumprod=1.0000
+p=19 k=6 j=2 v=4 nfac=19 gate=0 m/(2/pi)^nfac=1.1470 c_j=1.2524 cumprod=1.2524
+p=19 k=6 j=3 v=3 nfac=19 gate=0 m/(2/pi)^nfac=0.9348 c_j=0.4164 cumprod=0.5215
+p=19 k=6 j=4 v=2 nfac=19 gate=0 m/(2/pi)^nfac=1.1980 c_j=1.4719 cumprod=0.7676
+p=19 k=6 j=5 v=1 nfac=19 gate=0 m/(2/pi)^nfac=1.0052 c_j=0.9332 cumprod=0.7164
+p=19 k=6 j=6 v=0 nfac=17 gate=0 m/(2/pi)^nfac=1.0160 c_j=0.8390 cumprod=0.6010
+p=19 k=6 S_k=6.854541e-16 S_k/model=0.6010
+# one step further (fourier/percond_f.c, float storage of the running product; agrees with the double version: S_6(1,19) = 6.854541e-16, and S_7(1,17) = 4.598100e-14 in double)
+p=13 k=8 j=1 v=7 nfac=13 gate=0 m/(2/pi)^nfac=0.2303 c_j=1.0000 cumprod=1.0000
+p=13 k=8 j=2 v=6 nfac=13 gate=0 m/(2/pi)^nfac=0.7965 c_j=0.7785 cumprod=0.7785
+p=13 k=8 j=3 v=5 nfac=13 gate=0 m/(2/pi)^nfac=1.0089 c_j=0.7400 cumprod=0.5761
+p=13 k=8 j=4 v=4 nfac=13 gate=0 m/(2/pi)^nfac=1.0331 c_j=0.7891 cumprod=0.4546
+p=13 k=8 j=5 v=3 nfac=13 gate=0 m/(2/pi)^nfac=0.9942 c_j=1.1184 cumprod=0.5084
+p=13 k=8 j=6 v=2 nfac=13 gate=0 m/(2/pi)^nfac=1.0006 c_j=0.7349 cumprod=0.3736
+p=13 k=8 j=7 v=1 nfac=13 gate=0 m/(2/pi)^nfac=0.9999 c_j=1.0251 cumprod=0.3830
+p=13 k=8 j=8 v=0 nfac=11 gate=0 m/(2/pi)^nfac=1.0156 c_j=1.0254 cumprod=0.3927
+p=13 k=8 S_k=5.654902e-13 S_k/model=0.3927
+p=17 k=7 j=1 v=6 nfac=17 gate=0 m/(2/pi)^nfac=0.2008 c_j=1.0000 cumprod=1.0000
+p=17 k=7 j=2 v=5 nfac=17 gate=0 m/(2/pi)^nfac=1.5752 c_j=1.2590 cumprod=1.2590
+p=17 k=7 j=3 v=4 nfac=17 gate=0 m/(2/pi)^nfac=1.3546 c_j=2.7147 cumprod=3.4176
+p=17 k=7 j=4 v=3 nfac=17 gate=0 m/(2/pi)^nfac=0.9937 c_j=2.8812 cumprod=9.8469
+p=17 k=7 j=5 v=2 nfac=17 gate=0 m/(2/pi)^nfac=0.9990 c_j=0.8989 cumprod=8.8510
+p=17 k=7 j=6 v=1 nfac=17 gate=0 m/(2/pi)^nfac=1.0005 c_j=2.7022 cumprod=23.9169
+p=17 k=7 j=7 v=0 nfac=15 gate=0 m/(2/pi)^nfac=1.0160 c_j=1.0171 cumprod=24.3258
+p=17 k=7 S_k=4.598100e-14 S_k/model=24.3258
+p=19 k=7 j=1 v=6 nfac=19 gate=0 m/(2/pi)^nfac=0.1801 c_j=1.0000 cumprod=1.0000
+p=19 k=7 j=2 v=5 nfac=19 gate=0 m/(2/pi)^nfac=0.8158 c_j=0.4595 cumprod=0.4595
+p=19 k=7 j=3 v=4 nfac=19 gate=0 m/(2/pi)^nfac=1.0445 c_j=0.8375 cumprod=0.3849
+p=19 k=7 j=4 v=3 nfac=19 gate=0 m/(2/pi)^nfac=0.9936 c_j=0.9805 cumprod=0.3774
+p=19 k=7 j=5 v=2 nfac=19 gate=0 m/(2/pi)^nfac=0.9856 c_j=0.5779 cumprod=0.2181
+p=19 k=7 j=6 v=1 nfac=19 gate=0 m/(2/pi)^nfac=1.0064 c_j=0.7959 cumprod=0.1735
+p=19 k=7 j=7 v=0 nfac=17 gate=0 m/(2/pi)^nfac=1.0161 c_j=1.3858 cumprod=0.2405
+p=19 k=7 S_k=6.366316e-19 S_k/model=0.2405

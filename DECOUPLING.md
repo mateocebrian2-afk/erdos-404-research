@@ -1,0 +1,110 @@
+# Erdős #404, part 2: reduction to one decoupling inequality
+
+**Mateo Cebrián Fraile** · 29 December 2026 · A self-contained summary of [FOURIER.md](FOURIER.md), [DEPTH.md](DEPTH.md) and [LITERATURE.md](LITERATURE.md). Everything marked *proved* is proved, with computer verification in floating point where stated. Part 2 remains open.
+
+## 1. Setting
+
+For a prime $p$, let $E_k=\{n\ge2:\ v_p(n!)<k\}$ and
+$$S_k(p)=\sum_{w\in(\mathbb Z/p^k)^\times}\ \prod_{n\in E_k}\Big|\cos\frac{\pi\,w\,n!}{p^k}\Big|.$$
+
+**Fourier criterion** ([FOURIER.md](FOURIER.md), Theorem 1; *proved*). If $\sum_{k\ge1}S_k(p)<1$, then every $p$-adic integer is a sum of distinct factorials $n!$ with $n\ge2$. In particular part 2 holds for $p$.
+
+**Levels.** Group the factors by $v=v_p(n!)$. Each level is a block of $p$ consecutive $n$ starting at a multiple of $p$; the first block, $n=2,\dots,p-1$, is the only partial one. A block's product $\beta_v$ depends only on $w \bmod p^{k-v}$. The precision $j=k-v$ is the number of $p$-adic digits of $w$ that the level sees. A gate is a level with no factorial; for the levels relevant here there is one every $p+1$ levels. Write $m(v)$ for the mean of $\beta_v$ over the units, and $S_k=\varphi(p^k)\,\mathbb E[\prod_v\beta_v]$.
+
+## 2. What is proved
+
+**Lemma B (block means; *proved* for $p=13,17,19$).** For every block start $n_0\equiv0\pmod p$ and every precision $j$, we have $m_j(n_0)\le A_j(2/\pi)^p$, with
+
+| $p$ | $A_1$ | $A_2$ | $A_3$ | $A_4$ | $A_5$ | $A_6$ | $A_{\ge7}$ |
+|---|---|---|---|---|---|---|---|
+| 13 | 0.2303 | 1.7497 | 1.3983 | 1.3090 | 1.3168 | 1.5956 | 1.5956 |
+| 17 | 0.2008 | 1.8156 | 1.6777 | 1.3352 | 3.1702 | 3.1702 | 3.1702 |
+| 19 | 0.1801 | 2.4958 | 1.6743 | 1.5654 | 1.5323 | 1.5365 | 1.7400 |
+
+How the constants were obtained:
+
+* **Small $j$.** These constants are exact maxima over every block start; the mean depends only on $n_0 \bmod p^j$.
+* **Large $j$.** These follow from a monotone bound. All Fourier coefficients involved are positive, and the relation sets are nested. So $R_j(n_0)=p^{-(j-1)}\sum_{t\bmod p^{j-1}}\prod_r\big(2-\tfrac\pi2|\sin(\pi tP_r/p^{j-1})|\big)$ bounds $m_j(n_0)/(2/\pi)^p$ and does not increase with $j$.
+* **$p=19$.** A branch-and-bound over block starts was used ([DEPTH.md §7](DEPTH.md)).
+
+**Theorem (conditional on decoupling alone; *proved*).** Suppose that for every $k\ge k_0$
+$$\textbf{D}(C):\qquad \mathbb E\Big[\prod_v\beta_v\Big]\le\prod_v C\,m(v).$$
+Then $\sum_kS_k(p)<1$, and part 2 holds, whenever $C\le C^{**}(p)$:
+
+| $p$ | 13 | 17 | 19 |
+|---|---|---|---|
+| $k_0$ | 8 | 7 | 7 |
+| $C^{**}(p)$ | 10.9 | 27.3 | 102.7 |
+| observed $\max_k S_k/(\varphi(p^k)\prod_vm(v))$, all levels together | 5.8 | 24.3 | 1.8 |
+| observed largest per-level constant $c_j$ (§5) | 3.0 | 2.9 | 1.9 |
+
+The observed values cover $k\le8$ ($p=13$) and $k\le7$ ($p=17,19$), where every $S_k$ is now computed exactly. The first observed row is a total over all levels; the second is the per-level quantity that D($C$) bounds. For $p=19$ the ceiling of the method, even if every block mean were exactly $(2/\pi)^{19}$, is 164.
+
+**Counting form** ([DEPTH.md §6](DEPTH.md); the inequality is *proved*). For any $\tau$, $S_k\le\sum_T\tau^{L-|T|}N_T$. Here $L$ is the number of levels and $N_T$ is the number of characters with $\beta_v>\tau$ at every level $v\in T$. Superlevel events that are sub-independent up to a constant $K$ per level would suffice, with $K\approx2.3$ for $p=13$, $6.3$ for $p=17$ and $10$ for $p=19$ (independent-phase model).
+
+**Rigorous level-by-level bound** ([DEPTH.md §3](DEPTH.md)). Summing out one digit at a time with the worst fibre sum of each level proves $S_8(1,13)\le9.8\cdot10^{-6}$. The exact value, $5.65\cdot10^{-13}$, is now known (§5); §3 below explains why this route cannot go further.
+
+## 3. A barrier (*proved*)
+
+Write $S_k=\varphi(p^k)\,\mathbb E[\prod_v\beta_v]$ and remove the digits of $w$ from the finest. Removing digit $j$ multiplies the running mean by the conditional mean, given the coarser digits, of the level of precision $j$; at a gate the factor is exactly $1$. Call a bound **prefix-uniform** at a level if it replaces that conditional mean by its supremum over prefixes. After Hölder's inequality over $G$ interleaved classes of levels, the analogue replaces $\mathbb E[\beta_v^G\mid\text{prefix}]^{1/G}$, over the $G$ digits that no other level of the class uses, by its supremum. The chaining of [DEPTH.md §3](DEPTH.md) and Hölder over classes are of this kind, whatever bound (Lemma B or another) is then used inside the fibre. Let $F_v$ be the factor such a bound charges to level $v$.
+
+**Proposition.** Let a level have block start $n_0$ (for the first block $n_0=0$), $P_{\max}=\prod_{s=1}^{p-1}(n_0+s)$ and precision $j$, and put $\delta_v=P_{\max}/p^j$. If $\delta_v\le\frac12$, then in both schemes $F_v\ge\cos(\pi\delta_v)^p/p$.
+
+*Proof.* Let $u$ be the unit part of $n_0!$. The factorials of the block are $n_0!\,P_r$ with $P_r=\prod_{s\le r}(n_0+s)\le P_{\max}$, so their phases are $w\,u\,P_r/p^j$. Take $w$ with $w\,u\equiv1\pmod{p^j}$: every phase lies in $[0,\delta_v]$ mod 1, so $\beta_v(w)\ge\cos(\pi\delta_v)^p$. The prefix class of $w$ has $p$ elements (chaining) or $p^G$ elements (Hölder), all with $\beta_v\ge0$. So the class mean of $\beta_v$, or of $\beta_v^G$ after taking the $G$-th root, is at least $\cos(\pi\delta_v)^p/p$. ∎
+
+**Corollary 1 (per level).** Lemma B gives $m(v)\le A_{\ge7}(2/\pi)^p$ for the full blocks concerned, since $\delta_v\le0.05$ forces $j\ge9$. So a full block with $\delta_v\le0.05$ receives a constant $F_v/m(v)$ of at least $\cos(\pi/20)^p(\pi/2)^p/(p\,A_{\ge7})$. That is $14.5$ for $p=13$, $32.4$ for $p=17$ and $127.3$ for $p=19$, each above $C^{**}=10.9$, $27.3$, $102.7$. As $\delta_v\to0$ the forced constant tends to $(\pi/2)^p/(p\,A_{\ge7})$, which is $17.1$, $40.0$ and $161$. Going from a level to the next finer one divides $\delta_v$ by at least $p$, so every level except the coarsest $(p-1)\log_p(p(k+1))+2$ has $\delta_v\le0.05$.
+
+**Corollary 2 (the bound diverges).** Suppose a bound for $S_k$ is prefix-uniform at every level with $\delta_v\le0.05$ and treats the coarser levels in any valid way. Then it is at least
+$$(1-1/p)\;c_p\;p^{\,g_k}\;(p\,2^{-p})^{L_k},$$
+where:
+
+* $c_p=\exp\!\big(-\pi^2p^3/(400(p^2-1))\big)$ bounds $\prod\cos(\pi\delta_v)^p$ from below, because the $\delta_v$ decrease geometrically;
+* $g_k$, the number of gates among the fine levels, grows linearly in $k$ (about one gate per $p$ to $p+1$ levels);
+* $L_k=O(p\log k)$ is the number of coarse levels.
+
+The factor $2^{-p}$ per coarse level comes from Jensen's inequality: for odd $q$, the mean of $\log|\cos(\pi aw/q)|$ over units $w$ equals $-\log2$ exactly. The bound therefore grows exponentially in $k$, and no prefix-uniform argument (Hölder over classes included) can give $\sum_kS_k<1$.
+
+The characters responsible are rare. At level $v$, those whose phases all lie within $\epsilon$ of an integer make up a proportion of about $2\epsilon/P_{\max}$, roughly $((p-1)v)^{-(p-1)}$. A proof must use that rarity, which is a statement about a measure and not about a supremum.
+
+## 4. The open step, stated as Fourier decay (heuristic)
+
+This section is a reformulation that guides the search for a proof; it is not used anywhere above.
+
+Order the levels from coarse to fine. Let $\Phi_j(w)$ be the product over the levels of precision at most $j$; it is a function of $w \bmod p^j$, with total mass $M_j$. Then
+$$\frac{M_{j+1}}{M_j}=\frac{\sum_{w'}\Phi_j(w')\,\Psi_{j+1}(w')}{\sum_{w'}\Phi_j(w')},$$
+where $\Psi_{j+1}$ is the fibre sum of the next level. Its largest values come from near-aligned prefixes (§3), which form the dilated interval $\{w':\ w'u\equiv m\ (\mathrm{mod}\ p^j),\ |m|\le H\}$. So, heuristically, D($C$) asks that the measure $\Phi_j/M_j$ give that dilated interval at most $C$ times its share of the units. In Fourier terms, this says that the twisted sums $\sum_w\Phi_j(w)\,e(-\xi w/p^j)$ are small compared with $M_j$ at the frequencies $\xi=u\,t$ with $|t|\lesssim p^j/H$. It is a Fourier-decay property of a multiplicative cascade on the $p$-adic tree, whose multipliers are the unit parts of factorials.
+
+Possible tools, none tried yet:
+
+1. Sum-product and multiplicative exponential-sum estimates in $\mathbb Z/p^n\mathbb Z$ with $p$ fixed (Bourgain and successors).
+2. Erdős–Kahane-type arguments for the Fourier decay of Riesz products and self-similar measures.
+3. **Averaging over primes.** Part 2 needs a single prime, the residues of $n! \bmod p^k$ for different $p$ are unrelated, and the tolerated constant grows like $1/(p(2/\pi)^p)$. An average of $\sum_kS_k(p)$ over $p$ in a dyadic range would suffice.
+
+## 5. Measured per-level constants
+
+Order the levels by precision. Let $M_j$ be the sum over units mod $p^j$ of the product of the levels of precision at most $j$, so that $M_k=S_k$. The exact per-level constant is $c_j=M_j/(p\,m_j\,M_{j-1})$, with $c_1=1$. Then $\prod_jc_j=S_k/(\varphi(p^k)\prod_vm(v))$, and $c_j\le C$ for every $j$ implies D($C$) at that $k$. All of these were computed exactly, in about five minutes ([fourier/percond.c](fourier/percond.c); [logs/per_level_constants.log](logs/per_level_constants.log)):
+
+| $p$ | $k$ | levels with $j\ge2$ | largest $c_j$ | largest $c_j$ at the finest level | total ratio |
+|---|---|---|---|---|---|
+| 13 | 1–8 | 28 | 3.00 ($k=3$, $j=2$) | 1.93 | 0.31–5.79 |
+| 17 | 1–7 | 21 | 2.88 ($k=7$, $j=4$) | 1.39 | 0.22–24.3 |
+| 19 | 1–7 | 21 | 1.87 ($k=5$, $j=2$) | 1.82 | 0.24–1.82 |
+
+**New exact sums.**
+
+* $S_8(1,13)=5.6549\cdot10^{-13}$, against the earlier rigorous bound $9.8\cdot10^{-6}$.
+* $S_7(1,17)=4.5981\cdot10^{-14}$, checked in double precision.
+* $S_7(1,19)=6.3663\cdot10^{-19}$.
+
+The partial sums are $0.0154084$, $0.0020967$ and $0.0011594$. $C^{**}$ does not change, because it is set by the tail.
+
+**An outlier.** $S_7(1,17)$ exceeds $S_6(1,17)$, and its ratio to the independent model jumps to 24.3. The cause is a handful of characters:
+
+* The pair $\pm w_0$, with $w_0=137\,926\,191$, carries 27% of the sum.
+* The 24 largest terms carry 75% ([logs/top_terms_p17_k7.log](logs/top_terms_p17_k7.log)).
+* These characters are above average at all seven levels at once, with $\beta_v/m(v)$ between 5.8 and 69.
+
+So the excess is not one aligned level. It is a mild coincidence at every level simultaneously, which is exactly what D($C$) must control. Spread over the levels, it never pushes a per-level constant above 2.9.
+
+**Reading.** All 70 levels computed have $c_j\le3.0$. So D(3) holds at every $k$ computed, while the conditional theorem needs only 10.9, 27.3 and 102.7. At the finest level, the first block, the constant stays below 2. This is evidence, not proof: by §3, no argument through suprema over prefixes can establish it.
+
