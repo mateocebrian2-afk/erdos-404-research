@@ -1,0 +1,15 @@
+kappa_p = sum_{e=1}^{p-1} prod_{r=0}^{p-1} |cos(pi e r!/p)| (full block); S_1(p) = same with r=2..p-1 (first block). Exact reduction mod p.
+p=13: kappa=0.007795  S_1=0.014549
+p=17: kappa=0.001489  S_1=0.0020511
+p=19: kappa=0.000609  S_1=0.001141
+p=23: kappa=0.0001713  S_1=0.00020157
+p=29: kappa=1.711e-05  S_1=2.0834e-05
+p=41: kappa=3.602e-10  S_1=4.6939e-10
+
+Group fibre sums at the jointly aligned character, p=13, k=45 (exact integer residues; fibre = all p^g settings of the group's digits).
+levels [0]: fibre sum 1.014549, aligned point 1.000000, max phase width 3.6e-42; product of single-level values 1.014549
+levels [1]: fibre sum 1.007795, aligned point 1.000000, max phase width 2.4e-34; product of single-level values 1.007795
+levels [2]: fibre sum 1.007795, aligned point 1.000000, max phase width 1.6e-30; product of single-level values 1.007795
+levels [1, 0]: fibre sum 1.015131, aligned point 1.000000, max phase width 1.2e-25; product of single-level values 1.022458
+levels [2, 1]: fibre sum 1.009295, aligned point 1.000000, max phase width 8.1e-15; product of single-level values 1.015651
+levels [2, 1, 0]: fibre sum 1.015408, aligned point 1.000000, max phase width 3.9e-06; product of single-level values 1.030428

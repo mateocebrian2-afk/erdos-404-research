@@ -64,6 +64,24 @@ where:
 
 The factor $2^{-p}$ per coarse level comes from Jensen's inequality: for odd $q$, the mean of $\log|\cos(\pi aw/q)|$ over units $w$ equals $-\log2$ exactly. The bound therefore grows exponentially in $k$, and no prefix-uniform argument (Hölder over classes included) can give $\sum_kS_k<1$.
 
+**Corollary 3 (groups of levels).** Chaining several consecutive levels at once does lower the cost, but bounded groups still diverge. Partition the fine digits into groups of at most $g$ consecutive digits, and take for each group the supremum over prefixes of its conditional mean. Let the group's finest level be $f$, and choose $w^*$ with $w^*u_f\equiv1\pmod{p^{j_f}}$.
+
+* **Joint alignment.** For a coarser level $v$ of the group, $w^*u_v\equiv Q_v\pmod{p^{j_v}}$, where $Q_v$ is the unit part of $\prod_{n_0(f)<n\le n_0(v)}n$, an integer. So all the group's phases are at most $\delta_G=\max_v Q_vP_{\max}(v)/p^{j_v}$ at once.
+* **Neighbours.** The $p-1$ points that differ from $w^*$ only in the group's finest digit leave every coarser level of the group unchanged. They shift the finest level's phases by $d\,u_fP_r/p$ plus at most $\delta_G$, and $P_r\equiv r!\pmod p$.
+
+The group's fibre sum is therefore at least $\cos(\pi\delta_G)^{pg}\,(1+\kappa_p(\delta_G))$. Here
+$$\kappa_p(\epsilon)=\sum_{e=1}^{p-1}\prod_{r=0}^{p-1}\big(|\cos(\pi e\,r!/p)|-\pi\epsilon\big)_+,\qquad \kappa_p(0)=\kappa_p .$$
+The values are $\kappa_{13}=0.0078$, $\kappa_{17}=0.0015$, $\kappa_{19}=0.00061$, $\kappa_{23}=1.7\cdot10^{-4}$, $\kappa_{29}=1.7\cdot10^{-5}$ and $\kappa_{41}=3.6\cdot10^{-10}$. This is the limiting worst-fibre excess of [DEPTH.md §3](DEPTH.md). If the finest level is the first block, $\kappa_p$ is replaced by the larger $S_1(p)$; if the group's finest digit is a gate, the fibre sum is at least $p$ times as large. All but $O(gp\log k)$ fine digits lie in groups with $\delta_G\le\epsilon$. As in Corollary 2, the bound is then at least a constant times $(1+\kappa_p-o(1))^{(k-O(gp\log k))/g}\,(p\,2^{-p})^{O(gp\log k)}$, which grows exponentially in $k$.
+
+A check with exact integer residues ($p=13$, $k=45$; [logs/group_fibre_p13.log](logs/group_fibre_p13.log)) confirms the mechanism. At the jointly aligned character, the fibre sum of a group is $1$ plus about the excess of its finest level alone:
+
+| levels in the group | 0 | 1 | 2, 1 | 1, 0 | 2, 1, 0 |
+|---|---|---|---|---|---|
+| fibre sum | 1.01455 | 1.00780 | 1.00930 | 1.01513 | 1.01541 |
+| product of the single-level values | 1.01455 | 1.00780 | 1.01565 | 1.02246 | 1.03043 |
+
+So grouping divides the exponential rate by the group size, from $\kappa_p$ per level to about $\kappa_p/g$, but does not remove it. To get $\sum_kS_k<1$ this way, groups would need about $\kappa_pk/\log k$ levels: a proof has to treat a growing number of levels jointly.
+
 The characters responsible are rare. At level $v$, those whose phases all lie within $\epsilon$ of an integer make up a proportion of about $2\epsilon/P_{\max}$, roughly $((p-1)v)^{-(p-1)}$. A proof must use that rarity, which is a statement about a measure and not about a supremum.
 
 ## 4. The open step, stated as Fourier decay (heuristic)

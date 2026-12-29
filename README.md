@@ -12,7 +12,7 @@ Question 3 is still open everywhere. The remaining gap is to show that $K_p$, wh
 
 **29 December 2026 · [Part 2 reduced to one decoupling inequality](DECOUPLING.md).** A self-contained summary of what is proved and what is missing. Three new points:
 
-* **A barrier, proved.** No bound that takes suprema over digit prefixes, such as chaining or Hölder over classes of levels, can give $\sum_kS_k<1$. Near-aligned characters force each fine level to cost at least $\cos(\pi\delta)^p/p$, and such bounds grow exponentially in $k$. A proof of decoupling must use that the bad characters are rare.
+* **A barrier, proved.** No bound that takes suprema over digit prefixes can give $\sum_kS_k<1$, whether it does so one level at a time, over Hölder classes of levels, or over groups of boundedly many consecutive levels. Such bounds grow exponentially in $k$, because near-aligned characters cost about $1+\kappa_p$ per group. Grouping $g$ levels divides the rate by $g$ (an exact check at $p=13$ confirms it), but a proof must treat a growing number of levels jointly and use that the bad characters are rare.
 * **Measured per-level constants.** Computed exactly for $p=13$ ($k\le8$) and $p=17,19$ ($k\le7$), the per-level decoupling constants never exceed $3.0$, against the $10.9$, $27.3$ and $102.7$ that the conditional theorem needs.
 * **New exact sums.** $S_8(1,13)=5.65\cdot10^{-13}$, $S_7(1,17)=4.60\cdot10^{-14}$ and $S_7(1,19)=6.37\cdot10^{-19}$. $S_7(1,17)$ is an outlier, 24 times the independent model, because two characters $\pm w_0$ are above average at all seven levels at once.
 
