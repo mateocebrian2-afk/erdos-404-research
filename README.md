@@ -10,6 +10,13 @@
 
 Question 3 is still open everywhere. The remaining gap is to show that $K_p$, which has positive measure but empty interior, contains a positive integer.
 
+**30 December 2026 · [Three routes tested, none closes the gap](DECOUPLING.md#16-three-routes-tested-against-the-open-step-and-why-none-closes-it).** Each was worked out and checked:
+* *Carry digit.* The Fourier mass at each level equals $T^M$ times a sum weighted by the characteristic function of the conditional carry digit of the lazy chain. This is exact, and reproduces the known values for $p=29$ to every printed digit. So part 2 follows if the carry digit's Hilbert distance from uniform, $d_L$, is summable; for $p=29$ it falls by about 130 per level ($0.34$, $2.7\cdot10^{-3}$, $2.1\cdot10^{-5}$, $1.5\cdot10^{-7}$). In the Hilbert metric, gates never increase that distance (Birkhoff). But single levels contract only at low resolution (for $p=13$: $0.87$, $0.998$, $1$ at resolutions $p$, $p^2$, $p^3$). The decay must therefore come from many levels at high resolution, which is the open step again.
+* *Counting near-aligned characters.* This rigorously handles aligned levels that are far apart, but not runs of nearby ones.
+* *$p$-adic Diophantine approximation (Ridout).* This rules out relations of bounded complexity at high precision. Those are not the relations that matter: the relevant ones grow in degree with the depth.
+
+All three end at the same statement. Not a proof.
+
 **29 December 2026 · [Deep gates repeat the start of the problem](DECOUPLING.md#15-deep-gates-repeat-the-start-of-the-problem).** Next to a gate at $n=c\,p^r$, the factorials have a fixed shape (proved; the half below the gate is Durfee's self-similarity):
 * just after the gate, $(n+j)!/n!\equiv j!$ to precision about $r$;
 * just before it, they follow $c^{-1}(-1)^i/i!$.

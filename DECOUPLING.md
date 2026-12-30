@@ -497,3 +497,40 @@ So the excess at a gate is the excess at the start of the problem. For these win
 This would replace per-window bounds by averaged ones, except in two places:
 * Complete residue systems need $J\le\log_pk-O(1)$. In the model that sum converges only when $p\,\rho_{\rm eff}<1$, where $\rho_{\rm eff}=\rho_p^{\,1-1/p}p^{1/p}$. This holds from $p=23$ on, with values $0.94$ for $p=23$, $0.27$ for $p=29$ and $0.017$ for $p=41$.
 * Windows next to deeper gates need deeper windows. Those are exactly the windows that the lemma above reduces to the start.
+
+## 16. Three routes tested against the open step, and why none closes it
+
+All three were tried on 30 December. They are recorded so that they need not be tried again.
+
+**(a) The carry digit, and contraction in the Hilbert metric** ([logs/carry_digit.log](logs/carry_digit.log)).
+* *Set-up.* Take the lazy chain of §8: $\varepsilon_n\in\{-1,0,1\}$ with $\mathbb P(\pm1)=1/8$, and $Z_L=\sum_{v_p(n!)<L}\varepsilon_nn!$. On survival, $p^L\mid Z_L$, the carry is $c_L=Z_L/p^L$. Let $\hat\rho_L$ be the characteristic function of $c_L\bmod p$ given survival.
+* *Identity (proved).* With $\beta^M_L(x)$ the majorant product of level $L$ at precision 1,
+$$S^M_{L+1}=T^M_L\sum_{x=1}^{p-1}\beta^M_L(x)\,\hat\rho_L(x)\qquad\text{and}\qquad S_{L+1}\le T^M_L\sum_{x=1}^{p-1}\beta_L(x)\,\hat\rho_L(x).$$
+At a missing level this reads $S^M_{L+1}=T^M_L\big(p\,\mathbb P(c_L\equiv0)-1\big)$.
+  * The identity is the majorant form of Durfee's carry cocycle for the $L^2$ chain (his Theorem 11.36).
+  * An exact computation of $Z_L\bmod p^{L+1}$ reproduces $S^M_2,\dots,S^M_5$ for $p=29$ to every printed digit.
+* *Consequence.* Let $d_L$ be the Hilbert distance ($\log\max/\min$) between the carry-digit law and the uniform law. Then part 2 follows if $\sum_L(e^{d_L}-1)$ is small enough. This is the cleanest form of the open step so far: one scalar sequence must be summable. For $p=29$, $d_L=0.34$, $2.7\cdot10^{-3}$, $2.1\cdot10^{-5}$, $1.5\cdot10^{-7}$ at $L=1,\dots,4$, a factor of about $130$ per level.
+* *Contraction (proved).* Each level acts on the conditional carry law by a positive kernel. The uniform law is invariant (Haar measure, §8). By Birkhoff's theorem the distance at resolution $p^R$ after a level is at most $\tau$ times the distance at resolution $p^{R+1}$ before it, with $\tau=\tanh(\Delta/4)\le1$. A missing level has $\tau\le1$, so **a gate of any depth never increases the distance**.
+* *Why it does not close.* The one-step coefficients form a ladder in the resolution:
+  * $p=13$: at most $0.87$, $0.998$ and $1$ at resolutions $p$, $p^2$, $p^3$;
+  * $p=29$: $0.14$, $0.81$ and $0.99$;
+  * $p=53$: $5\cdot10^{-4}$ and $0.02$.
+
+  The observed decay is far faster than these products allow. So the mixing happens over many levels at high resolution, which is the decoupling of §§11–15 again. This matches Durfee's proposition that no uniform spectral gap exists at depth (his Proposition 11.41).
+
+**(b) Counting near-aligned characters.**
+* *Bound (rigorous).* Let $G_d$ be the set of characters at which the level of precision $d$ has product above $\eta=\lambda/p$. Then
+$$W\le\sum_{x}\prod_d\big(\eta+\mathbf 1_{G_d}(x)\big)=\sum_S\eta^{P-|S|}N(S),$$
+where $N(S)$ counts the characters aligned at every level in $S$.
+* If the joint densities satisfy $N(S)/\varphi(p^J)\le\varepsilon^{|S|}$, each level costs at most $\lambda+p\varepsilon$. For $p=53$, that is enough with densities up to about $10^{-2}$ per level, against about $10^{-15}$ for random characters.
+* *What can be proved.* For levels at least three apart, positive-definiteness bounds the conditional density by the untwisted density at zero twist. The monotonicity of relation counts in the precision then reduces that to finite single-block computations.
+* *Why it does not close.* For runs of aligned levels within distance two of each other, the zero-twist fibre contains the perfectly aligned character. That costs a factor $1/p$, which is too much, so runs need the actual twists: the same decoupling.
+
+**(c) $p$-adic Diophantine approximation.**
+* *What it gives.* A relation of bounded complexity (bounded support, coefficients and level spread) is a polynomial congruence $G(m)\equiv0\pmod{p^d}$ in the block index. By Ridout's theorem (or the $p$-adic subspace theorem), such a relation can hold at precision $d\ge(1+\varepsilon)\mu\log_pm$ only for finitely many $m$, where $\mu$ is the largest root multiplicity.
+* *Why it does not close.*
+  * For windows of fixed depth that range is empty once $m$ is large, so the statement says nothing there.
+  * At the depths the bootstrap needs, the relevant relations have degree growing like $p$ times the depth. No uniform version of these theorems exists for such families.
+  * The theorems are also ineffective.
+
+**Where this leaves the problem.** All three routes end at the same statement: levels at high precision decouple, uniformly along the chain. The cleanest form is the summability of $d_L$ in (a). It is still unproved for every prime.
