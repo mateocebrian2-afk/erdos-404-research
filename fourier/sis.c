@@ -8,7 +8,7 @@
    F_i = sum over the p (or p-1) children of B_i. The product F_1...F_j is an unbiased estimate of W_{k,j}.
    Unit parts u(n!) are computed exactly mod p^J with 128-bit arithmetic; phases are accumulated digit by
    digit from exact fractions frac(u/p^m), so no precision is lost at large J.
-   Usage: sis p k J npaths seed mode   (p <= 31)       Output: estimate and standard error of W_{k,j} for j = 1..J. */
+   Usage: sis p k J npaths seed mode   (p <= 31, p^J < 2^90: J <= 24 for p = 13, J <= 18 for p = 29)       Output: estimate and standard error of W_{k,j} for j = 1..J. */
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
@@ -21,6 +21,7 @@ int main(int argc,char**argv){
   int p=atoi(argv[1]); long k=atol(argv[2]); int J=atoi(argv[3]); long np=atol(argv[4]); rs+=atol(argv[5])*0x2545F4914F6CDD1DULL; int mode=atoi(argv[6]);
   if(J>k) J=(int)k; if(J>24){ fprintf(stderr,"J<=24\n"); return 1; }
   u128 pw[26]; pw[0]=1; for(int i=1;i<=J;i++) pw[i]=pw[i-1]*(u128)p;
+  if(pw[J] >= ((u128)1<<90)){ fprintf(stderr,"p^J must be below 2^90 (mulmod)\n"); return 1; }
   u128 Q=pw[J], u=1; long val=0;
   static double Fr[25][32][25];   /* Fr[i][r][m] = frac(u_r / p^m) for the factorials of the level of precision i */
   int nf[25]; for(int i=0;i<=J;i++) nf[i]=0;

@@ -10,6 +10,14 @@
 
 Question 3 is still open everywhere. The remaining gap is to show that $K_p$, which has positive measure but empty interior, contains a positive integer.
 
+**30 December 2026 · [What averaging over $k$ leaves](DECOUPLING.md#17-what-averaging-over-k-leaves-positions-p-adically-close-to-the-start).** The bootstrap needs only sums of windows over $k$, so averaging over window positions can replace worst-case bounds. This entry works out exactly where that fails.
+* *First-order gate formula (proved, checked with exact integers).* Next to $n=c\,p^r$, the factorials are $u(j!)(1+nH_j)$ above the gate and $c^{-1}(-1)^i u(i!)^{-1}(1+nH_i)$ below it, modulo $p^{2(r-\lfloor\log_p\cdot\rfloor)}$.
+* *What averaging cannot reach (in the model).* With $\gamma_p=\log_p(1/p(3/4)^p)$, averaging covers every window except those at gates $c\,p^r$ with $c<p^{r/(\gamma-1)}$. These are positions much closer to $0$ $p$-adically than their size suggests, about $K^{1/\gamma}$ of them per dyadic block. For $p\ge41$ these windows are given completely by the formula above: they are perturbations of the start. So averaging cannot remove the integer start; it localizes the open step near it. For $p=13$ averaging reaches nothing.
+* *Data at Durfee's shells.* The windows at the gates $c\cdot13^r$ with $r=8,9,10$ ($k$ from $6.8\cdot10^7$ to $8\cdot10^{10}$), and at $c\cdot29^r$ with $r=6,7,8$, were sampled for the first time. They give $1.01$–$1.40$ and $0.93$–$1.47$ of the model. Their top parts equal the start windows to within the sampling error, and the levels below the gate add 1–3%. Generic windows at $k$ up to $10^{11}$ give $0.78$–$1.22$.
+* *A sampler bug caught and fixed.* `sis.c` needs $p^J<2^{90}$. No earlier result used a larger depth.
+
+Not a proof.
+
 **30 December 2026 · [Three routes tested, none closes the gap](DECOUPLING.md#16-three-routes-tested-against-the-open-step-and-why-none-closes-it).** Each was worked out and checked:
 * *Carry digit.* The Fourier mass at each level equals $T^M$ times a sum weighted by the characteristic function of the conditional carry digit of the lazy chain. This is exact, and reproduces the known values for $p=29$ to every printed digit. So part 2 follows if the carry digit's Hilbert distance from uniform, $d_L$, is summable; for $p=29$ it falls by about 130 per level ($0.34$, $2.7\cdot10^{-3}$, $2.1\cdot10^{-5}$, $1.5\cdot10^{-7}$). In the Hilbert metric, gates never increase that distance (Birkhoff). But single levels contract only at low resolution (for $p=13$: $0.87$, $0.998$, $1$ at resolutions $p$, $p^2$, $p^3$). The decay must therefore come from many levels at high resolution, which is the open step again.
 * *Counting near-aligned characters.* This rigorously handles aligned levels that are far apart, but not runs of nearby ones.

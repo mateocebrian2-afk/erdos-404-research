@@ -1,0 +1,89 @@
+# sisfrom, paths {13: '100000', 29: '50000'}, seed 11, depth {13: 24, 29: 18}, majorant windows
+p=13 gate 1*13^8 k=67977561 j0=1: W/model=1.0185 (rel.se 0.0020) top=1.0000 (R_start 1.0000) below=1.0185 W=3.3630e+00
+p=13 gate 1*13^8 k=67977562 j0=2: W/model=1.1461 (rel.se 0.0021) top=1.1171 (R_start 1.1175) below=1.0260 W=3.9456e+00
+p=13 gate 1*13^8 k=67977563 j0=3: W/model=1.3998 (rel.se 0.0021) top=1.3763 (R_start 1.3763) below=1.0171 W=4.8189e+00
+p=13 gate 1*13^8 k=67977565 j0=5: W/model=1.0359 (rel.se 0.0022) top=1.0151 (R_start 1.0138) below=1.0205 W=8.4721e-02
+p=13 gate 2*13^8 k=135955121 j0=1: W/model=1.0161 (rel.se 0.0020) top=1.0000 (R_start 1.0000) below=1.0161 W=3.3551e+00
+p=13 gate 2*13^8 k=135955122 j0=2: W/model=1.1460 (rel.se 0.0020) top=1.1179 (R_start 1.1175) below=1.0251 W=3.9451e+00
+p=13 gate 2*13^8 k=135955123 j0=3: W/model=1.3991 (rel.se 0.0021) top=1.3777 (R_start 1.3763) below=1.0155 W=4.8163e+00
+p=13 gate 2*13^8 k=135955125 j0=5: W/model=1.0308 (rel.se 0.0022) top=1.0143 (R_start 1.0138) below=1.0163 W=8.4304e-02
+p=13 gate 7*13^8 k=475842921 j0=1: W/model=1.0160 (rel.se 0.0020) top=1.0000 (R_start 1.0000) below=1.0160 W=3.3547e+00
+p=13 gate 7*13^8 k=475842922 j0=2: W/model=1.1464 (rel.se 0.0020) top=1.1184 (R_start 1.1175) below=1.0251 W=3.9465e+00
+p=13 gate 7*13^8 k=475842923 j0=3: W/model=1.4020 (rel.se 0.0021) top=1.3771 (R_start 1.3763) below=1.0181 W=4.8265e+00
+p=13 gate 7*13^8 k=475842925 j0=5: W/model=1.0335 (rel.se 0.0022) top=1.0124 (R_start 1.0138) below=1.0208 W=8.4525e-02
+p=13 gate 1*13^9 k=883708282 j0=1: W/model=1.0147 (rel.se 0.0019) top=1.0000 (R_start 1.0000) below=1.0147 W=1.4102e+02
+p=13 gate 1*13^9 k=883708283 j0=2: W/model=1.1461 (rel.se 0.0020) top=1.1171 (R_start 1.1175) below=1.0260 W=1.6608e+02
+p=13 gate 1*13^9 k=883708284 j0=3: W/model=1.3987 (rel.se 0.0021) top=1.3763 (R_start 1.3763) below=1.0163 W=4.8149e+00
+p=13 gate 1*13^9 k=883708286 j0=5: W/model=1.0343 (rel.se 0.0021) top=1.0151 (R_start 1.0138) below=1.0190 W=3.5607e+00
+p=13 gate 2*13^9 k=1767416563 j0=1: W/model=1.0138 (rel.se 0.0019) top=1.0000 (R_start 1.0000) below=1.0138 W=1.4090e+02
+p=13 gate 2*13^9 k=1767416564 j0=2: W/model=1.1470 (rel.se 0.0020) top=1.1179 (R_start 1.1175) below=1.0261 W=1.6621e+02
+p=13 gate 2*13^9 k=1767416565 j0=3: W/model=1.4024 (rel.se 0.0021) top=1.3777 (R_start 1.3763) below=1.0180 W=4.8280e+00
+p=13 gate 2*13^9 k=1767416567 j0=5: W/model=1.0351 (rel.se 0.0021) top=1.0143 (R_start 1.0138) below=1.0205 W=3.5635e+00
+p=13 gate 7*13^9 k=6185957968 j0=1: W/model=1.0165 (rel.se 0.0019) top=1.0000 (R_start 1.0000) below=1.0165 W=1.4128e+02
+p=13 gate 7*13^9 k=6185957969 j0=2: W/model=1.1508 (rel.se 0.0020) top=1.1184 (R_start 1.1175) below=1.0290 W=1.6676e+02
+p=13 gate 7*13^9 k=6185957970 j0=3: W/model=1.4043 (rel.se 0.0021) top=1.3771 (R_start 1.3763) below=1.0198 W=4.8344e+00
+p=13 gate 7*13^9 k=6185957972 j0=5: W/model=1.0369 (rel.se 0.0021) top=1.0124 (R_start 1.0138) below=1.0241 W=3.5695e+00
+p=13 gate 1*13^10 k=11488207655 j0=1: W/model=1.0156 (rel.se 0.0018) top=1.0000 (R_start 1.0000) below=1.0156 W=5.9415e+03
+p=13 gate 1*13^10 k=11488207656 j0=2: W/model=1.1472 (rel.se 0.0020) top=1.1171 (R_start 1.1175) below=1.0270 W=1.6624e+02
+p=13 gate 1*13^10 k=11488207657 j0=3: W/model=1.3987 (rel.se 0.0021) top=1.3763 (R_start 1.3763) below=1.0162 W=2.0267e+02
+p=13 gate 1*13^10 k=11488207659 j0=5: W/model=1.0367 (rel.se 0.0020) top=1.0151 (R_start 1.0138) below=1.0213 W=1.5023e+02
+p=13 gate 2*13^10 k=22976415309 j0=1: W/model=1.0167 (rel.se 0.0018) top=1.0000 (R_start 1.0000) below=1.0167 W=5.9479e+03
+p=13 gate 2*13^10 k=22976415310 j0=2: W/model=1.1499 (rel.se 0.0019) top=1.1179 (R_start 1.1175) below=1.0287 W=1.6663e+02
+p=13 gate 2*13^10 k=22976415311 j0=3: W/model=1.4016 (rel.se 0.0020) top=1.3777 (R_start 1.3763) below=1.0174 W=2.0310e+02
+p=13 gate 2*13^10 k=22976415313 j0=5: W/model=1.0359 (rel.se 0.0020) top=1.0143 (R_start 1.0138) below=1.0213 W=1.5011e+02
+p=13 gate 7*13^10 k=80417453579 j0=1: W/model=1.0171 (rel.se 0.0019) top=1.0000 (R_start 1.0000) below=1.0171 W=5.9500e+03
+p=13 gate 7*13^10 k=80417453580 j0=2: W/model=1.1476 (rel.se 0.0019) top=1.1184 (R_start 1.1175) below=1.0262 W=1.6630e+02
+p=13 gate 7*13^10 k=80417453581 j0=3: W/model=1.3982 (rel.se 0.0020) top=1.3771 (R_start 1.3763) below=1.0154 W=2.0261e+02
+p=13 gate 7*13^10 k=80417453583 j0=5: W/model=1.0339 (rel.se 0.0020) top=1.0124 (R_start 1.0138) below=1.0213 W=1.4982e+02
+p=13 generic k=100000000: W/model=1.2184 (rel.se 0.0026) W=1.7916e-11
+p=13 generic k=100007777: W/model=1.1534 (rel.se 0.0025) W=7.1390e-10
+p=13 generic k=1000000000: W/model=0.9612 (rel.se 0.0024) W=5.9492e-10
+p=13 generic k=1000007777: W/model=1.0231 (rel.se 0.0023) W=2.6654e-08
+p=13 generic k=10000000000: W/model=0.9550 (rel.se 0.0028) W=1.4043e-11
+p=13 generic k=10000007777: W/model=0.9811 (rel.se 0.0024) W=5.8243e-10
+p=13 generic k=100000000000: W/model=0.9321 (rel.se 0.0025) W=5.7694e-10
+p=13 generic k=100000007777: W/model=1.0731 (rel.se 0.0025) W=6.6418e-10
+p=29 gate 1*29^6 k=21243691 j0=1: W/model=1.0323 (rel.se 0.0059) top=1.0000 (R_start 1.0000) below=1.0323 W=1.9563e-21
+p=29 gate 1*29^6 k=21243692 j0=2: W/model=0.9378 (rel.se 0.0058) top=0.9206 (R_start 0.9209) below=1.0187 W=1.9588e-21
+p=29 gate 1*29^6 k=21243693 j0=3: W/model=1.0306 (rel.se 0.0059) top=1.0159 (R_start 1.0168) below=1.0145 W=2.1528e-21
+p=29 gate 1*29^6 k=21243695 j0=5: W/model=1.4611 (rel.se 0.0063) top=1.4330 (R_start 1.4303) below=1.0196 W=3.0520e-21
+p=29 gate 2*29^6 k=42487381 j0=1: W/model=1.0217 (rel.se 0.0059) top=1.0000 (R_start 1.0000) below=1.0217 W=1.9361e-21
+p=29 gate 2*29^6 k=42487382 j0=2: W/model=0.9356 (rel.se 0.0055) top=0.9203 (R_start 0.9209) below=1.0167 W=1.9543e-21
+p=29 gate 2*29^6 k=42487383 j0=3: W/model=1.0290 (rel.se 0.0064) top=1.0151 (R_start 1.0168) below=1.0138 W=2.1495e-21
+p=29 gate 2*29^6 k=42487385 j0=5: W/model=1.4443 (rel.se 0.0065) top=1.4276 (R_start 1.4303) below=1.0117 W=3.0169e-21
+p=29 gate 17*29^6 k=361142731 j0=1: W/model=1.0259 (rel.se 0.0060) top=1.0000 (R_start 1.0000) below=1.0259 W=1.9441e-21
+p=29 gate 17*29^6 k=361142732 j0=2: W/model=0.9354 (rel.se 0.0055) top=0.9207 (R_start 0.9209) below=1.0160 W=1.9540e-21
+p=29 gate 17*29^6 k=361142733 j0=3: W/model=1.0315 (rel.se 0.0060) top=1.0169 (R_start 1.0168) below=1.0144 W=2.1547e-21
+p=29 gate 17*29^6 k=361142735 j0=5: W/model=1.4557 (rel.se 0.0064) top=1.4280 (R_start 1.4303) below=1.0194 W=3.0407e-21
+p=29 gate 1*29^7 k=616067012 j0=1: W/model=1.0275 (rel.se 0.0055) top=1.0000 (R_start 1.0000) below=1.0275 W=8.1771e-18
+p=29 gate 1*29^7 k=616067013 j0=2: W/model=0.9403 (rel.se 0.0053) top=0.9206 (R_start 0.9209) below=1.0215 W=8.2490e-18
+p=29 gate 1*29^7 k=616067014 j0=3: W/model=1.0287 (rel.se 0.0058) top=1.0159 (R_start 1.0168) below=1.0126 W=9.0242e-18
+p=29 gate 1*29^7 k=616067016 j0=5: W/model=1.4683 (rel.se 0.0064) top=1.4330 (R_start 1.4303) below=1.0246 W=1.2881e-17
+p=29 gate 2*29^7 k=1232134023 j0=1: W/model=1.0301 (rel.se 0.0057) top=1.0000 (R_start 1.0000) below=1.0301 W=8.1979e-18
+p=29 gate 2*29^7 k=1232134024 j0=2: W/model=0.9322 (rel.se 0.0052) top=0.9203 (R_start 0.9209) below=1.0129 W=8.1774e-18
+p=29 gate 2*29^7 k=1232134025 j0=3: W/model=1.0361 (rel.se 0.0055) top=1.0151 (R_start 1.0168) below=1.0207 W=9.0891e-18
+p=29 gate 2*29^7 k=1232134027 j0=5: W/model=1.4532 (rel.se 0.0062) top=1.4276 (R_start 1.4303) below=1.0180 W=1.2748e-17
+p=29 gate 17*29^7 k=10473139188 j0=1: W/model=1.0296 (rel.se 0.0054) top=1.0000 (R_start 1.0000) below=1.0296 W=8.1940e-18
+p=29 gate 17*29^7 k=10473139189 j0=2: W/model=0.9338 (rel.se 0.0053) top=0.9207 (R_start 0.9209) below=1.0142 W=8.1918e-18
+p=29 gate 17*29^7 k=10473139190 j0=3: W/model=1.0371 (rel.se 0.0055) top=1.0169 (R_start 1.0168) below=1.0199 W=9.0980e-18
+p=29 gate 17*29^7 k=10473139192 j0=5: W/model=1.4515 (rel.se 0.0061) top=1.4280 (R_start 1.4303) below=1.0165 W=1.2733e-17
+p=29 gate 1*29^8 k=17865943321 j0=1: W/model=1.0305 (rel.se 0.0052) top=1.0000 (R_start 1.0000) below=1.0305 W=3.4443e-14
+p=29 gate 1*29^8 k=17865943322 j0=2: W/model=0.9305 (rel.se 0.0048) top=0.9206 (R_start 0.9209) below=1.0108 W=3.4283e-14
+p=29 gate 1*29^8 k=17865943323 j0=3: W/model=1.0308 (rel.se 0.0051) top=1.0159 (R_start 1.0168) below=1.0147 W=3.7978e-14
+p=29 gate 1*29^8 k=17865943325 j0=5: W/model=1.4568 (rel.se 0.0055) top=1.4330 (R_start 1.4303) below=1.0166 W=5.3673e-14
+p=29 gate 2*29^8 k=35731886641 j0=1: W/model=1.0321 (rel.se 0.0050) top=1.0000 (R_start 1.0000) below=1.0321 W=3.4498e-14
+p=29 gate 2*29^8 k=35731886642 j0=2: W/model=0.9341 (rel.se 0.0049) top=0.9203 (R_start 0.9209) below=1.0150 W=3.4414e-14
+p=29 gate 2*29^8 k=35731886643 j0=3: W/model=1.0371 (rel.se 0.0052) top=1.0151 (R_start 1.0168) below=1.0217 W=3.8209e-14
+p=29 gate 2*29^8 k=35731886645 j0=5: W/model=1.4588 (rel.se 0.0056) top=1.4276 (R_start 1.4303) below=1.0219 W=5.3746e-14
+p=29 gate 17*29^8 k=303721036441 j0=1: W/model=1.0285 (rel.se 0.0051) top=1.0000 (R_start 1.0000) below=1.0285 W=3.4378e-14
+p=29 gate 17*29^8 k=303721036442 j0=2: W/model=0.9363 (rel.se 0.0049) top=0.9207 (R_start 0.9209) below=1.0170 W=3.4496e-14
+p=29 gate 17*29^8 k=303721036443 j0=3: W/model=1.0376 (rel.se 0.0053) top=1.0169 (R_start 1.0168) below=1.0204 W=3.8229e-14
+p=29 gate 17*29^8 k=303721036445 j0=5: W/model=1.4505 (rel.se 0.0057) top=1.4280 (R_start 1.4303) below=1.0157 W=5.3439e-14
+p=29 generic k=100000000: W/model=1.0332 (rel.se 0.0080) W=1.6518e-39
+p=29 generic k=100007777: W/model=0.8305 (rel.se 0.0072) W=1.3278e-39
+p=29 generic k=1000000000: W/model=1.0505 (rel.se 0.0077) W=6.3988e-36
+p=29 generic k=1000007777: W/model=0.7763 (rel.se 0.0083) W=1.2411e-39
+p=29 generic k=10000000000: W/model=1.0064 (rel.se 0.0075) W=1.6089e-39
+p=29 generic k=10000007777: W/model=0.8866 (rel.se 0.0081) W=1.4175e-39
+p=29 generic k=100000000000: W/model=0.8949 (rel.se 0.0079) W=1.4307e-39
+p=29 generic k=100000007777: W/model=0.9525 (rel.se 0.0075) W=1.5229e-39

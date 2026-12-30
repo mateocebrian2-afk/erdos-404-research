@@ -534,3 +534,48 @@ where $N(S)$ counts the characters aligned at every level in $S$.
   * The theorems are also ineffective.
 
 **Where this leaves the problem.** All three routes end at the same statement: levels at high precision decouple, uniformly along the chain. The cleanest form is the summability of $d_L$ in (a). It is still unproved for every prime.
+
+## 17. What averaging over $k$ leaves: positions $p$-adically close to the start
+
+The corollary of §11 needs only the sums $\sum_kW_{k,J(k)}$. §14 and the remark at the end of §15 showed that, away from gates, such sums are class averages over the windows' positions. This section works out exactly which windows averaging cannot reach. The answer is a sparse, explicit family: windows at positions that are $p$-adically much closer to $0$ than their size suggests. They are perturbations of the start of the problem.
+
+**Lemma (first-order gate formula, *proved*).** Let $n=c\,p^r$ with $p\nmid c$, and put $nH_j=\sum_{i\le j}n/i$, which lies in $p^{\,r-\lfloor\log_pj\rfloor}\mathbb Z_p$. Then
+$$\frac{u((n+j)!)}{u(n!)}\equiv u(j!)\,(1+nH_j)\pmod{p^{\,2(r-\lfloor\log_pj\rfloor)}},\qquad\frac{u((n-1-i)!)}{u(n!)}\equiv\frac{(-1)^i}{c\,u(i!)}\,(1+nH_i)\pmod{p^{\,2(r-\lfloor\log_pi\rfloor)}}.$$
+
+*Proof.* Expand the products $\prod_{i\le j}(1+n/i)$ and $\prod_{t\le i}(1-n/t)^{-1}$ of §15 to first order. Every term of order two or more has valuation at least $2(r-\lfloor\log_p\cdot\rfloor)$. ∎
+
+This was checked with exact integers for the first $40p$ terms at $(p,r,c)=(13,8,1)$, $(13,8,5)$, $(13,9,2)$, $(13,10,7)$, $(29,6,1)$, $(29,7,3)$, $(29,8,17)$ and $(5,10,2)$, with no mismatch. The lemma of §15 is its zeroth-order truncation. So a window next to a gate is a window of the sequence $(n+1)(n+2)\cdots(n+j)$ restarted at the $p$-adic point $n$. To first order it depends on $n$ only through the twist $c^{-1}$ and the linear terms $c\,p^rH_i$.
+
+**Which windows averaging reaches (in the model).** Write $L=\log_pK$ for the block $K\le k<2K$, $\rho_p=p(3/4)^p$ for the model's factor per present level, and $\gamma_p=\log_p(1/\rho_p)$.
+* *Averaging needs depth at most $L$.* A window depends on its position modulo about $p^J$ (§15). Its positions run through complete residue systems only if $J\le L-O(\log L)$.
+* *Generic windows need $L/\gamma$ present levels.* The block contains about $K$ windows, each of size about $\rho^P$ with $P$ present levels. Their sum is $O(K^{-\delta})$ only if $P\ge(1+\delta)L/\gamma$. Together with the first point this needs $\gamma>1$, which holds from $p=23$ on (as in §15).
+* *Gate windows need the same, plus the gap.* At a gate of depth $r$ the $r-1$ missing levels cost $p^{r-1}$, and gates of depth $r$ are rarer by about $p^{-r}$. These cancel, so a gate window also needs $L/\gamma$ present levels, and its depth is about $r+L/\gamma$. It depends on $c$ modulo about $p^{J-r}$, and the block contains about $K/p^r$ gates of depth $r$. So averaging over $c$ works exactly when $r\le(1-1/\gamma)L$.
+* *What remains.* The gates with $r>(1-1/\gamma)L$: the positions $n=c\,p^r$ with $c<p^{\,r/(\gamma-1)}$. Equivalently, up to logarithmic factors, $|n|_p<n^{-(1-1/\gamma)}$. Each dyadic block contains about $K^{1/\gamma}$ such gates, each with $O(L)$ windows.
+
+| $p$ | 13 | 23 | 29 | 41 | 53 | 101 |
+|---|---|---|---|---|---|---|
+| $\gamma_p$ | 0.46 | 1.11 | 1.48 | 2.18 | 2.84 | 5.30 |
+| windows left per block, $K^{1/\gamma}$ | all | $K^{0.90}$ | $K^{0.68}$ | $K^{0.46}$ | $K^{0.35}$ | $K^{0.19}$ |
+| left: gates $c\,p^r$ with $c<$ | — | $p^{9.1r}$ | $p^{2.1r}$ | $p^{0.85r}$ | $p^{0.54r}$ | $p^{0.23r}$ |
+
+**These windows are perturbations of the start.** For $\gamma\ge2$, that is $p\ge41$, a remaining window has depth at most about $r+L/\gamma\le2r$. So the first-order formula describes it completely:
+* a start window of depth $j_0$ (the levels of $0!,1!,2!,\dots$, as in §15);
+* $r-1$ missing levels;
+* a reflected start window with units $(-1)^i/u(i!)$, corrected by the linear terms $c\,p^rH_i$.
+
+These are windows of the factorial sequence restarted at integer points that are $p$-adically very close to $0$ compared with their size. So **averaging over window positions cannot remove the integer start**. It localizes the open step to a $p$-adic neighbourhood of the start, whose radius is tied to the size of the position by the exponent $1-1/\gamma$. Durfee's measure-theoretic results (§11.1 of his note) concern Haar-almost-every start. They speak to the averaged part. The integer start enters only through this family.
+
+**Why the family does not average out.** Fix $r$ and substitute $\eta=\xi c^{-1}$. A level below the gate then contributes $M\big(\eta/(u(i!)p^m)+\eta cH_i/(u(i!)p^{m-r})\big)$. In the lazy expansion of §8, each relation $\varepsilon$ gives a geometric sum in $c$. So sums over $1\le c<C$ are incomplete exponential sums, as in the Pólya–Vinogradov method. Completing them, however, costs a sum over all characters with absolute values inside, and that destroys the cancellation the window needs. So the family needs a decoupling bound of its own.
+
+**Data at the shells** ([fourier/sisfrom.c](fourier/sisfrom.c), [fourier/shells.py](fourier/shells.py), [logs/shell_windows.log](logs/shell_windows.log)). `sisfrom.c` is `sis.c` with the factorial loop started just below the window. A common unit factor does not change a window sum, so the results are the same. It agrees with `sis.c` within one standard error at $(p,k)=(13,30941)$ and $(29,10^5)$, and a window at $k\approx10^{11}$ now costs seconds.
+* *The shells of Durfee's reduction.* These are the gates $c\cdot13^r$ with $r=8,9,10$ and $c=1,2,7$, where $k$ runs from $6.8\cdot10^7$ to $8\cdot10^{10}$, sampled at depth $24$ with $j_0=1,2,3,5$. The $36$ windows lie in $[1.014,1.404]$ of the model. The top part equals $R_{\rm start}(j_0)$ to within $0.0014$, against a relative standard error of $0.002$. The levels below the gate contribute $1.014$–$1.029$.
+* *$p=29$.* The gates $c\cdot29^r$ with $r=6,7,8$ and $c=1,2,17$, at depth $18$, give $36$ windows in $[0.930,1.468]$. The top part matches $R_{\rm start}$ to within $0.0027$, and the part below the gate contributes $1.011$–$1.032$.
+* *Generic windows* at $k=10^8,\dots,10^{11}$ (two positions each) lie in $[0.93,1.22]$ for $p=13$ and $[0.78,1.05]$ for $p=29$.
+
+So nothing changes at the gate depths that Durfee's reduction leaves open: the excess at a gate is still exactly the excess at the start, and the levels below the gate still add 1–3%.
+
+*A bug caught by the lemma.* A first run of $p=29$ at depth $24$ gave top parts far from $R_{\rm start}$, which the lemma of §15 forbids. The cause was that `mulmod` in `sis.c` needs $p^J<2^{90}$, and $29^{24}\approx2^{117}$. Both programs now refuse such depths. Earlier runs are not affected, since $p=13$ used $J\le24$ ($13^{24}\approx2^{89}$) and $p=29$ used $J\le18$.
+
+**Where this leaves the problem.** Conjecture W, and hence part 2 for one prime, follows from two statements, neither of them proved:
+* a Haar-averaged decoupling statement for windows at generic positions and at gates of moderate depth. This is where the isometry argument of §14 and Durfee's measure-theoretic tools apply;
+* decoupling for the explicit family of windows at positions $p$-adically close to the start. For $p=13$, where $\gamma<1$, averaging reaches nothing, so every window still needs its own bound, as in Conjecture W.
